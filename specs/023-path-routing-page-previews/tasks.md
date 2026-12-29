@@ -147,7 +147,7 @@ description: "Task list for path-based addresses and per-page link previews"
 - [X] T027 [P] Run `npm run lint` and `npm test` and fix any failures in `src/pagePreviews/` and `build/pagePreviews/`
 - [X] T028 Run quickstart.md §3 against the `preview` server in `.claude/launch.json`. Check: the base address redirect, a direct load plus reload of `/2018-19`, team and player pages, a legacy `#/2018-19`, an invalid `/1999-00`, and Back/Forward. Screenshot the results.
 - [X] T029 [P] Update `README.md` (if it mentions hash URLs or `#/`) to describe the plain addresses and that `npm run build` generates entry pages and preview cards
-- [ ] T030 After the user deploys, run quickstart.md §4. Check with an Open Graph checker, and confirm `curl -sI https://nathanemyers.github.io/nba-weekly-power-rankings/2018-19` returns `HTTP/2 200`.
+- [X] T030 After the user deploys, run quickstart.md §4. Check with an Open Graph checker, and confirm `curl -sI https://nathanemyers.github.io/nba-weekly-power-rankings/2018-19` returns `HTTP/2 200`. Checked 2026-12-29 by reading the live Open Graph tags directly, not with a third-party checker: 3 season and 3 team pages each have their own title, description, and card image (all images load), 3 player pages and the base address have the site-wide ones, and `/2018-19` returns `HTTP/2 200`.
 
 ---
 
