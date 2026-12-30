@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-30
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "i want to add an information pane / page for each year's draft. List all the players in the draft, who drafted them, and construct a minimap PER graph similar to what we use for a team's power ranking minimap. I also want to record what year they retired, their post season awards represented by emojis, and icons for each team they played for. Top level post season awards should also be shown. The pane should be a new tab on completed seasons, and associated with the year immediately preceding the draft."
 
