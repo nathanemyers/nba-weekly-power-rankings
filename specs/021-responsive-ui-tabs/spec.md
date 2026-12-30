@@ -4,7 +4,11 @@
 
 **Created**: 2026-10-28
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-005 and SC-002: AI summaries are no longer shown anywhere in the app (removed in PR #35); team storylines took their place. The panel now holds Storylines, Trends, Roster and Awards.
 
 **Input**: User description: "This is a task to clean up the UI. all pages should be responsive and look good on phones, tablets and desktop. The AI summary, season trends, and roster information should be moved to a shared tabbed space below the chart. The roster chart should have a mobile view that only shows team logo and omits team name, and focuses on showing points, rebounds, and assists."
 

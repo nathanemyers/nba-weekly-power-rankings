@@ -4,7 +4,7 @@
 
 **Created**: 2026-10-26
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "adjust some of the roster information. I want to add blocks and remove turnovers. Use the same color coding break points as the other stats. I would also like to add average minutes played and gray out the stats of players who do not qualify for color coded stats" Follow-up: "change the sorting from games to minutes played" Follow-up: "sort by minutes per game, not total minutes"
 

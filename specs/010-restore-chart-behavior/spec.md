@@ -4,7 +4,13 @@
 
 **Created**: 2026-10-12
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-004: the "Weeks A–B" readout was removed (PR #14). The paging buttons are still disabled at the limits.
+- FR-005: the zoom button is disabled rather than hidden when it has no use (PR #14).
+- FR-001: the chart now opens in the full-season view ([spec 012](../012-redux-data-layer/spec.md)).
 
 **Input**: User description: "Restore chart behavior lost in the refactor, while keeping the refactor's new structure."
 

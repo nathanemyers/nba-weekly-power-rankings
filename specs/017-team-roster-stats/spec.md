@@ -4,7 +4,11 @@
 
 **Created**: 2026-10-26
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-005, FR-006 and FR-017: blocks replaced turnovers, minutes were added, and players are sorted by minutes per game ([spec 019](../019-roster-blocks-minutes/spec.md)).
 
 **Input**: User description: "For each team in a series I want to add roster information. We will need to scrape this information from basketball reference. You can be liberal with the amount of data scraped, but I am interested in regular seasons data, and mostly focused on the per game stats. I want to sort players by the most games played and I want to know their position, age, points, rebounds, assists, steals, turnovers, as well as PER from the advanced stats. If possible I want to know if they were traded to or from the team during the season. This data will be displayed in a pane under the chart when a single team is selected. A future goal is to add a photo headshot for each player." Follow-up: "I also want to add the head coach information." Follow-up: "I want to add some color coding for points, rebounds, assists, steals, turnovers and PER… I am going to use red, yellow, and green color coding."
 

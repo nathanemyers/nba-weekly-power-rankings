@@ -4,7 +4,13 @@
 
 **Created**: 2026-10-26
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-002: addresses are now paths instead of hashes ([spec 023](../023-path-routing-page-previews/spec.md)).
+- FR-005 and FR-012: the team history page was reworked ([spec 022](../022-team-history-two-column/spec.md)).
+- FR-016: AI summaries are no longer shown anywhere in the app (removed in PR #35); team storylines took their place.
 
 **Input**: User description: "I want to change the routing infrastructure to use react-router. I have already added some of the code. the selected season and view information in redux will now live in react-router. I would also like to explore using react-router's data loading to handle loading data so that we can chunk data"
 

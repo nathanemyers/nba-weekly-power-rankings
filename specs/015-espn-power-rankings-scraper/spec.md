@@ -4,7 +4,12 @@
 
 **Created**: 2026-10-25
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-002 and FR-003: the scraper now also covers 2016-17.
+- FR-022: AI summaries are no longer shown anywhere in the app (removed in PR #35); team storylines took their place.
 
 **Input**: User description: "write an ESPN power rankings scraper to cover 2003-2016. It should be a separate scraper but work similarly to the NBA.com scraper"
 

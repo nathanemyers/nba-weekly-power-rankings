@@ -4,7 +4,13 @@
 
 **Created**: 2026-10-12
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-001, FR-003 and FR-009: the pane is now two lists of exactly 5 teams ([spec 024](../024-compact-trends-lists/spec.md)).
+- FR-002: trends also show for a season in progress.
+- FR-008: the preseason ranking is skipped when picking the starting rank.
 
 **Input**: User description: "For completed seasons, I want to provide a pane that highlights teams that have had either seasons where they started high and went low, or started low and went high. This will involve building a new component that shows the overall rank changes as a small infographic. When the user clicks on one of these teams, highlight it in the main chart."
 

@@ -4,7 +4,7 @@
 
 **Created**: 2026-10-12
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "change the way that data is being stored for the data/seasons and postseason results from JSON to plain js/ts files. We do not need to worry about the size of the binary and we do no need the added complexity of async loading"
 

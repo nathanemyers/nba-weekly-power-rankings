@@ -4,7 +4,12 @@
 
 **Created**: 2026-10-08
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-003: when the whole season fits the window, the zoom button is disabled rather than hidden (PR #14).
+- The chart now opens in the full-season view ([spec 012](../012-redux-data-layer/spec.md)).
 
 **Input**: User description: "Add a feature that lets you zoom out and view an entire season"
 
