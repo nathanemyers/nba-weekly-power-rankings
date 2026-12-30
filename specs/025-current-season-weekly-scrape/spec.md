@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-13
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-29)
 
 **Input**: User description: "add support for the current season and set up a weekly job to scrape new power rankings. updating storylines will be a separate task. the default view when a user loads the page should be the current season"
 

@@ -173,7 +173,7 @@ description: "Task list for Current Season Support and Weekly Rankings Refresh"
 
 - [X] T027 [P] Update the "Data pipeline" bullet under Hosting & Technology Constraints in `.specify/memory/constitution.md` only if it lists the npm data scripts exhaustively. Otherwise leave the constitution alone. Do not amend principles.
 - [X] T028 Run the full quickstart.md §1–§4 end to end and `npm test && npm run lint && npm run build` one final time. Make sure `git status` is clean except for intended changes.
-- [ ] T029 After the maintainer merges to `master`: start **Weekly refresh** by hand (quickstart.md §5) and record the result (no-op, merged pull request plus deploy, or which source blocked the runner) in the pull request or README.
+- [X] T029 After the maintainer merges to `master`: start **Weekly refresh** by hand (quickstart.md §5) and record the result (no-op, merged pull request plus deploy, or which source blocked the runner) in the pull request or README. Done 2026-12-29: [the first run](https://github.com/nathanemyers/nba-weekly-power-rankings/actions/runs/52644698124) reached both sources, published weeks 5–11 through merged PR #43, and deployed them.
 
 ---
 
