@@ -21,6 +21,8 @@ import ChartFilterClearButton from 'components/ChartFilterClearButton'
 import TeamHistoryButton from 'components/TeamHistoryButton'
 import PlayoffSeriesBadges from '@/components/Badges/PlayoffSeriesBadges'
 import DetailTabs from 'components/DetailTabs'
+import LastUpdated from 'components/LastUpdated'
+import { lastUpdated } from '@/data/lastUpdated'
 import {
   CHART_HEIGHT,
   CHART_MARGIN,
@@ -106,6 +108,7 @@ export default function ChartView() {
           <h1 className="text-2xl leading-tight font-bold sm:text-4xl">
             NBA Weekly Power Rankings
           </h1>
+          <LastUpdated date={lastUpdated} />
         </div>
         <GitHubBadge className="mt-1" />
       </header>

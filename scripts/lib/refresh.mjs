@@ -13,3 +13,12 @@ export function findNewWeeks(before, after) {
     .sort((a, b) => a - b)
   return { season, weeks: weeks.filter((week, i) => week !== weeks[i - 1]) }
 }
+
+/** The US Eastern calendar date of a moment, as YYYY-MM-DD. */
+export const easternDate = (now) =>
+  new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/New_York',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(now)

@@ -97,7 +97,7 @@ The maintainer no longer has to scrape, rebuild, and publish the data by hand ea
 - **FR-010**: The job MUST be startable by hand as well as on its schedule.
 - **FR-011**: The job MUST refresh the current season's roster and coach data, and keep it complete enough for the season build to succeed.
 - **FR-012**: The job MUST NOT re-fetch articles it has already collected, and MUST follow the source sites' crawl delays and identify itself, as the existing scrapers do.
-- **FR-013**: When nothing new was collected, the job MUST NOT change any data or open a pull request.
+- **FR-013**: When nothing new was collected, the job MUST NOT change any data or open a pull request. *(Superseded by [spec 026](../026-last-updated-header/spec.md): a run with nothing new now publishes its date and nothing else.)*
 - **FR-014**: When any step fails (source unreachable, incomplete parse, build or test failure), the job MUST NOT open or update a pull request and MUST make the failure visible to the maintainer.
 - **FR-015**: The job MUST NOT run any step that spends AI API tokens, including generating summaries and gathering storylines.
 - **FR-016**: The job MUST NOT push to the main branch directly. It MUST propose its updates as a pull request that merges itself once its checks (lint, tests, build) pass. Merging publishes the update through the existing deploy. The maintainer MAY review or merge it sooner, but does not have to. If the checks fail, the pull request MUST stay open and unmerged, and the failure MUST be visible to the maintainer.
@@ -121,7 +121,7 @@ The maintainer no longer has to scrape, rebuild, and publish the data by hand ea
 - **SC-002**: Every 2026-27 week published on NBA.com before the feature ships appears on the site, with all 30 teams in each week.
 - **SC-003**: Within 7 days of NBA.com publishing a new weekly ranking, it appears on the live site with no manual steps.
 - **SC-004**: Over 4 consecutive weeks of the season, the maintainer spends no time collecting, rebuilding, or publishing rankings data by hand.
-- **SC-005**: A refresh run with nothing new to collect changes no files and opens no pull request, every time.
+- **SC-005**: A refresh run with nothing new to collect changes no files and opens no pull request, every time. *(Superseded by [spec 026](../026-last-updated-header/spec.md): a run with nothing new now publishes its date and nothing else.)*
 - **SC-006**: A failed refresh run leaves the live site exactly as it was, and the maintainer can see the failure without looking for it.
 - **SC-007**: No view of the in-progress season shows an error, and no view leaves an empty section without explaining why.
 

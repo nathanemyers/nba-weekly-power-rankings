@@ -36,7 +36,7 @@ Raw data lives in one folder per source. `npm run scrape:powerRankings` fills `d
 
 The **Weekly refresh** workflow (`.github/workflows/weekly-refresh.yml`) keeps the current season up to date. It runs every Tuesday and Friday at 15:00 UTC, and you can start it by hand under Actions → Weekly refresh → Run workflow.
 
-- **What it updates**: new weekly rankings from NBA.com, the current season's rosters and coaches, and the app data under `data/processed/seasons/`. If there is no new week, it stops without changing anything.
+- **What it updates**: new weekly rankings from NBA.com, the current season's rosters and coaches, the app data under `data/processed/seasons/`, and the run's date in `data/processed/last-updated.json`, which the site shows under its title. If there is no new week, it publishes only the date.
 - **How it publishes**: it opens a pull request from `data/weekly-refresh`. Once lint, tests, and the build pass, it merges the pull request and starts a deploy. If a check fails, the pull request stays open with a link to the run.
 - **What it never does**: AI summaries, storylines, and playoff results are still updated by hand.
 

@@ -1,4 +1,5 @@
 import { expect, it } from 'vitest'
+import { lastUpdated } from './lastUpdated'
 import { loadAllSeasons, seasonIndex } from './seasonData'
 
 it('validates every bundled season and its index entry', async () => {
@@ -20,4 +21,8 @@ it('gives every team in every bundled season a roster and a head coach', async (
       ).toBeGreaterThan(0)
     }
   }
+})
+
+it('has a valid last updated date', () => {
+  expect(lastUpdated).toBeDefined()
 })

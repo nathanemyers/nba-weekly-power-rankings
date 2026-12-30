@@ -11,6 +11,8 @@ import userEvent from '@testing-library/user-event'
 import { mockMediaQueries } from 'test/fixtures'
 import { renderWithRouter } from 'test/renderWithRouter'
 
+vi.mock('data/last-updated.json', () => ({ default: { date: '2026-12-11' } }))
+
 // Fixture seasons: 26 weeks, 21 weeks, one short enough to fit the window (from ESPN), and two with rank swings
 vi.mock('data/seasons', async () => {
   const { buildRankings, buildSwingRankings, PLAYOFF_SERIES, PLAYOFFS } =
@@ -98,6 +100,27 @@ beforeEach(() => {
 afterEach(() => {
   cleanup()
   restoreMotion()
+})
+
+describe('last updated date', () => {
+  const lastUpdated = () => screen.queryByText(/^Last updated:/)
+
+  it('shows the same date for every season', async () => {
+    const user = userEvent.setup()
+    await renderWithRouter()
+    expect(lastUpdated()).toHaveTextContent('Last updated: December 11, 2026')
+
+    await chooseSeason(user, 'mid')
+    expect(lastUpdated()).toHaveTextContent('Last updated: December 11, 2026')
+  })
+
+  it('does not show on the team history page', async () => {
+    const user = userEvent.setup()
+    await renderWithRouter()
+    await user.click(miamiLabel())
+    await openTeamHistory(user)
+    expect(lastUpdated()).not.toBeInTheDocument()
+  })
 })
 
 describe('User Story 2 — move around the season', () => {

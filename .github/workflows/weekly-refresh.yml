@@ -44,24 +44,36 @@ jobs:
       - name: Push data branch
         if: steps.refresh.outputs.changed == 'true'
         env:
-          TITLE: Refresh ${{ steps.refresh.outputs.season }} power rankings (week ${{ steps.refresh.outputs.weeks }})
+          SEASON: ${{ steps.refresh.outputs.season }}
+          WEEKS: ${{ steps.refresh.outputs.weeks }}
+          DATE: ${{ steps.refresh.outputs.date }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git switch -C "$BRANCH"
-          git add data/
-          git commit -m "$TITLE"
+          if [ -n "$WEEKS" ]; then
+            git add data/
+            git commit -m "Refresh $SEASON power rankings (week $WEEKS)"
+          else
+            git add data/processed/last-updated.json
+            git commit -m "Record weekly refresh on $DATE"
+          fi
           git push --force origin "$BRANCH"
 
       - name: Open or update pull request
         if: steps.refresh.outputs.changed == 'true'
         env:
-          TITLE: Refresh ${{ steps.refresh.outputs.season }} power rankings (week ${{ steps.refresh.outputs.weeks }})
           SEASON: ${{ steps.refresh.outputs.season }}
           WEEKS: ${{ steps.refresh.outputs.weeks }}
         run: |
+          TITLE=$(git log -1 --format=%s)
+          if [ -n "$WEEKS" ]; then
+            SUMMARY="Adds $SEASON week(s) $WEEKS from NBA.com and refreshes that season's rosters."
+          else
+            SUMMARY="No new rankings were found. Only the site's last updated date changes."
+          fi
           cat > "$RUNNER_TEMP/body.md" <<EOF
-          Adds $SEASON week(s) $WEEKS from NBA.com and refreshes that season's rosters.
+          $SUMMARY
 
           Collected by [this run]($RUN_URL), which merges this pull request once lint, tests and build pass. AI summaries and storylines are not updated.
 
