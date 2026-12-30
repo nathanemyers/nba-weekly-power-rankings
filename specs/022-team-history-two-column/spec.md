@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-12
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "I want to rework the way the team history pages work and display. On desktop I want two scrollable columns. On the left is an overview of each season containing the weekly power ranking minimap as well as postseason badges and the season name. On right right I want the list of storylines for each season. On the right should also be badges for the top 6 players by minutes who played that year. The AI summaries should be removed. When the user clicks on a season in the left column, scroll to the appropriate season on the right. When the user scrolls on the right, highlight the appropriate season on the left and if necessary scroll the left container to bring the selected season into view."
 

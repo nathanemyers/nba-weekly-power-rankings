@@ -4,7 +4,7 @@
 
 **Created**: 2026-10-14
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "there are some issues right now with the weekly summary nodes in the chart component. When lines are especially packed on top of each other, tooltips can fail to show up, this is to be expected when nothing is pinned, but when a team is pinned we should move that team's line to the top of the z-index so that it's nodes take priority. There is also a problem that nodes close to the right hand side have very small widths and end up being very tall and unreadable."
 

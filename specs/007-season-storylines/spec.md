@@ -4,7 +4,11 @@
 
 **Created**: 2026-10-12
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- AI summaries are no longer shown anywhere in the app (removed in PR #35); team storylines took their place. This replaces the clarification that both appear side by side.
 
 **Input**: User description: "For completed seasons, I want to highlight some of the major storylines that took place. We will need to scrape the internet to find articles published during the season. This will involve a degree of judgement, which I as the maintainer will supply. This will probably take the form of a special tool or agent skill to gather articles from approved sources that I will review and then save to be displayed. Use events gleaned from weekly summaries to help guide finding articles. Once we have the list of articles, these will be saved as a static list and will not change."
 

@@ -4,7 +4,13 @@
 
 **Created**: 2026-10-12
 
-**Status**: Draft
+**Status**: Superseded by [spec 007](../007-season-storylines/spec.md) (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-002 and FR-003: AI summaries are no longer shown anywhere in the app (removed in PR #35); team storylines took their place.
+- FR-004: summaries are not regenerated during an active season, because the weekly refresh must not spend AI tokens ([spec 025](../025-current-season-weekly-scrape/spec.md) FR-015).
+- The stored summaries for 2017-18 through 2025-26 and the script that builds them are still in the project.
 
 **Input**: User description: "When the user clicks on a team, I want to show a pre-calculated LLM summary of each of that team's weekly summaries. This should note that it is an AI summary when displayed. This information should be updated during an active season on each weekly scrape. Do not generate new summaries for completed seasons that have summaries. This information will be displayed in a UI element that is yet to be defined."
 

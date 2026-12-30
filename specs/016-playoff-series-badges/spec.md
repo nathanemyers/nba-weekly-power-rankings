@@ -4,7 +4,7 @@
 
 **Created**: 2026-10-26
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "add more detailed playoff results. For postseason data, I want a series of badges that will show how far a team got. the badge should show the team logo of the team they played, the number of games the series went (between 4 and 7), the corresponding medal for that playoff stage (bronze, silver, gold, cup, and crown), and be either green or red depending if they won or lost the series. We will need full playoff results in the data for all seasons we have data on if we do not already. If we do not we will need to build a scraper and store that data."
 

@@ -4,7 +4,7 @@
 
 **Created**: 2026-10-26
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "Add a player history page. This should be exposed in react router. When you click on a player in the roster chart route to this page. Use a similar chart to the main roster table but add a column for the team. If a user click on a row in the player history table route back to the main chart page with the team selected."
 

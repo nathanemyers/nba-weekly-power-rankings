@@ -4,7 +4,11 @@
 
 **Created**: 2026-10-14
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
+
+**Close-out notes (2026-12-30)**: Later work changed these parts:
+
+- FR-001 and FR-002: the selected season and loaded season data moved from the store to the router ([spec 018](../018-react-router-data-loading/spec.md)).
 
 **Input**: User description: "The app has reached a point where it is prudent to add a small data layer. This will be using redux with redux toolkit slices, and zod for validation. Most of the state data from App.tsx will be ported into redux. This layer will handle future navigation and UI state as well."
 

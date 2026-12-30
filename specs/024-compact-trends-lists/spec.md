@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-13
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-30)
 
 **Input**: User description: "I want to clean up what the chart trends look like. I want a top 5 best improving and worst declining vertical list that uses smaller UI. The team logos should match the sizing elsewhere. On mobile just show the best improving and worst declining one after the other"
 
