@@ -1,8 +1,10 @@
 import { expect, it } from 'vitest'
 import { DraftsSchema } from 'schemas/draft'
+import { getDraftYear, loadDraftClass } from './draftClasses'
 import { lastUpdated } from './lastUpdated'
-import { getAllPlayers } from './playerHistory'
+import { getAllPlayers, getPlayerHistory } from './playerHistory'
 import { loadAllSeasons, seasonIndex } from './seasonData'
+import { PlayoffStage } from 'types'
 
 it('validates every bundled season and its index entry', async () => {
   expect(seasonIndex.length).toBeGreaterThanOrEqual(24)
@@ -57,4 +59,26 @@ it('has a draft record for at least 99% of players', async () => {
 
 it('has a valid last updated date', () => {
   expect(lastUpdated).toBeDefined()
+})
+
+it('has a draft class for every finished season that agrees with player histories', async () => {
+  const seasons = await loadAllSeasons()
+  for (const season of seasons.filter((each) => each.completed)) {
+    const year = getDraftYear(season)
+    expect(year, `${season.name} draft`).toBeDefined()
+    const draftClass = await loadDraftClass(year!)
+    expect(draftClass, `${year} class`).toBeDefined()
+    const aged = draftClass!.picks.filter((each) => each.age !== undefined)
+    expect(aged.length / draftClass!.picks.length).toBeGreaterThan(0.9)
+    for (const { name, playerId, career } of draftClass!.picks) {
+      if (!career) continue
+      const history = getPlayerHistory(seasons, playerId!)
+      // Player histories are newest first
+      const titles = history
+        .filter((stint) => stint.playoff === PlayoffStage.Champion)
+        .map((stint) => stint.team)
+        .reverse()
+      expect(career.titles, `${year} ${name}`).toEqual(titles)
+    }
+  }
 })

@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { careerSummaries, draftClass, seasonEndYear } from './lib/draft-classes.mjs'
 import { draftRecords } from './lib/drafts.mjs'
 import { loadEspnSeasonEntries, loadSeasonEntries } from './lib/articles.mjs'
 import { teamPlayoffRuns } from './lib/playoffs.mjs'
@@ -13,8 +14,11 @@ const playoffsFile = join(root, 'data', 'raw', 'basketball-reference', 'playoffs
 const rostersDir = join(root, 'data', 'raw', 'basketball-reference', 'rosters')
 const draftsDir = join(root, 'data', 'raw', 'basketball-reference', 'drafts')
 const originsFile = join(root, 'data', 'raw', 'wikipedia', 'draft-pick-origins.json')
+const birthDatesFile = join(root, 'data', 'raw', 'basketball-reference', 'birthdates.json')
+const draftDatesFile = join(root, 'scripts', 'storylines', 'draft-dates.json')
 const processedDir = join(root, 'data', 'processed')
 const outDir = join(processedDir, 'seasons')
+const classesDir = join(processedDir, 'draft-classes')
 
 const MAX_BLURB_LENGTH = 260
 
@@ -53,6 +57,8 @@ mkdirSync(outDir, { recursive: true })
 const seasonIndex = {}
 // The year each rostered player's first season began
 const firstYears = {}
+// Every season as written, oldest first
+const outputs = []
 
 for (const season of Object.keys(bySeason).sort()) {
   const { maxWeek, weekCount, teams } = bySeason[season]
@@ -124,6 +130,7 @@ for (const season of Object.keys(bySeason).sort()) {
     ...(Object.keys(playoffStats).length && { playoffStats }),
     ...(storylines.length && { storylines }),
   }
+  outputs.push(output)
   seasonIndex[season] = {
     name: season,
     source: output.source,
@@ -151,13 +158,46 @@ writeFileSync(
 console.log(`index: ${seasons.length} seasons -> ${indexFile}`)
 
 // Draft records from scripts/scrape-drafts.mjs, one per rostered player
-if (existsSync(draftsDir)) {
-  const drafts = readdirSync(draftsDir)
-    .filter((name) => name.endsWith('.json'))
-    .map((name) => JSON.parse(readFileSync(join(draftsDir, name), 'utf8')))
+const drafts = existsSync(draftsDir)
+  ? readdirSync(draftsDir)
+      .filter((name) => name.endsWith('.json'))
+      .map((name) => JSON.parse(readFileSync(join(draftsDir, name), 'utf8')))
+  : []
+if (drafts.length) {
   const origins = existsSync(originsFile) ? JSON.parse(readFileSync(originsFile, 'utf8')) : {}
   const records = draftRecords(drafts, origins, firstYears)
   const draftsFile = join(processedDir, 'drafts.json')
   writeFileSync(draftsFile, JSON.stringify(records))
   console.log(`drafts: ${Object.keys(records).length} of ${Object.keys(firstYears).length} players -> ${draftsFile}`)
 }
+
+// One class per finished season, holding the draft that followed it
+rmSync(classesDir, { recursive: true, force: true })
+mkdirSync(classesDir, { recursive: true })
+const careers = careerSummaries(outputs)
+const birthDates = existsSync(birthDatesFile) ? JSON.parse(readFileSync(birthDatesFile, 'utf8')) : {}
+const draftDates = JSON.parse(readFileSync(draftDatesFile, 'utf8'))
+const classYears = []
+for (const { season, playoffs } of outputs) {
+  if (!Object.values(playoffs ?? {}).includes('champion')) continue
+  const year = seasonEndYear(season)
+  const draft = drafts.find((each) => each.year === year)
+  if (!draft) {
+    console.log(`draft classes: the ${year} draft is not saved`)
+    continue
+  }
+  if (!draftDates[year]) console.log(`draft classes: no ${year} date in ${draftDatesFile}, so its ages are left out`)
+  const ages = { birthDates, draftDate: draftDates[year] }
+  writeFileSync(join(classesDir, `${year}.json`), JSON.stringify(draftClass(draft, careers, outputs.at(-1).season, ages)))
+  classYears.push(year)
+}
+writeFileSync(
+  join(classesDir, 'index.ts'),
+  [
+    `export const draftClassLoaders: Record<string, () => Promise<{ default: unknown }>> = {`,
+    ...classYears.map((year) => `  "${year}": () => import("./${year}.json"),`),
+    `};`,
+    '',
+  ].join('\n'),
+)
+console.log(`draft classes: ${classYears.length} -> ${classesDir}`)

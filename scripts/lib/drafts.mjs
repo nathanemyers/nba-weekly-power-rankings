@@ -48,7 +48,7 @@ function franchiseName(franchise, year) {
 }
 
 // Basketball-Reference sometimes prints a name the team gave up years before, such as the 2026 "Charlotte Bobcats"
-function draftingTeam(name, year) {
+export function draftingTeam(name, year) {
   const franchise = franchiseFor(name)
   if (!franchise) throw new Error(`${year} draft: unknown team "${name}"`)
   const current = [year - 1, year].map((each) => franchiseName(franchise, each))
