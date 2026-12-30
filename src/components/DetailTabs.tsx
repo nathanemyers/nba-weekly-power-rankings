@@ -8,6 +8,8 @@ import {
   getTeamStorylines,
 } from '@/data/seasonData'
 import { getSeasonAwardGroups } from '@/data/awards'
+import { getDraftYear } from '@/data/draftClasses'
+import DraftPane from './DraftPane/DraftPane'
 import TeamStorylinesPane from './TeamStorylinesPane'
 import RankSwings from './RankSwings'
 import RosterPane from './RosterPane'
@@ -15,22 +17,35 @@ import SeasonAwardsPane from './SeasonAwardsPane'
 import SeasonStorylinesPane from './SeasonStorylinesPane'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs'
 
-type DetailTabId = 'storylines' | 'trends' | 'roster' | 'awards'
+type DetailTabId = 'storylines' | 'trends' | 'roster' | 'awards' | 'draft'
 
 const TABS: { id: DetailTabId; label: string }[] = [
   { id: 'storylines', label: 'Storylines' },
   { id: 'trends', label: 'Trends' },
   { id: 'roster', label: 'Roster' },
   { id: 'awards', label: 'Awards' },
+  { id: 'draft', label: 'Draft' },
 ]
 
-const PINNED_ORDER: DetailTabId[] = ['storylines', 'roster', 'trends', 'awards']
-const UNPINNED_ORDER: DetailTabId[] = ['storylines', 'awards', 'trends']
+const PINNED_ORDER: DetailTabId[] = [
+  'storylines',
+  'roster',
+  'trends',
+  'awards',
+  'draft',
+]
+const UNPINNED_ORDER: DetailTabId[] = [
+  'storylines',
+  'awards',
+  'trends',
+  'draft',
+]
 
 export default function DetailTabs() {
   const [chosenTab, setChosenTab] = useState<DetailTabId>()
   const season = useSeason()
   const team = useAppSelector(getSinglePinnedTeam)
+  const draftYear = getDraftYear(season)
 
   const isAvailable: Record<DetailTabId, boolean> = {
     storylines: team
@@ -39,6 +54,7 @@ export default function DetailTabs() {
     trends: season.teams.length > 0,
     roster: !!team && !!getTeamRankings(season, team)?.roster?.length,
     awards: getSeasonAwardGroups(season).length > 0,
+    draft: draftYear !== undefined,
   }
 
   const defaultTab = (team ? PINNED_ORDER : UNPINNED_ORDER).find(
@@ -77,6 +93,9 @@ export default function DetailTabs() {
       </TabsContent>
       <TabsContent value="awards" className="pt-2">
         <SeasonAwardsPane />
+      </TabsContent>
+      <TabsContent value="draft" className="min-h-svh pt-2">
+        {draftYear && <DraftPane year={draftYear} />}
       </TabsContent>
     </Tabs>
   )

@@ -35,5 +35,5 @@
       "store/*": ["./src/store/*"]
     }
   },
-  "include": ["src", "data/processed/seasons", "tools/storyline-review/src"]
+  "include": ["src", "data/processed/seasons", "data/processed/draft-classes", "tools/storyline-review/src"]
 }

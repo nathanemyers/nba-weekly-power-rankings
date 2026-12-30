@@ -39,7 +39,7 @@ export const MIN_RATED_GAMES = 10
 export const MIN_RATED_MINUTES = 10
 
 /** Whether a player's line is large enough to be rated against the breakpoints. */
-export function isRatable(player: PostseasonEntry): boolean {
+export function isRatable(player: Pick<PostseasonEntry, 'g' | 'mpg'>): boolean {
   return player.g >= MIN_RATED_GAMES && player.mpg >= MIN_RATED_MINUTES
 }
 

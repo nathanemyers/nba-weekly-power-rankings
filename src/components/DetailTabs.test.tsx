@@ -31,6 +31,20 @@ vi.mock('data/seasons', async () => {
       playoffs: PLAYOFFS,
       storylines: STORYLINES,
     },
+    '2008-09': {
+      season: '2008-09',
+      source: 'nba',
+      maxWeek: 8,
+      rankings: buildRankings(8),
+      playoffs: PLAYOFFS,
+      rosters: ROSTERS,
+    },
+    '2009-10': {
+      season: '2009-10',
+      source: 'nba',
+      maxWeek: 8,
+      rankings: buildRankings(8),
+    },
     bare: {
       season: 'bare',
       source: 'nba',
@@ -38,6 +52,14 @@ vi.mock('data/seasons', async () => {
       rankings: {},
     },
   })
+})
+
+const loadClass = vi.hoisted(() => vi.fn())
+
+vi.mock('data/draft-classes', async () => {
+  const { DRAFT_CLASS } = await import('test/draftClassFixtures')
+  loadClass.mockResolvedValue({ default: DRAFT_CLASS })
+  return { draftClassLoaders: { 2009: loadClass, 2010: loadClass } }
 })
 
 async function renderTabs(pinned: Team[] = [], season = 'long') {
@@ -75,6 +97,7 @@ describe('DetailTabs', () => {
       'Trends',
       'Roster',
       'Awards',
+      'Draft',
     ])
     expect(enabledTabs()).toEqual(['Trends', 'Awards'])
     expect(selectedTab()).toBe('Awards')
@@ -147,5 +170,30 @@ describe('DetailTabs', () => {
       within(panel).getAllByRole('button', { name: /Detroit Pistons/ })[0]
     )
     expect(getPinnedTeams(store.getState())).toEqual([Team.Detroit])
+  })
+
+  it('loads the draft class only once Draft is chosen, whichever team is pinned', async () => {
+    const user = userEvent.setup()
+    const { store } = await renderTabs([], '2008-09')
+    expect(selectedTab()).toBe('Awards')
+    expect(loadClass).not.toHaveBeenCalled()
+    // Lets the class load settle inside act, which a suspended component needs to retry
+    await act(async () => {
+      await user.click(screen.getByRole('tab', { name: 'Draft' }))
+    })
+    const heading = { name: '2009 NBA Draft' }
+    expect(await screen.findByRole('heading', heading)).toBeInTheDocument()
+    pin(store, [Team.Boston])
+    expect(selectedTab()).toBe('Draft')
+    expect(screen.getByRole('heading', heading)).toBeInTheDocument()
+    expect(loadClass).toHaveBeenCalledOnce()
+  })
+
+  it('disables Draft for a season in progress or without a class', async () => {
+    await renderTabs([], '2009-10')
+    expect(enabledTabs()).not.toContain('Draft')
+    cleanup()
+    await renderTabs([], 'storied')
+    expect(enabledTabs()).not.toContain('Draft')
   })
 })

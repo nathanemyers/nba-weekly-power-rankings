@@ -18,6 +18,7 @@
     "scrape:playoffs": "node scripts/scrape-playoffs.mjs",
     "scrape:rosters": "node scripts/scrape-rosters.mjs",
     "scrape:drafts": "node scripts/scrape-drafts.mjs",
+    "scrape:birthdates": "node scripts/scrape-birthdates.mjs",
     "scrape:powerRankings": "node scripts/nba-power-rankings-scraper/cli.mjs",
     "scrape:espnPowerRankings": "node scripts/espn-power-rankings-scraper/cli.mjs"
   },

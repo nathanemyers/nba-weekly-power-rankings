@@ -1,4 +1,4 @@
-// Saves new NBA.com weekly rankings, then refreshes that season's rosters, any missing draft and the app data, and records the run's date. Run with `npm run refresh:current`.
+// Saves new NBA.com weekly rankings, then refreshes that season's rosters, any missing draft and birth dates, and the app data, and records the run's date. Run with `npm run refresh:current`.
 import { spawnSync } from 'node:child_process'
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -48,6 +48,7 @@ const found = findNewWeeks(before, readIndex())
 if (found) {
   run('scrape-rosters.mjs', '--season', found.season)
   run('scrape-drafts.mjs')
+  run('scrape-birthdates.mjs')
   run('build-rankings.mjs')
 }
 
