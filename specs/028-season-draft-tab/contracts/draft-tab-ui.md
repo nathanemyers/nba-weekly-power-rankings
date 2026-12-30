@@ -6,6 +6,7 @@
 - Disabled when `getDraftYear` returns nothing.
 - Last in both default orders, so it never replaces a tab shown first today.
 - Same contents whichever teams are selected.
+- `?tab=draft` on a season's address opens the tab and scrolls to it. The draft row on a player's history page links there by click or Enter, when the site has that year's class.
 
 ## Pane
 

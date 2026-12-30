@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import { useSearchParams } from 'react-router'
+import { z } from 'zod'
 import { useAppSelector } from '@/store/hooks'
 import { getSinglePinnedTeam } from '@/store/slices/chart'
 import { useSeason } from '@/hooks/useSeason'
@@ -17,7 +19,14 @@ import SeasonAwardsPane from './SeasonAwardsPane'
 import SeasonStorylinesPane from './SeasonStorylinesPane'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs'
 
-type DetailTabId = 'storylines' | 'trends' | 'roster' | 'awards' | 'draft'
+const DetailTabSchema = z.enum([
+  'storylines',
+  'trends',
+  'roster',
+  'awards',
+  'draft',
+])
+type DetailTabId = z.infer<typeof DetailTabSchema>
 
 const TABS: { id: DetailTabId; label: string }[] = [
   { id: 'storylines', label: 'Storylines' },
@@ -41,8 +50,12 @@ const UNPINNED_ORDER: DetailTabId[] = [
   'draft',
 ]
 
+const scrollToTop = (element: HTMLElement | null) => element?.scrollIntoView()
+
 export default function DetailTabs() {
-  const [chosenTab, setChosenTab] = useState<DetailTabId>()
+  const [searchParams] = useSearchParams()
+  const linkedTab = DetailTabSchema.safeParse(searchParams.get('tab')).data
+  const [chosenTab, setChosenTab] = useState(linkedTab)
   const season = useSeason()
   const team = useAppSelector(getSinglePinnedTeam)
   const draftYear = getDraftYear(season)
@@ -67,6 +80,7 @@ export default function DetailTabs() {
 
   return (
     <Tabs
+      ref={linkedTab && scrollToTop}
       value={shownTab}
       onValueChange={(value) => setChosenTab(value as DetailTabId)}
     >

@@ -62,8 +62,8 @@ vi.mock('data/draft-classes', async () => {
   return { draftClassLoaders: { 2009: loadClass, 2010: loadClass } }
 })
 
-async function renderTabs(pinned: Team[] = [], season = 'long') {
-  const result = await renderInSeason(<DetailTabs />, season)
+async function renderTabs(pinned: Team[] = [], season = 'long', search = '') {
+  const result = await renderInSeason(<DetailTabs />, season, search)
   pin(result.store, pinned)
   return result
 }
@@ -187,6 +187,19 @@ describe('DetailTabs', () => {
     expect(selectedTab()).toBe('Draft')
     expect(screen.getByRole('heading', heading)).toBeInTheDocument()
     expect(loadClass).toHaveBeenCalledOnce()
+  })
+
+  it('opens and scrolls to the tab named in the address, ignoring unknown ones', async () => {
+    const scroll = vi.spyOn(Element.prototype, 'scrollIntoView')
+    await renderTabs([Team.Boston], '2008-09', '?tab=draft')
+    expect(selectedTab()).toBe('Draft')
+    expect(scroll).toHaveBeenCalled()
+    cleanup()
+    scroll.mockClear()
+    await renderTabs([], '2008-09', '?tab=nonsense')
+    expect(selectedTab()).toBe('Awards')
+    expect(scroll).not.toHaveBeenCalled()
+    scroll.mockRestore()
   })
 
   it('disables Draft for a season in progress or without a class', async () => {

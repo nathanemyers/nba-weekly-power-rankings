@@ -24,7 +24,11 @@ export async function renderWithRouter(initialEntries: string[] = ['/']) {
 }
 
 // Renders one component inside a minimal 'season' route so useSeason() resolves
-export async function renderInSeason(ui: ReactElement, season: string) {
+export async function renderInSeason(
+  ui: ReactElement,
+  season: string,
+  search = ''
+) {
   const store = makeStore()
   const router = createMemoryRouter(
     [
@@ -35,7 +39,7 @@ export async function renderInSeason(ui: ReactElement, season: string) {
         element: <Suspense>{ui}</Suspense>,
       },
     ],
-    { initialEntries: ['/' + season] }
+    { initialEntries: ['/' + season + search] }
   )
   const result = render(
     <Provider store={store}>

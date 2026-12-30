@@ -135,6 +135,7 @@ description: "Task list for Season Draft Tab"
 
 - [X] T030 Replace the stacked rows with a table (pick, player, PER, teams, retired, and titles as winning team logos) in `src/components/DraftPane/`, delete `CareerHonors.tsx`, and drop `finalsLosses` and `awards` from the class files, schema, and tests. This supersedes the parts of T003, T011 to T013, and T022 to T025 that describe them.
 - [X] T031 Add Years and Age columns. Ages use birth dates from the new `scripts/scrape-birthdates.mjs` and `scripts/lib/birthdates.mjs`.
+- [X] T032 Link the draft row in `src/components/PlayerStats/DraftRow.tsx` to the Draft tab through `?tab=draft`, read in `src/components/DetailTabs.tsx`.
 
 ---
 

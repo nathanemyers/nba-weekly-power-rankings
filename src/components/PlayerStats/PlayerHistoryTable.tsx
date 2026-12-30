@@ -2,6 +2,7 @@ import { Fragment, type ReactNode } from 'react'
 import { useNavigate } from 'react-router'
 import { useAppDispatch } from '@/store/hooks'
 import { setPinnedTeams } from '@/store/slices/chart'
+import { getDraftPath } from '@/data/draftClasses'
 import { playoffYear, type PlayerStint } from '@/data/playerHistory'
 import { getTeamName, type PlayoffStage, type Team } from 'types'
 import type { DraftRecord } from 'schemas/draft'
@@ -80,6 +81,11 @@ export default function PlayerHistoryTable(props: {
     navigate('/' + stint.season)
   }
 
+  const draftPath =
+    props.draft && 'year' in props.draft
+      ? getDraftPath(props.draft.year)
+      : undefined
+
   return (
     <Table>
       <TableHeader>
@@ -141,7 +147,12 @@ export default function PlayerHistoryTable(props: {
             )}
           </Fragment>
         ))}
-        {props.draft && <DraftRow draft={props.draft} />}
+        {props.draft && (
+          <DraftRow
+            draft={props.draft}
+            onOpen={draftPath ? () => navigate(draftPath) : undefined}
+          />
+        )}
       </TableBody>
     </Table>
   )

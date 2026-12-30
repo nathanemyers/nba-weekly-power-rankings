@@ -12,6 +12,12 @@ export function getDraftYear(season: Season): number | undefined {
     : undefined
 }
 
+/** The address of a year's Draft tab, or undefined if the site has no class for it. */
+export function getDraftPath(year: number): string | undefined {
+  if (!Object.hasOwn(draftClassLoaders, year)) return undefined
+  return `/${year - 1}-${String(year).slice(2)}?tab=draft`
+}
+
 function parseDraftClass(year: number, raw: unknown): DraftClass | undefined {
   const result = DraftClassSchema.safeParse(raw)
   if (result.success) return result.data

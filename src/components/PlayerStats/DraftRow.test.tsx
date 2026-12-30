@@ -1,5 +1,6 @@
-import { afterEach, expect, it } from 'vitest'
-import { cleanup, render } from '@testing-library/react'
+import { afterEach, expect, it, vi } from 'vitest'
+import { cleanup, render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import DraftRow from './DraftRow'
 import type { DraftRecord } from 'schemas/draft'
 import { Team } from 'types'
@@ -42,4 +43,25 @@ it.each([
 
 it('says when a player went undrafted', () => {
   expect(cells({ undrafted: true })).toEqual(['Undrafted', '', ''])
+})
+
+it('opens by click or Enter only when it leads somewhere', async () => {
+  const user = userEvent.setup()
+  const onOpen = vi.fn()
+  const table = (open?: () => void) => (
+    <table>
+      <tbody>
+        <DraftRow draft={drafted} onOpen={open} />
+      </tbody>
+    </table>
+  )
+  const { rerender } = render(table(onOpen))
+  await user.click(screen.getByRole('row', { name: 'Draft' }))
+  screen.getByRole('row', { name: 'Draft' }).focus()
+  await user.keyboard('{Enter}')
+  expect(onOpen).toHaveBeenCalledTimes(2)
+  rerender(table())
+  expect(screen.getByRole('row', { name: 'Draft' })).not.toHaveAttribute(
+    'tabindex'
+  )
 })

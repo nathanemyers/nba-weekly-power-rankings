@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { getDraftYear, loadDraftClass } from './draftClasses'
+import { getDraftPath, getDraftYear, loadDraftClass } from './draftClasses'
 import { DRAFT_CLASS } from 'test/draftClassFixtures'
 import type { Season } from './seasonData'
 import { DataSource } from 'types'
@@ -37,6 +37,11 @@ describe('getDraftYear', () => {
     expect(getDraftYear(season('2004-05'))).toBeUndefined()
     expect(getDraftYear(season('long'))).toBeUndefined()
   })
+})
+
+it('gives the Draft tab address only for years with a class', () => {
+  expect(getDraftPath(2009)).toBe('/2008-09?tab=draft')
+  expect(getDraftPath(2003)).toBeUndefined()
 })
 
 describe('loadDraftClass', () => {

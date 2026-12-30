@@ -137,6 +137,7 @@ A visitor wants to follow each player's path through the league. Each row shows 
 
 - **FR-020**: Each row MUST show one icon, with the team's name available in words, for each team the player appeared for, in the order they first joined.
 - **FR-021**: The Retired column MUST show a year for a player who has played in the NBA but not in the most recent completed season or later. The year MUST be the one in which their last season ended.
+- **FR-025**: Activating the draft row on a player's history page, by click or Enter, MUST open that year's Draft tab and bring it into view. The row MUST NOT look or act clickable for undrafted players or years without a class.
 - **FR-024**: Each row MUST show the player's age in whole years on the date of the draft, including players who never played, or a dash if their birth date is not known.
 - **FR-023**: Each row MUST show the number of regular seasons the player has played, including one in progress and leaving out seasons they missed.
 - **FR-022**: A player who does not meet the rule in FR-021 and has played MUST be shown as "Active" in the same column.

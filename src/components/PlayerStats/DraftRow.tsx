@@ -1,3 +1,4 @@
+import { cn } from 'cn'
 import { ordinal } from '@/data/awards'
 import { possessive } from '@/data/possessive'
 import type { DraftRecord } from 'schemas/draft'
@@ -6,15 +7,40 @@ import { TableCell, TableRow } from 'components/ui/table'
 import { StatSpanCell } from './statColumns'
 
 /** The last row of the player history table: year, team, then round and pick from the Pos column on, or "Undrafted". */
-export default function DraftRow(props: { draft: DraftRecord }) {
+export default function DraftRow(props: {
+  draft: DraftRecord
+  onOpen?: () => void
+}) {
+  const { onOpen } = props
   const pick = 'undrafted' in props.draft ? undefined : props.draft
 
   return (
-    <TableRow aria-label="Draft" className="hover:bg-transparent">
-      <TableCell className="sticky left-0 w-24 min-w-24 bg-background text-right font-medium">
+    <TableRow
+      aria-label="Draft"
+      tabIndex={onOpen ? 0 : undefined}
+      className={cn(
+        'group',
+        onOpen ? 'cursor-pointer hover:bg-muted' : 'hover:bg-transparent'
+      )}
+      onClick={onOpen}
+      onKeyDown={(event) => {
+        if (event.key === 'Enter') onOpen?.()
+      }}
+    >
+      <TableCell
+        className={cn(
+          'sticky left-0 w-24 min-w-24 bg-background text-right font-medium transition-colors',
+          onOpen && 'group-hover:bg-muted'
+        )}
+      >
         {pick ? pick.year : 'Undrafted'}
       </TableCell>
-      <TableCell className="sticky left-24 bg-background">
+      <TableCell
+        className={cn(
+          'sticky left-24 bg-background transition-colors',
+          onOpen && 'group-hover:bg-muted'
+        )}
+      >
         {pick && (
           <span className="flex w-max items-center gap-2">
             <TeamLogo
