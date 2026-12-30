@@ -10,6 +10,9 @@ export type PlayerStint = {
   postseason?: PostseasonEntry
 }
 
+// The 2021-22 season's playoffs are played in 2022
+export const playoffYear = (season: string) => Number(season.slice(0, 4)) + 1
+
 type RegularStint = PlayerStint & { player: RosterEntry }
 
 // Orders one season's stints by following each move, then lists the latest team first
@@ -37,14 +40,17 @@ export function getPlayerHistory(
     for (const team of season.teams) {
       const player = team.roster?.find((entry) => entry.id === playerId)
       const postseason = team.postseason?.find((entry) => entry.id === playerId)
-      const stint = { season: season.name, team: team.teamId, postseason }
+      const stint = {
+        season: season.name,
+        team: team.teamId,
+        postseason,
+        playoff: postseason && team.playoff,
+      }
       if (!player) {
         if (postseason) postseasonOnly.push(stint)
         continue
       }
-      // A player who left mid-season wasn't with the team for its playoff run
-      const playoff = player.leftFor ? undefined : team.playoff
-      stints.push({ ...stint, player, playoff })
+      stints.push({ ...stint, player })
     }
     return [...postseasonOnly, ...chainStints(stints)]
   })

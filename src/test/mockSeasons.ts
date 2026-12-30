@@ -29,29 +29,32 @@ export function mockSeasonModule(
 }
 
 // Two fixture seasons: a 26-week season and one shorter than the zoom window
-export const mockSeasons = mockSeasonModule(
-  {
-    long: {
-      season: 'long',
-      source: 'nba',
-      maxWeek: 26,
-      rankings: buildRankings(26),
-      playoffs: PLAYOFFS,
-      playoffSeries: PLAYOFF_SERIES,
-      summaries: { bos: 'Boston led from the first week.' },
-      rosters: ROSTERS,
-      coaches: COACHES,
-      playoffStats: PLAYOFF_STATS,
-    },
-    short: {
-      season: 'short',
-      source: 'espn',
-      maxWeek: 8,
-      rankings: buildRankings(8),
-      rosters: {
-        det: [{ ...ROSTERS.bos![0], g: 70, pts: 21, awards: undefined }],
+export const buildMockSeasons = (long: string, short: string) =>
+  mockSeasonModule(
+    {
+      [long]: {
+        season: long,
+        source: 'nba',
+        maxWeek: 26,
+        rankings: buildRankings(26),
+        playoffs: PLAYOFFS,
+        playoffSeries: PLAYOFF_SERIES,
+        summaries: { bos: 'Boston led from the first week.' },
+        rosters: ROSTERS,
+        coaches: COACHES,
+        playoffStats: PLAYOFF_STATS,
+      },
+      [short]: {
+        season: short,
+        source: 'espn',
+        maxWeek: 8,
+        rankings: buildRankings(8),
+        rosters: {
+          det: [{ ...ROSTERS.bos![0], g: 70, pts: 21, awards: undefined }],
+        },
       },
     },
-  },
-  { long: 'bos' }
-)
+    { [long]: 'bos' }
+  )
+
+export const mockSeasons = buildMockSeasons('long', 'short')

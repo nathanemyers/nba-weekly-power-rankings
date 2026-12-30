@@ -8,7 +8,8 @@ import { Team } from 'types'
 
 vi.mock(
   'data/seasons',
-  async () => (await import('test/mockSeasons')).mockSeasons
+  async () =>
+    (await import('test/mockSeasons')).buildMockSeasons('2021-22', '2020-21')
 )
 
 vi.mock('data/drafts.json', () => ({
@@ -39,7 +40,7 @@ afterEach(cleanup)
 describe('Player history', () => {
   it('opens from a player name in the roster pane', async () => {
     const user = userEvent.setup()
-    const { router, store } = await renderWithRouter(['/long'])
+    const { router, store } = await renderWithRouter(['/2021-22'])
     await settle()
     act(() => {
       store.dispatch(setPinnedTeams([Team.Boston]))
@@ -56,14 +57,15 @@ describe('Player history', () => {
     expect(path(router)).toBe('/playerHistory/piercpa01')
     expect(
       bodyRows().map((row) => within(row).getAllByRole('cell')[0].textContent)
-    ).toEqual(['long', 'Playoffs', 'short', '1998'])
+    ).toEqual(['2021-22', '2022', '2020-21', '1998'])
     expect(
       within(bodyRows()[2]).getByText('Detroit Pistons')
     ).toBeInTheDocument()
-    expect(ratings(bodyRows()[0]).slice(3, -1)).toEqual(rosterRatings)
+    expect(ratings(bodyRows()[0]).slice(2, -1)).toEqual(rosterRatings)
     expect(
-      within(bodyRows()[0]).getByRole('img', { name: 'NBA champion' })
-    ).toHaveTextContent('💍')
+      screen.queryByRole('columnheader', { name: 'Playoffs' })
+    ).toBeNull()
+    expect(within(bodyRows()[0]).queryByText('NBA champion')).toBeNull()
     expect(within(bodyRows()[2]).queryByRole('img')).toBeNull()
     expect(
       within(within(bodyRows()[0]).getByRole('list', { name: 'Season awards' }))
@@ -86,9 +88,9 @@ describe('Player history', () => {
     ])
     await settle()
     await user.click(
-      await screen.findByRole('row', { name: 'Detroit Pistons short season' })
+      await screen.findByRole('row', { name: 'Detroit Pistons 2020-21 season' })
     )
-    await waitFor(() => expect(path(router)).toBe('/short'))
+    await waitFor(() => expect(path(router)).toBe('/2020-21'))
     expect(getPinnedTeams(store.getState())).toEqual([Team.Detroit])
 
     await act(() => router.navigate(-1))
@@ -102,53 +104,54 @@ describe('Player history', () => {
     ])
     await settle()
     const row = await screen.findByRole('row', {
-      name: 'Boston Celtics long season',
+      name: 'Boston Celtics 2021-22 season',
     })
     row.focus()
     await user.keyboard('{Enter}')
-    await waitFor(() => expect(path(router)).toBe('/long'))
+    await waitFor(() => expect(path(router)).toBe('/2021-22'))
     expect(getPinnedTeams(store.getState())).toEqual([Team.Boston])
   })
 
   it('shows postseason averages under their season, always rated', async () => {
     await renderWithRouter(['/playerHistory/piercpa01'])
     const line = await screen.findByRole('row', {
-      name: 'Boston Celtics long playoffs',
+      name: 'Boston Celtics 2021-22 playoffs',
     })
     expect(bodyRows().indexOf(line)).toBe(1)
     const cells = within(line).getAllByRole('cell')
     expect(cells.map((cell) => cell.textContent)).toEqual([
-      'Playoffs', 'Boston Celtics', '', 'SF', '30', '5', '38.2', '21.3', '5.1', '4.5', '1.3', '0.1', '–', '',
+      '2022', 'Boston Celtics💍NBA champion', 'SF', '30', '5', '38.2', '21.3', '5.1', '4.5', '1.3', '0.1', '–', '',
     ])
-    expect(ratings(line).slice(7, 13)).toEqual([
+    expect(ratings(line).slice(6, 12)).toEqual([
       'elite', 'fair', 'good', 'good', 'poor', null,
     ])
     // Unchanged and missing stats get no chevron
     expect(
       cells.map((cell) => within(cell).queryByRole('img')?.title)
     ).toEqual([
-      ...Array(6).fill(undefined),
+      ...Array(5).fill(undefined),
       'Up from 35.9 in the regular season',
       'Up from 19.6 in the regular season',
       ...Array(3).fill(undefined),
       'Down from 0.5 in the regular season',
       ...Array(2).fill(undefined),
     ])
-    expect(within(cells[7]).getByRole('img')).toHaveClass('text-stat-good')
-    expect(within(cells[11]).getByRole('img')).toHaveClass('text-stat-poor')
+    expect(within(cells[6]).getByRole('img')).toHaveClass('text-stat-good')
+    expect(within(cells[10]).getByRole('img')).toHaveClass('text-stat-poor')
     expect(
-      screen.queryByRole('row', { name: 'Detroit Pistons short playoffs' })
+      screen.queryByRole('row', { name: 'Detroit Pistons 2020-21 playoffs' })
     ).toBeNull()
   })
 
   it('shows a postseason without a regular season on its own line', async () => {
     await renderWithRouter(['/playerHistory/billuch01'])
     const line = await screen.findByRole('row', {
-      name: 'Miami Heat long playoffs',
+      name: 'Miami Heat 2021-22 playoffs',
     })
     const [season, team] = within(line).getAllByRole('cell')
-    expect(season).toHaveTextContent(/^longPlayoffs$/)
+    expect(season).toHaveTextContent(/^2021-222022$/)
     expect(team).toHaveTextContent('Miami Heat')
+    expect(team).toHaveTextContent('Lost in the second round')
     expect(ratings(line)).not.toContain('unrated')
     expect(
       within(line).queryByRole('img', { name: /regular season/ })
@@ -161,20 +164,20 @@ describe('Player history', () => {
       '/playerHistory/billuch01',
     ])
     const line = await screen.findByRole('row', {
-      name: 'Miami Heat long playoffs',
+      name: 'Miami Heat 2021-22 playoffs',
     })
     if (how === 'click') await user.click(line)
     else {
       line.focus()
       await user.keyboard('{Enter}')
     }
-    await waitFor(() => expect(path(router)).toBe('/long'))
+    await waitFor(() => expect(path(router)).toBe('/2021-22'))
     expect(getPinnedTeams(store.getState())).toEqual([Team.Miami])
   })
 
   it('goes back to the last season chart with its teams still pinned', async () => {
     const user = userEvent.setup()
-    const { router, store } = await renderWithRouter(['/short'])
+    const { router, store } = await renderWithRouter(['/2020-21'])
     await settle()
     act(() => {
       store.dispatch(setPinnedTeams([Team.Detroit]))
@@ -186,7 +189,7 @@ describe('Player history', () => {
     await screen.findByRole('heading', { level: 1, name: 'Joe Scrub' })
 
     await user.click(screen.getByRole('link', { name: 'Back to chart' }))
-    await waitFor(() => expect(path(router)).toBe('/short'))
+    await waitFor(() => expect(path(router)).toBe('/2020-21'))
     expect(getPinnedTeams(store.getState())).toEqual([Team.Detroit])
   })
 
@@ -200,7 +203,6 @@ describe('Player history', () => {
     ).toEqual([
       '1998',
       'Boston Celtics',
-      '',
       'Drafted 1st Round 10th pick',
     ])
 
@@ -213,7 +215,7 @@ describe('Player history', () => {
     await renderWithRouter(['/playerHistory/piercpa01'])
     expect(screen.getByRole('link', { name: 'Back to chart' })).toHaveAttribute(
       'href',
-      '/long'
+      '/2021-22'
     )
   })
 

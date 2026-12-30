@@ -4,6 +4,7 @@ import {
   getPlayerHistory,
   searchPlayers,
   type PlayerSummary,
+  playoffYear,
 } from './playerHistory'
 import { loadAllSeasons, type Season } from './seasonData'
 import { PlayoffStage, Team, type RosterEntry } from 'types'
@@ -54,12 +55,15 @@ describe('getPlayerHistory', () => {
     ])
   })
 
-  it("gives a stint its team's playoff finish unless the player left mid-season", async () => {
+  it("gives a stint its team's playoff finish only if the player appeared in the playoffs", async () => {
     const seasons = await loadAllSeasons()
     expect(
       getPlayerHistory(seasons, 'piercpa01').map((stint) => stint.playoff)
     ).toEqual([PlayoffStage.Champion, undefined])
     expect(getPlayerHistory(seasons, 'scrubjo01')[0].playoff).toBeUndefined()
+    expect(getPlayerHistory(seasons, 'billuch01')[0].playoff).toBe(
+      PlayoffStage.SecondRound
+    )
   })
 
   it("adds a player's postseason to the team they played it with", async () => {
@@ -147,4 +151,11 @@ describe('searchPlayers', () => {
     expect(ids('  ')).toEqual([])
     expect(ids('s', 2)).toEqual(['curryst01', 'curryse01'])
   })
+})
+
+it.each([
+  ['2021-22', 2022],
+  ['1999-00', 2000],
+])('dates the %s playoffs to %i', (season, year) => {
+  expect(playoffYear(season)).toBe(year)
 })

@@ -20,7 +20,7 @@ A visitor on a player's history page wants to see how the player performed in th
 
 **Acceptance Scenarios**:
 
-1. **Given** a season in which the player appeared in at least one postseason game, **When** the history table is shown, **Then** an indented line labeled "Playoffs" appears directly under that season's regular season row with the player's postseason games, minutes per game, and other averages.
+1. **Given** a season in which the player appeared in at least one postseason game, **When** the history table is shown, **Then** a line in muted text labeled with the year the playoffs were played (2022 for 2021-22) appears directly under that season's regular season row with the player's postseason games, minutes per game, and other averages.
 2. **Given** a season in which the player appeared in no postseason games, **When** the history table is shown, **Then** no postseason line appears for that season, even if the team made the playoffs.
 3. **Given** a player who played for two or more teams in a season, **When** they also played in the postseason, **Then** the postseason line appears only under the row for the team they played with in the postseason.
 4. **Given** a postseason line, **When** the visitor clicks it or presses Enter while it is focused, **Then** the main chart opens for that season with that team selected, the same as the regular season row above it.
@@ -94,10 +94,10 @@ A visitor wants to know where a player was drafted. The last row of the history 
 **Postseason lines**
 
 - **FR-010**: The history table MUST show one postseason line for each season in which the player appeared in at least one postseason game.
-- **FR-011**: A postseason line MUST appear directly under the regular season row for the same season and team, be slightly indented, and be labeled "Playoffs".
+- **FR-011**: A postseason line MUST appear directly under the regular season row for the same season and team, have its label in muted text, and be labeled with the year the playoffs were played (2022 for 2021-22).
 - **FR-012**: A postseason line MUST show the player's postseason values in the same stat columns, with the same units and precision, as regular season rows. This MUST include games played and minutes per game, so visitors can judge how large the sample is.
 - **FR-013**: Postseason lines MUST use the same color thresholds as regular season rows, and MUST be color coded however few games or minutes the player had. The small-sample graying rule MUST apply only to regular season rows, and the color key's description MUST say so.
-- **FR-014**: Playoff finish medals and award badges MUST stay on the regular season row and MUST NOT be repeated on the postseason line.
+- **FR-014**: The team's playoff finish MUST be shown in the Team column of the postseason line. Award badges MUST stay on the regular season row and MUST NOT be repeated on the postseason line.
 - **FR-015**: Activating a postseason line by click or Enter MUST do the same thing as activating the regular season row for that season and team, with the same hover highlight and pointer.
 - **FR-017**: Minutes, points, rebounds, assists, steals, blocks, and PER on a postseason line MUST each show a small green up chevron when higher, or a red down chevron when lower, than on the regular season row above it. Equal or missing values, and lines with no regular season row, MUST show none.
 - **FR-016**: Regular season rows MUST keep their current values, order, and behavior.

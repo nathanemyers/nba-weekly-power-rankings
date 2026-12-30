@@ -11,7 +11,7 @@ export default function DraftRow(props: { draft: DraftRecord }) {
 
   return (
     <TableRow aria-label="Draft" className="hover:bg-transparent">
-      <TableCell className="sticky left-0 w-24 min-w-24 bg-background font-medium">
+      <TableCell className="sticky left-0 w-24 min-w-24 bg-background text-right font-medium">
         {pick ? pick.year : 'Undrafted'}
       </TableCell>
       <TableCell className="sticky left-24 bg-background">
@@ -26,7 +26,6 @@ export default function DraftRow(props: { draft: DraftRecord }) {
           </span>
         )}
       </TableCell>
-      <TableCell />
       <StatSpanCell others={1}>
         {pick &&
           `Drafted ${ordinal(pick.round)} Round ${ordinal(pick.pick)} pick`}
