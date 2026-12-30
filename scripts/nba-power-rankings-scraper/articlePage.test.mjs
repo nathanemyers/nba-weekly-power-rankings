@@ -79,6 +79,12 @@ describe('validateWeeklyRankings', () => {
     expect(() => validateWeeklyRankings(parse({ teamIds: TEAM_IDS.slice(0, 29) }))).toThrow(/29 teams/)
   })
 
+  it('rejects a partial week published under a v2 slug', () => {
+    const teamIds = TEAM_IDS.slice(0, 29)
+    expect(() => validateWeeklyRankings(parse({ slug: 'power-rankings-2026-27-week-6_v2', teamIds }))).toThrow(/29 teams/)
+    expect(() => validateWeeklyRankings(parse({ slug: 'power-rankings-2026-27-week-12-v2', teamIds }))).toThrow(/29 teams/)
+  })
+
   it('rejects a duplicated team', () => {
     expect(() => validateWeeklyRankings(parse({ teamIds: [...TEAM_IDS.slice(0, 29), TEAM_IDS[0]] }))).toThrow(/duplicated/)
   })

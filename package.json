@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build:rankings": "node scripts/build-rankings.mjs",
+    "refresh:current": "node scripts/refresh-current-season.mjs",
     "build:summaries": "node scripts/build-summaries.mjs",
     "check:storylines": "node scripts/storylines/validate.mjs",
     "status:storylines": "node scripts/storylines/status.mjs",

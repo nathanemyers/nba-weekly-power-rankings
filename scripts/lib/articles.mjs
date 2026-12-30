@@ -14,11 +14,15 @@ export const TEAM_SLUGS = {
   1610612762: 'uta', 1610612764: 'was',
 }
 
+/** Whether an NBA.com index row is a numbered week with rankings, the only kind the app shows. */
+export const isRankedWeek = (row) =>
+  row.week != null && row.hasStructuredRankings && /power rankings/i.test(row.title)
+
 // Returns { [season]: { maxWeek, weekCount, teams: { [slug]: [{ week, rank, teamName, summaryText }] } } }
 export function loadSeasonEntries(dataDir) {
   const index = JSON.parse(readFileSync(join(dataDir, 'index.json'), 'utf8'))
   const weeklyArticles = index
-    .filter((a) => a.week != null && a.hasStructuredRankings && /power rankings/i.test(a.title))
+    .filter(isRankedWeek)
     .sort((a, b) => a.week - b.week)
 
   const seasons = {}

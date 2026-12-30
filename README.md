@@ -32,6 +32,18 @@ npm run build:rankings
 
 Raw data lives in one folder per source. `npm run scrape:powerRankings` fills `data/raw/nba/` from NBA.com, `npm run scrape:playoffs` fills `data/raw/basketball-reference/`, and `npm run scrape:espnPowerRankings` fills `data/raw/espn/` with ESPN's 2003-04 to 2015-16 rankings. `scrape:playoffs` also stores each series' score, which the playoff series badges show, and re-fetches any saved season that doesn't have scores yet. `npm run scrape:rosters` fills `data/raw/basketball-reference/rosters/` with each season's regular-season player stats and head coaches for the roster pane; it skips saved seasons, `-- --season 2025-26` re-fetches one season, and `-- --force` re-fetches all of them.
 
+### Weekly refresh
+
+The **Weekly refresh** workflow (`.github/workflows/weekly-refresh.yml`) keeps the current season up to date. It runs every Tuesday and Friday at 15:00 UTC, and you can start it by hand under Actions → Weekly refresh → Run workflow.
+
+- **What it updates**: new weekly rankings from NBA.com, the current season's rosters and coaches, and the app data under `data/processed/seasons/`. If there is no new week, it stops without changing anything.
+- **How it publishes**: it opens a pull request from `data/weekly-refresh`. Once lint, tests, and the build pass, it merges the pull request and starts a deploy. If a check fails, the pull request stays open with a link to the run.
+- **What it never does**: AI summaries, storylines, and playoff results are still updated by hand.
+
+If NBA.com or Basketball-Reference blocks GitHub's runners, run the same refresh locally with `npm run refresh:current` and open the pull request yourself.
+
+GitHub may turn off the schedule after 60 days without repository activity, which can happen in the offseason. Turn it back on under Actions → Weekly refresh.
+
 ## Storylines
 
 Completed seasons can have curated storylines: links to articles about each team's season, plus featured league-wide storylines that show in the Storylines tab. They are gathered with the `season-storylines` Claude Code skill, which the maintainer runs by hand (never in CI):

@@ -2,7 +2,7 @@ import { fetchTextWithRetry } from '../lib/http.mjs'
 import { htmlToText } from '../lib/htmlToText.mjs'
 import { TEAM_SLUGS } from '../lib/articles.mjs'
 
-const WEEKLY_SLUG_RE = /^power-rankings-\d{4}-\d{2}-week-\d+$/
+const WEEKLY_SLUG_RE = /^power-rankings-\d{4}-\d{2}-week-\d+(?:[-_]v\d+)?$/
 const TEAM_HEADER_RE = /<h4>#(\d+)([\s\S]*?)<\/h4>/g
 
 const NEXT_DATA_RE =

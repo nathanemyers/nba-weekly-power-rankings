@@ -114,7 +114,7 @@ description: "Task list for Current Season Support and Weekly Rankings Refresh"
 
 **Independent Test**: With US1 data present, open `/` in a fresh browser and land on `/2026-27`. `/2018-19` stays put, and `/1999-00` goes to `/2026-27`.
 
-- [ ] T018 [P] [US2] Extend `src/data/seasonData.test.ts`: `latestSeason` equals the first `seasonIndex` entry, and a season whose raw articles have no structured numbered week is never in the index. Cover the second part in a small `scripts/lib/articles.test.mjs` asserting `loadSeasonEntries` skips unstructured and `week: null` articles, using a temp dir fixture (FR-006, R8).
+- [X] T018 [P] [US2] Extend `src/data/seasonData.test.ts`: `latestSeason` equals the first `seasonIndex` entry, and a season whose raw articles have no structured numbered week is never in the index. Cover the second part in a small `scripts/lib/articles.test.mjs` asserting `loadSeasonEntries` skips unstructured and `week: null` articles, using a temp dir fixture (FR-006, R8).
 - [X] T019 [P] [US2] Check that the existing tests in `src/App.test.tsx` ("lands on the latest season from the base address", "sends an unknown season to the latest season") cover FR-006 and FR-007. Add a case that a known older season address stays on that season, if one doesn't exist yet.
 - [X] T020 [US2] Manually confirm quickstart.md §3's routing checks against the dev server. No routing code change is expected. If any check fails, fix it in `src/routes.tsx`.
 
@@ -128,7 +128,7 @@ description: "Task list for Current Season Support and Weekly Rankings Refresh"
 
 **Independent Test**: quickstart.md §4 locally, then §5 with a manual workflow run.
 
-- [ ] T021 [US3] Create `scripts/refresh-current-season.mjs` following `contracts/refresh-command.md`:
+- [X] T021 [US3] Create `scripts/refresh-current-season.mjs` following `contracts/refresh-command.md`:
   1. Run the scraper (import `scrape` from `scripts/nba-power-rankings-scraper/scrape.mjs` with the default 10-year window, `outDir` `data/raw/nba`, and `--delay-ms` passthrough, default 400). If `failed > 0`, exit non-zero.
   2. From `fetchedSlugs`, keep the ones matching `^power-rankings-(\d{4}-\d{2})-week-(\d+)$`. If there are none, print `refresh: changed=false season=- weeks=-` and exit 0 without touching files.
   3. Otherwise set `season` to the newest captured season and `weeks` to its sorted captured week numbers. Run `node scripts/scrape-rosters.mjs --season <season>`, then `node scripts/build-rankings.mjs` (child processes with `stdio: 'inherit'`; exit non-zero if either fails).
@@ -136,9 +136,11 @@ description: "Task list for Current Season Support and Weekly Rankings Refresh"
   5. If `process.env.GITHUB_OUTPUT` is set, append `changed=`, `season=`, and `weeks=` lines to it.
 
   Never call `build-summaries` or anything in `scripts/storylines/` (FR-015).
-- [ ] T022 [US3] Add `"refresh:current": "node scripts/refresh-current-season.mjs"` to `scripts` in `package.json`.
-- [ ] T023 [US3] Run `npm run refresh:current` right after T017. Confirm `changed=false` and that `git status --porcelain data/` is empty (SC-005).
-- [ ] T024 [US3] Create `.github/workflows/weekly-refresh.yml` following `contracts/weekly-refresh-workflow.md`:
+
+  **As built**: step 2 compares `index.json` before and after the scrape (`scripts/lib/refresh.mjs`), as the contract describes, instead of matching `fetchedSlugs`. The slug pattern would miss weeks published as `week-12-v2` or `week-6_v2`, and `fetchedSlugs` always includes 2025-26 week 6, which NBA.com lists under two addresses. The 30-team check now covers `v2` slugs too.
+- [X] T022 [US3] Add `"refresh:current": "node scripts/refresh-current-season.mjs"` to `scripts` in `package.json`.
+- [X] T023 [US3] Run `npm run refresh:current` right after T017. Confirm `changed=false` and that `git status --porcelain data/` is empty (SC-005). Done 2026-12-29: the first run found weeks 5–11, and a second run reported `changed=false` and left `data/` unchanged. The new weeks were not committed, so the first workflow run (T029) can publish them.
+- [X] T024 [US3] Create `.github/workflows/weekly-refresh.yml` following `contracts/weekly-refresh-workflow.md`:
   - `on: schedule: - cron: '0 15 * * 2,5'` and `workflow_dispatch`.
   - `concurrency: { group: weekly-refresh, cancel-in-progress: false }`.
   - `permissions: contents: write, pull-requests: write, actions: write`.
@@ -154,14 +156,14 @@ description: "Task list for Current Season Support and Weekly Rankings Refresh"
     8. On success, `gh pr merge data/weekly-refresh --merge --delete-branch`, then `gh workflow run deploy.yml --ref master`.
 
   No `ANTHROPIC_API_KEY` or other secrets.
-- [ ] T025 [US3] Add a "Weekly refresh" section to `README.md` under "Refreshing data" (FR-018). Cover:
+- [X] T025 [US3] Add a "Weekly refresh" section to `README.md` under "Refreshing data" (FR-018). Cover:
   - when it runs (Tue and Fri 15:00 UTC) and how to start it by hand (Actions → Weekly refresh → Run workflow)
   - what it updates (new NBA.com weeks, current-season rosters, season data)
   - how it publishes (a pull request from `data/weekly-refresh` that merges itself and deploys once lint, tests, and build pass, or stays open on failure)
   - what it never does (AI summaries, storylines, playoffs)
   - `npm run refresh:current` as the local fallback if a source blocks GitHub's runners
   - that GitHub may turn off the schedule after 60 inactive days in the offseason
-- [ ] T026 [US3] Run the workflow file through a syntax check (`npx --yes @action-validator/cli .github/workflows/weekly-refresh.yml` if available, otherwise `python3 -c "import yaml,sys;yaml.safe_load(open(sys.argv[1]))" .github/workflows/weekly-refresh.yml`). Commit with the message `Add weekly power rankings refresh job`.
+- [X] T026 [US3] Run the workflow file through a syntax check (`npx --yes @action-validator/cli .github/workflows/weekly-refresh.yml` if available, otherwise `python3 -c "import yaml,sys;yaml.safe_load(open(sys.argv[1]))" .github/workflows/weekly-refresh.yml`). Commit with the message `Add weekly power rankings refresh job`.
 
 **Checkpoint**: Once merged to `master`, the job can run (quickstart §5, recorded in T029).
 
@@ -169,8 +171,8 @@ description: "Task list for Current Season Support and Weekly Rankings Refresh"
 
 ## Phase 6: Polish & Cross-Cutting Concerns
 
-- [ ] T027 [P] Update the "Data pipeline" bullet under Hosting & Technology Constraints in `.specify/memory/constitution.md` only if it lists the npm data scripts exhaustively. Otherwise leave the constitution alone. Do not amend principles.
-- [ ] T028 Run the full quickstart.md §1–§4 end to end and `npm test && npm run lint && npm run build` one final time. Make sure `git status` is clean except for intended changes.
+- [X] T027 [P] Update the "Data pipeline" bullet under Hosting & Technology Constraints in `.specify/memory/constitution.md` only if it lists the npm data scripts exhaustively. Otherwise leave the constitution alone. Do not amend principles.
+- [X] T028 Run the full quickstart.md §1–§4 end to end and `npm test && npm run lint && npm run build` one final time. Make sure `git status` is clean except for intended changes.
 - [ ] T029 After the maintainer merges to `master`: start **Weekly refresh** by hand (quickstart.md §5) and record the result (no-op, merged pull request plus deploy, or which source blocked the runner) in the pull request or README.
 
 ---
