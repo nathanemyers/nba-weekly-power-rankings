@@ -36,7 +36,7 @@ export const RosterEntrySchema = z.object({
   stl: z.number().min(0),
   blk: z.number().min(0),
   tov: z.number().min(0),
-  per: z.number().nullable(),
+  bpm: z.number().nullable(),
   joinedFrom: z.enum(Team).optional(),
   leftFor: z.enum(Team).optional(),
   awards: z

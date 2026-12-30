@@ -259,7 +259,7 @@ describe('getTopPlayersByMinutes', () => {
     stl: 0,
     blk: 0,
     tov: 0,
-    per: null,
+    bpm: null,
     awards: [],
   })
   const names = (roster: RosterEntry[] | undefined) =>

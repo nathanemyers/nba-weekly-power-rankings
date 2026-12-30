@@ -117,7 +117,7 @@ describe('two-column layout', () => {
     expect(seasonButton('plain')).not.toHaveAttribute('aria-current')
   })
 
-  it('shows the top players by total minutes with rated PER, linked to their history', async () => {
+  it('shows the top players by total minutes with rated BPM, linked to their history', async () => {
     const user = userEvent.setup()
     const { router } = await renderWithRouter(['/teamHistory/bos'])
     const list = await screen.findByRole('list', {
@@ -125,10 +125,10 @@ describe('two-column layout', () => {
     })
     const links = within(list).getAllByRole('link')
     expect(links.map((link) => link.getAttribute('aria-label'))).toEqual([
-      'Paul Pierce, PER 19.8',
-      'Kevin Garnett, PER 25.3',
-      'Joe Moves, PER 15.0',
-      'Joe Scrub, PER –',
+      'Paul Pierce, Box Plus/Minus 2.1',
+      'Kevin Garnett, Box Plus/Minus 8.2',
+      'Joe Moves, Box Plus/Minus -0.5',
+      'Joe Scrub, Box Plus/Minus –',
     ])
     expect(
       links.map((link) =>

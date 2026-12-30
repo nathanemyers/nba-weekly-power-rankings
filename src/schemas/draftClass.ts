@@ -7,7 +7,7 @@ const CareerSeasonSchema = z.object({
   season: SeasonNameSchema,
   g: z.int().min(1),
   mpg: z.number().min(0),
-  per: z.number().nullable(),
+  bpm: z.number().nullable(),
 })
 
 const CareerSchema = z.object({

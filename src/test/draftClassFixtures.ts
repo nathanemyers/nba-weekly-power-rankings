@@ -16,10 +16,10 @@ export const DRAFT_CLASS: DraftClass = {
       age: 21,
       career: {
         seasons: [
-          { season: '2009-10', g: 80, mpg: 36, per: 16.3 },
-          { season: '2010-11', g: 74, mpg: 34, per: 19.4 },
-          { season: '2011-12', g: 26, mpg: 28, per: 21.2 },
-          { season: '2012-13', g: 78, mpg: 38, per: 21.3 },
+          { season: '2009-10', g: 80, mpg: 36, bpm: -0.5 },
+          { season: '2010-11', g: 74, mpg: 34, bpm: 2.0 },
+          { season: '2011-12', g: 26, mpg: 28, bpm: 3.5 },
+          { season: '2012-13', g: 78, mpg: 38, bpm: 5.6 },
         ],
         teams: [Team.GoldenState],
         titles: [Team.GoldenState, Team.GoldenState],
@@ -34,8 +34,8 @@ export const DRAFT_CLASS: DraftClass = {
       playerId: 'journre01',
       career: {
         seasons: [
-          { season: '2009-10', g: 40, mpg: 15, per: 12 },
-          { season: '2011-12', g: 5, mpg: 4, per: 48 },
+          { season: '2009-10', g: 40, mpg: 15, bpm: -2.0 },
+          { season: '2011-12', g: 5, mpg: 4, bpm: 20.0 },
         ],
         teams: [Team.Washington, Team.Boston, Team.Miami],
         titles: [],
@@ -50,7 +50,7 @@ export const DRAFT_CLASS: DraftClass = {
       teamId: Team.Miami,
       playerId: 'seasoon01',
       career: {
-        seasons: [{ season: '2009-10', g: 50, mpg: 20, per: 15 }],
+        seasons: [{ season: '2009-10', g: 50, mpg: 20, bpm: -1.0 }],
         teams: [Team.Miami],
         titles: [Team.Miami],
         retired: 2010,

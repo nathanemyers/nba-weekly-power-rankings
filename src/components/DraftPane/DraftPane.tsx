@@ -1,6 +1,7 @@
 import { Suspense, use } from 'react'
 import { loadDraftClass } from '@/data/draftClasses'
 import {
+  BPM_DESCRIPTION,
   MIN_RATED_GAMES,
   MIN_RATED_MINUTES,
 } from 'components/PlayerStats/statRating'
@@ -31,7 +32,8 @@ function DraftClassList(props: { year: number }) {
       <div>
         <h2 className="text-lg font-semibold">{year} NBA Draft</h2>
         <p className="text-sm text-muted-foreground">
-          Lines show PER by season. Gray means under {MIN_RATED_GAMES} games or{' '}
+          Lines show +/- (Box Plus/Minus) by season, where 0 is a league-average
+          player. Gray means under {MIN_RATED_GAMES} games or{' '}
           {MIN_RATED_MINUTES} minutes per game.
         </p>
       </div>
@@ -52,7 +54,9 @@ function DraftClassList(props: { year: number }) {
                     Player
                   </TableHead>
                   <TableHead className="w-14 text-right">Age</TableHead>
-                  <TableHead className="w-40">PER</TableHead>
+                  <TableHead className="w-40" title={BPM_DESCRIPTION}>
+                    +/-
+                  </TableHead>
                   <TableHead>Teams</TableHead>
                   <TableHead className="w-16 text-right">Years</TableHead>
                   <TableHead className="w-20">Retired</TableHead>
