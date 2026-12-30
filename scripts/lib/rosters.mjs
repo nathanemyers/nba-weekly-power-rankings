@@ -16,7 +16,7 @@ export function slugForAbbr(abbr) {
 
 const TEXT_STATS = ['name_display', 'pos', 'team_name_abbr', 'awards', 'coach', 'team']
 
-function decodeEntities(text) {
+export function decodeEntities(text) {
   return text
     .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
     .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
@@ -34,9 +34,11 @@ function cellValue(stat, inner) {
   return text
 }
 
-// Rows of one table, cut at its own </table> so the playoff table that follows is never read
-function tableRows(html, tableId) {
-  const uncommented = html.replace(/<!--|-->/g, '')
+const uncomment = (html) => html.replace(/<!--|-->/g, '')
+
+/** Rows of one table, cut at its own </table> so the table that follows is never read. */
+export function tableRows(html, tableId) {
+  const uncommented = uncomment(html)
   const start = uncommented.indexOf(`id="${tableId}"`)
   if (start === -1) throw new Error(`No table "${tableId}" on page`)
   const table = uncommented.slice(start, uncommented.indexOf('</table>', start))
@@ -61,6 +63,20 @@ export function parseStatsTable(html, tableId) {
   }
   if (rows.length === 0) throw new Error(`No player rows in table "${tableId}"`)
   return rows
+}
+
+/** Reads the postseason tables that share a page with the regular season ones, or returns nothing before a season has them. */
+export function parsePostseasonTables(perGameHtml, advancedHtml) {
+  const hasPerGame = uncomment(perGameHtml).includes('id="per_game_stats_post"')
+  const hasAdvanced = uncomment(advancedHtml).includes('id="advanced_post"')
+  if (!hasPerGame && !hasAdvanced) return {}
+  if (!hasPerGame || !hasAdvanced) {
+    throw new Error(`Found only the postseason ${hasPerGame ? 'per-game' : 'advanced'} table`)
+  }
+  return {
+    perGamePost: parseStatsTable(perGameHtml, 'per_game_stats_post'),
+    advancedPost: parseStatsTable(advancedHtml, 'advanced_post'),
+  }
 }
 
 /** Reads every coach-team row of the league coaches table in page order, which is the order they coached each team. */
@@ -94,6 +110,27 @@ function seasonAwards(text, name) {
   return awards
 }
 
+// One player's stats with one team, checked, from their per-game and advanced rows
+function statEntry(row, advanced, name) {
+  if (!advanced) throw new Error(`${name}: no advanced stats row`)
+  if (!(row.games >= 1)) throw new Error(`${name}: ${row.games} games`)
+  if (!(row.games_started >= 0 && row.games_started <= row.games)) {
+    throw new Error(`${name}: ${row.games_started} starts in ${row.games} games`)
+  }
+  const entry = {
+    id: row.playerId, name: row.name_display, pos: row.pos ?? '', age: row.age, g: row.games, gs: row.games_started,
+  }
+  for (const [field, stat] of Object.entries(PER_GAME_FIELDS)) {
+    const value = row[stat] ?? 0
+    if (value < 0) throw new Error(`${name}: negative ${field} ${value}`)
+    entry[field] = value
+  }
+  entry.per = advanced.per ?? null
+  return entry
+}
+
+const byMinutes = (a, b) => b.mpg - a.mpg || b.g - a.g || a.name.localeCompare(b.name)
+
 /** Turns a raw season into each team's roster for the app, sorted by minutes per game, then games, then name, and checks every entry. */
 export function teamRosters(raw, season) {
   const advancedByStint = {}
@@ -124,21 +161,7 @@ export function teamRosters(raw, season) {
     const slug = slugForAbbr(row.team_name_abbr)
     const name = `${season} ${slug} ${row.name_display} (${row.playerId})`
     const advanced = advancedByStint[`${row.playerId}|${row.team_name_abbr}`]
-    if (!advanced) throw new Error(`${name}: no advanced stats row`)
-    if (!(row.games >= 1)) throw new Error(`${name}: ${row.games} games`)
-    if (!(row.games_started >= 0 && row.games_started <= row.games)) {
-      throw new Error(`${name}: ${row.games_started} starts in ${row.games} games`)
-    }
-
-    const entry = {
-      id: row.playerId, name: row.name_display, pos: row.pos ?? '', age: row.age, g: row.games, gs: row.games_started,
-    }
-    for (const [field, stat] of Object.entries(PER_GAME_FIELDS)) {
-      const value = row[stat] ?? 0
-      if (value < 0) throw new Error(`${name}: negative ${field} ${value}`)
-      entry[field] = value
-    }
-    entry.per = advanced.per ?? null
+    const entry = statEntry(row, advanced, name)
     const stints = stintsByPlayer[row.playerId]
     const index = stints.indexOf(row.team_name_abbr)
     if (stints.lastIndexOf(row.team_name_abbr) !== index) throw new Error(`${name}: two rows for one team`)
@@ -153,9 +176,46 @@ export function teamRosters(raw, season) {
   }
 
   for (const slug of Object.keys(rosters)) {
-    rosters[slug].sort((a, b) => b.mpg - a.mpg || b.g - a.g || a.name.localeCompare(b.name))
+    rosters[slug].sort(byMinutes)
   }
   return rosters
+}
+
+/** Turns a raw season's postseason tables into each team's player stats, and checks them against the finished bracket if there is one. */
+export function teamPostseasonStats(raw, season, bracket) {
+  if (!raw.perGamePost) {
+    if (bracket) throw new Error(`${season}: no postseason stats, run npm run scrape:rosters`)
+    return {}
+  }
+  const advancedByStint = {}
+  for (const row of raw.advancedPost) advancedByStint[`${row.playerId}|${row.team_name_abbr}`] = row
+
+  const stats = {}
+  const seen = {}
+  for (const row of raw.perGamePost) {
+    const slug = slugForAbbr(row.team_name_abbr)
+    const name = `${season} postseason ${slug} ${row.name_display} (${row.playerId})`
+    if (seen[row.playerId]) throw new Error(`${name}: already listed with ${seen[row.playerId]}`)
+    seen[row.playerId] = slug
+    ;(stats[slug] ??= []).push(statEntry(row, advancedByStint[`${row.playerId}|${row.team_name_abbr}`], name))
+  }
+
+  if (bracket) {
+    const games = {}
+    for (const series of bracket.rounds.flatMap((round) => round.series)) {
+      for (const slug of series.teams) games[slug] = (games[slug] ?? 0) + series.winnerWins + series.loserWins
+    }
+    for (const slug of Object.keys({ ...games, ...stats })) {
+      if (!games[slug]) throw new Error(`${season} ${slug}: postseason stats for a team outside the bracket`)
+      // Five players start every game, so this proves no game is missing
+      const starts = (stats[slug] ?? []).reduce((sum, entry) => sum + entry.gs, 0)
+      if (starts !== games[slug] * 5) {
+        throw new Error(`${season} ${slug}: ${starts} postseason starts, not ${games[slug] * 5} for ${games[slug]} games`)
+      }
+    }
+  }
+  for (const entries of Object.values(stats)) entries.sort(byMinutes)
+  return stats
 }
 
 /** Turns a raw season's coach rows into each team's head coaches in the order they coached, with their record for that team, and checks them. */

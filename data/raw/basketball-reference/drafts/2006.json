@@ -1,0 +1,486 @@
+{
+  "year": 2006,
+  "source": "https://www.basketball-reference.com/draft/NBA_2006.html",
+  "picks": [
+    {
+      "round": 1,
+      "pick": 1,
+      "overall": 1,
+      "team": "Toronto Raptors",
+      "playerId": "bargnan01",
+      "name": "Andrea Bargnani"
+    },
+    {
+      "round": 1,
+      "pick": 2,
+      "overall": 2,
+      "team": "Chicago Bulls",
+      "playerId": "aldrila01",
+      "name": "LaMarcus Aldridge"
+    },
+    {
+      "round": 1,
+      "pick": 3,
+      "overall": 3,
+      "team": "Charlotte Bobcats",
+      "playerId": "morriad01",
+      "name": "Adam Morrison"
+    },
+    {
+      "round": 1,
+      "pick": 4,
+      "overall": 4,
+      "team": "Portland Trail Blazers",
+      "playerId": "thomaty01",
+      "name": "Tyrus Thomas"
+    },
+    {
+      "round": 1,
+      "pick": 5,
+      "overall": 5,
+      "team": "Atlanta Hawks",
+      "playerId": "willish02",
+      "name": "Shelden Williams"
+    },
+    {
+      "round": 1,
+      "pick": 6,
+      "overall": 6,
+      "team": "Minnesota Timberwolves",
+      "playerId": "roybr01",
+      "name": "Brandon Roy"
+    },
+    {
+      "round": 1,
+      "pick": 7,
+      "overall": 7,
+      "team": "Boston Celtics",
+      "playerId": "foyera01",
+      "name": "Randy Foye"
+    },
+    {
+      "round": 1,
+      "pick": 8,
+      "overall": 8,
+      "team": "Houston Rockets",
+      "playerId": "gayru01",
+      "name": "Rudy Gay"
+    },
+    {
+      "round": 1,
+      "pick": 9,
+      "overall": 9,
+      "team": "Golden State Warriors",
+      "playerId": "obryapa01",
+      "name": "Patrick O'Bryant"
+    },
+    {
+      "round": 1,
+      "pick": 10,
+      "overall": 10,
+      "team": "Seattle SuperSonics",
+      "playerId": "senesa01",
+      "name": "Mouhamed Sene"
+    },
+    {
+      "round": 1,
+      "pick": 11,
+      "overall": 11,
+      "team": "Orlando Magic",
+      "playerId": "redicjj01",
+      "name": "JJ Redick"
+    },
+    {
+      "round": 1,
+      "pick": 12,
+      "overall": 12,
+      "team": "New Orleans/Oklahoma City Hornets",
+      "playerId": "armsthi01",
+      "name": "Hilton Armstrong"
+    },
+    {
+      "round": 1,
+      "pick": 13,
+      "overall": 13,
+      "team": "Philadelphia 76ers",
+      "playerId": "sefolth01",
+      "name": "Thabo Sefolosha"
+    },
+    {
+      "round": 1,
+      "pick": 14,
+      "overall": 14,
+      "team": "Utah Jazz",
+      "playerId": "brewero02",
+      "name": "Ronnie Brewer"
+    },
+    {
+      "round": 1,
+      "pick": 15,
+      "overall": 15,
+      "team": "New Orleans/Oklahoma City Hornets",
+      "playerId": "simmoce01",
+      "name": "Cedric Simmons"
+    },
+    {
+      "round": 1,
+      "pick": 16,
+      "overall": 16,
+      "team": "Chicago Bulls",
+      "playerId": "carnero01",
+      "name": "Rodney Carney"
+    },
+    {
+      "round": 1,
+      "pick": 17,
+      "overall": 17,
+      "team": "Indiana Pacers",
+      "playerId": "willish03",
+      "name": "Shawne Williams"
+    },
+    {
+      "round": 1,
+      "pick": 18,
+      "overall": 18,
+      "team": "Washington Wizards",
+      "playerId": "pecheol01",
+      "name": "Oleksiy Pecherov"
+    },
+    {
+      "round": 1,
+      "pick": 19,
+      "overall": 19,
+      "team": "Sacramento Kings",
+      "playerId": "doubyqu01",
+      "name": "Quincy Douby"
+    },
+    {
+      "round": 1,
+      "pick": 20,
+      "overall": 20,
+      "team": "New York Knicks",
+      "playerId": "balkmre01",
+      "name": "Renaldo Balkman"
+    },
+    {
+      "round": 1,
+      "pick": 21,
+      "overall": 21,
+      "team": "Phoenix Suns",
+      "playerId": "rondora01",
+      "name": "Rajon Rondo"
+    },
+    {
+      "round": 1,
+      "pick": 22,
+      "overall": 22,
+      "team": "New Jersey Nets",
+      "playerId": "willima03",
+      "name": "Marcus Williams"
+    },
+    {
+      "round": 1,
+      "pick": 23,
+      "overall": 23,
+      "team": "New Jersey Nets",
+      "playerId": "boonejo01",
+      "name": "Josh Boone"
+    },
+    {
+      "round": 1,
+      "pick": 24,
+      "overall": 24,
+      "team": "Memphis Grizzlies",
+      "playerId": "lowryky01",
+      "name": "Kyle Lowry"
+    },
+    {
+      "round": 1,
+      "pick": 25,
+      "overall": 25,
+      "team": "Cleveland Cavaliers",
+      "playerId": "brownsh01",
+      "name": "Shannon Brown"
+    },
+    {
+      "round": 1,
+      "pick": 26,
+      "overall": 26,
+      "team": "Los Angeles Lakers",
+      "playerId": "farmajo01",
+      "name": "Jordan Farmar"
+    },
+    {
+      "round": 1,
+      "pick": 27,
+      "overall": 27,
+      "team": "Phoenix Suns",
+      "playerId": "rodrise01",
+      "name": "Sergio Rodríguez"
+    },
+    {
+      "round": 1,
+      "pick": 28,
+      "overall": 28,
+      "team": "Dallas Mavericks",
+      "playerId": "agerma01",
+      "name": "Maurice Ager"
+    },
+    {
+      "round": 1,
+      "pick": 29,
+      "overall": 29,
+      "team": "New York Knicks",
+      "playerId": "collima01",
+      "name": "Mardy Collins"
+    },
+    {
+      "round": 1,
+      "pick": 30,
+      "overall": 30,
+      "team": "Portland Trail Blazers",
+      "playerId": "freeljo01",
+      "name": "Joel Freeland"
+    },
+    {
+      "round": 2,
+      "pick": 1,
+      "overall": 31,
+      "team": "Portland Trail Blazers",
+      "playerId": "whiteja02",
+      "name": "James White"
+    },
+    {
+      "round": 2,
+      "pick": 2,
+      "overall": 32,
+      "team": "Houston Rockets",
+      "playerId": "novakst01",
+      "name": "Steve Novak"
+    },
+    {
+      "round": 2,
+      "pick": 3,
+      "overall": 33,
+      "team": "Atlanta Hawks",
+      "playerId": "jonesso01",
+      "name": "Solomon Jones"
+    },
+    {
+      "round": 2,
+      "pick": 4,
+      "overall": 34,
+      "team": "Los Angeles Clippers",
+      "playerId": "davispa01",
+      "name": "Paul Davis"
+    },
+    {
+      "round": 2,
+      "pick": 5,
+      "overall": 35,
+      "team": "Toronto Raptors",
+      "playerId": "tuckepj01",
+      "name": "P.J. Tucker"
+    },
+    {
+      "round": 2,
+      "pick": 6,
+      "overall": 36,
+      "team": "Minnesota Timberwolves",
+      "playerId": "smithcr01",
+      "name": "Craig Smith"
+    },
+    {
+      "round": 2,
+      "pick": 7,
+      "overall": 37,
+      "team": "Minnesota Timberwolves",
+      "playerId": "jonesbo02",
+      "name": "Bobby Jones"
+    },
+    {
+      "round": 2,
+      "pick": 8,
+      "overall": 38,
+      "team": "Golden State Warriors",
+      "playerId": "perovko01",
+      "name": "Kosta Perović"
+    },
+    {
+      "round": 2,
+      "pick": 9,
+      "overall": 39,
+      "team": "Milwaukee Bucks",
+      "playerId": "noelda01",
+      "name": "David Noel"
+    },
+    {
+      "round": 2,
+      "pick": 10,
+      "overall": 40,
+      "team": "Seattle SuperSonics",
+      "playerId": "brownde05",
+      "name": "Denham Brown"
+    },
+    {
+      "round": 2,
+      "pick": 11,
+      "overall": 41,
+      "team": "Orlando Magic",
+      "playerId": "augusja01",
+      "name": "James Augustine"
+    },
+    {
+      "round": 2,
+      "pick": 12,
+      "overall": 42,
+      "team": "Cleveland Cavaliers",
+      "playerId": "gibsoda01",
+      "name": "Daniel Gibson"
+    },
+    {
+      "round": 2,
+      "pick": 13,
+      "overall": 43,
+      "team": "New Orleans/Oklahoma City Hornets",
+      "playerId": "vincima01",
+      "name": "Marcus Vinicius"
+    },
+    {
+      "round": 2,
+      "pick": 14,
+      "overall": 44,
+      "team": "Orlando Magic",
+      "playerId": "eliyali01",
+      "name": "Lior Eliyahu"
+    },
+    {
+      "round": 2,
+      "pick": 15,
+      "overall": 45,
+      "team": "Indiana Pacers",
+      "playerId": "johnsal01",
+      "name": "Alexander Johnson"
+    },
+    {
+      "round": 2,
+      "pick": 16,
+      "overall": 46,
+      "team": "Utah Jazz",
+      "playerId": "brownde03",
+      "name": "Dee Brown"
+    },
+    {
+      "round": 2,
+      "pick": 17,
+      "overall": 47,
+      "team": "Utah Jazz",
+      "playerId": "millspa01",
+      "name": "Paul Millsap"
+    },
+    {
+      "round": 2,
+      "pick": 18,
+      "overall": 48,
+      "team": "Washington Wizards",
+      "playerId": "veremvl01",
+      "name": "Vladimir Veremeenko"
+    },
+    {
+      "round": 2,
+      "pick": 19,
+      "overall": 49,
+      "team": "Denver Nuggets",
+      "playerId": "powele01",
+      "name": "Leon Powe"
+    },
+    {
+      "round": 2,
+      "pick": 20,
+      "overall": 50,
+      "team": "Charlotte Bobcats",
+      "playerId": "holliry01",
+      "name": "Ryan Hollins"
+    },
+    {
+      "round": 2,
+      "pick": 21,
+      "overall": 51,
+      "team": "Los Angeles Lakers",
+      "playerId": "sambch01",
+      "name": "Cheikh Samb"
+    },
+    {
+      "round": 2,
+      "pick": 22,
+      "overall": 52,
+      "team": "Los Angeles Clippers",
+      "playerId": "diazgu01",
+      "name": "Guillermo Díaz"
+    },
+    {
+      "round": 2,
+      "pick": 23,
+      "overall": 53,
+      "team": "Seattle SuperSonics",
+      "playerId": "halpeyo01",
+      "name": "Yotam Halperin"
+    },
+    {
+      "round": 2,
+      "pick": 24,
+      "overall": 54,
+      "team": "New Jersey Nets",
+      "playerId": "adamsha01",
+      "name": "Hassan Adams"
+    },
+    {
+      "round": 2,
+      "pick": 25,
+      "overall": 55,
+      "team": "Cleveland Cavaliers",
+      "playerId": "ugboaej01",
+      "name": "Ejike Ugboaja"
+    },
+    {
+      "round": 2,
+      "pick": 26,
+      "overall": 56,
+      "team": "Toronto Raptors",
+      "playerId": "bavcied01",
+      "name": "Edin Bavčić"
+    },
+    {
+      "round": 2,
+      "pick": 27,
+      "overall": 57,
+      "team": "Minnesota Timberwolves",
+      "playerId": "mavrolo01",
+      "name": "Loukas Mavrokefalidis"
+    },
+    {
+      "round": 2,
+      "pick": 28,
+      "overall": 58,
+      "team": "Dallas Mavericks",
+      "playerId": "pinnojr01",
+      "name": "J.R. Pinnock"
+    },
+    {
+      "round": 2,
+      "pick": 29,
+      "overall": 59,
+      "team": "San Antonio Spurs",
+      "playerId": "markoda01",
+      "name": "Damir Markota"
+    },
+    {
+      "round": 2,
+      "pick": 30,
+      "overall": 60,
+      "team": "Detroit Pistons",
+      "playerId": "blalowi01",
+      "name": "Will Blalock"
+    }
+  ]
+}

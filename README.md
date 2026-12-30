@@ -30,13 +30,17 @@ npm run build:rankings
 
 `build:rankings` then rebuilds the app data under `data/processed/seasons/`, including the summaries. Neither step runs during deploy, so commit the results.
 
-Raw data lives in one folder per source. `npm run scrape:powerRankings` fills `data/raw/nba/` from NBA.com, `npm run scrape:playoffs` fills `data/raw/basketball-reference/`, and `npm run scrape:espnPowerRankings` fills `data/raw/espn/` with ESPN's 2003-04 to 2015-16 rankings. `scrape:playoffs` also stores each series' score, which the playoff series badges show, and re-fetches any saved season that doesn't have scores yet. `npm run scrape:rosters` fills `data/raw/basketball-reference/rosters/` with each season's regular-season player stats and head coaches for the roster pane; it skips saved seasons, `-- --season 2025-26` re-fetches one season, and `-- --force` re-fetches all of them.
+Raw data lives in one folder per source. `npm run scrape:powerRankings` fills `data/raw/nba/` from NBA.com, `npm run scrape:playoffs` fills `data/raw/basketball-reference/`, and `npm run scrape:espnPowerRankings` fills `data/raw/espn/` with ESPN's 2003-04 to 2015-16 rankings. `scrape:playoffs` also stores each series' score, which the playoff series badges show, and re-fetches any saved season that doesn't have scores yet. `npm run scrape:rosters` fills `data/raw/basketball-reference/rosters/` with each season's player stats, regular season and postseason, and head coaches; it skips saved seasons, except to add postseason stats once `scrape:playoffs` has saved a finished bracket, `-- --season 2025-26` re-fetches one season, and `-- --force` re-fetches all of them. `npm run scrape:drafts` fills `data/raw/basketball-reference/drafts/` with every draft since 1984, and `data/raw/wikipedia/` with which team each traded pick first belonged to; it skips saved drafts, and `-- --year 2026` re-fetches one.
+
+After a postseason ends, run `npm run scrape:playoffs`, then `npm run scrape:rosters -- --season <season>`, then `npm run build:rankings`. The build fails if any playoff game is missing from the player stats.
+
+Original draft pick owners come from Wikipedia's "NBA draft" articles, by their contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `draft-pick-origins.json` records the revision used for each year.
 
 ### Weekly refresh
 
 The **Weekly refresh** workflow (`.github/workflows/weekly-refresh.yml`) keeps the current season up to date. It runs every Tuesday and Friday at 15:00 UTC, and you can start it by hand under Actions → Weekly refresh → Run workflow.
 
-- **What it updates**: new weekly rankings from NBA.com, the current season's rosters and coaches, the app data under `data/processed/seasons/`, and the run's date in `data/processed/last-updated.json`, which the site shows under its title. If there is no new week, it publishes only the date.
+- **What it updates**: new weekly rankings from NBA.com, the current season's rosters and coaches, a new season's draft, the app data under `data/processed/seasons/`, and the run's date in `data/processed/last-updated.json`, which the site shows under its title. If there is no new week, it publishes only the date.
 - **How it publishes**: it opens a pull request from `data/weekly-refresh`. Once lint, tests, and the build pass, it merges the pull request and starts a deploy. If a check fails, the pull request stays open with a link to the run.
 - **What it never does**: AI summaries, storylines, and playoff results are still updated by hand.
 

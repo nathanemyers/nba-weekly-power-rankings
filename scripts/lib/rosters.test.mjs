@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { parseCoachesTable, parseStatsTable, slugForAbbr, teamCoaches, teamRosters } from './rosters.mjs'
+import {
+  parseCoachesTable, parsePostseasonTables, parseStatsTable, slugForAbbr, teamCoaches, teamPostseasonStats, teamRosters,
+} from './rosters.mjs'
 
 // One player row the way Basketball-Reference prints it: rank in a <th>, every other stat in a <td>
 function playerRow(id, name, cells) {
@@ -300,5 +302,77 @@ describe('teamRosters awards', () => {
 
   it('rejects an unknown award code', () => {
     expect(() => teamRosters(rawSeason([['x', 'Ex', 'DET', 3, { awards: 'AS,XYZ' }]]), '2003-04')).toThrow(/2003-04 det Ex.*XYZ/)
+  })
+})
+
+describe('parsePostseasonTables', () => {
+  const page = (id, games) => `<table id="${id}"><tbody>${playerRow('gasolma01', 'Marc Gasol', { games })}</tbody></table>`
+
+  it('reads both tables and not their lookalikes', () => {
+    const perGame = page('per_game_stats', 26) + page('per_game_stats_post', 24)
+    const advanced = page('advanced_post_link', 26) + page('advanced_post_sh', 26) + page('advanced_post', 24)
+    const { perGamePost, advancedPost } = parsePostseasonTables(perGame, advanced)
+    expect(perGamePost.map((row) => row.games)).toEqual([24])
+    expect(advancedPost.map((row) => row.games)).toEqual([24])
+  })
+
+  it('returns nothing before a season has a postseason', () => {
+    expect(parsePostseasonTables(page('per_game_stats', 26), page('advanced', 26))).toEqual({})
+  })
+
+  it('rejects a season with only one of the tables', () => {
+    expect(() => parsePostseasonTables(page('per_game_stats_post', 1), page('advanced', 1))).toThrow(/only the postseason per-game/)
+    expect(() => parsePostseasonTables(page('per_game_stats', 1), page('advanced_post', 1))).toThrow(/only the postseason advanced/)
+  })
+})
+
+describe('teamPostseasonStats', () => {
+  // Five starters per team, enough for a bracket of one four-game series
+  const players = (abbr, games = 4) =>
+    [1, 2, 3, 4, 5].map((n) => perGameRow(`${abbr.toLowerCase()}${n}x01`, `${abbr} ${n}`, abbr, games, { games_started: games, mp_per_g: 30 + n }))
+  const rawPostseason = (perGamePost) => ({
+    perGamePost,
+    advancedPost: perGamePost.map((row) => advancedRow(row.playerId, row.team_name_abbr, row.games, 100, 20.5)),
+  })
+  const bracket = { rounds: [{ round: 'finals', series: [{ teams: ['tor', 'gsw'], winner: 'tor', winnerWins: 4, loserWins: 0 }] }] }
+
+  it("lists each team's players by minutes without season-only fields", () => {
+    const stats = teamPostseasonStats(rawPostseason([...players('TOR'), ...players('GSW')]), '2018-19', bracket)
+    expect(Object.keys(stats)).toEqual(['tor', 'gsw'])
+    expect(stats.tor.map((entry) => entry.mpg)).toEqual([35, 34, 33, 32, 31])
+    expect(Object.keys(stats.tor[0])).toEqual([
+      'id', 'name', 'pos', 'age', 'g', 'gs', 'mpg', 'pts', 'trb', 'ast', 'stl', 'blk', 'tov', 'per',
+    ])
+    expect(stats.tor[0].per).toBe(20.5)
+  })
+
+  it('returns nothing for a season without a postseason yet', () => {
+    expect(teamPostseasonStats({}, '2026-27', undefined)).toEqual({})
+  })
+
+  it('accepts a postseason still being played', () => {
+    expect(Object.keys(teamPostseasonStats(rawPostseason(players('TOR', 1)), '2026-27', undefined))).toEqual(['tor'])
+  })
+
+  it('rejects a finished season with no postseason stats', () => {
+    expect(() => teamPostseasonStats({}, '2018-19', bracket)).toThrow(/2018-19: no postseason stats/)
+  })
+
+  it('rejects teams that do not match the bracket', () => {
+    expect(() => teamPostseasonStats(rawPostseason(players('TOR')), '2018-19', bracket)).toThrow(/gsw: 0 postseason starts/)
+    const extra = [...players('TOR'), ...players('GSW'), ...players('BOS')]
+    expect(() => teamPostseasonStats(rawPostseason(extra), '2018-19', bracket)).toThrow(/bos: .*outside the bracket/)
+  })
+
+  it('rejects a team with a missing game', () => {
+    const raw = rawPostseason([...players('TOR', 3), ...players('GSW')])
+    expect(() => teamPostseasonStats(raw, '2018-19', bracket)).toThrow(/tor: 15 postseason starts, not 20 for 4 games/)
+  })
+
+  it('rejects a player listed twice, or with bad games', () => {
+    const [first] = players('TOR')
+    expect(() => teamPostseasonStats(rawPostseason([first, { ...first, team_name_abbr: 'GSW' }]), '2018-19')).toThrow(/already listed with tor/)
+    expect(() => teamPostseasonStats(rawPostseason([{ ...first, games: 0 }]), '2018-19')).toThrow(/0 games/)
+    expect(() => teamPostseasonStats(rawPostseason([{ ...first, games_started: 9 }]), '2018-19')).toThrow(/9 starts in 4 games/)
   })
 })

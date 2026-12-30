@@ -2,6 +2,7 @@ import {
   buildRankings,
   COACHES,
   PLAYOFF_SERIES,
+  PLAYOFF_STATS,
   PLAYOFFS,
   ROSTERS,
 } from './fixtures'
@@ -40,6 +41,7 @@ export const mockSeasons = mockSeasonModule(
       summaries: { bos: 'Boston led from the first week.' },
       rosters: ROSTERS,
       coaches: COACHES,
+      playoffStats: PLAYOFF_STATS,
     },
     short: {
       season: 'short',

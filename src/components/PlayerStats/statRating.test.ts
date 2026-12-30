@@ -66,6 +66,15 @@ describe('statRating', () => {
   })
 })
 
+describe('statRating with small samples allowed', () => {
+  it('rates a short postseason but not a missing value', () => {
+    const short = regular({ g: 4, mpg: 5, pts: 20, per: null })
+    expect(statRating(short, 'pts', true)).toBe('elite')
+    expect(statRating(short, 'per', true)).toBeUndefined()
+    expect(statRating(short, 'pts')).toBeUndefined()
+  })
+})
+
 describe('isRatable', () => {
   it('requires at least 10 games and 10 minutes per game', () => {
     expect(isRatable(regular({ g: 9 }))).toBe(false)

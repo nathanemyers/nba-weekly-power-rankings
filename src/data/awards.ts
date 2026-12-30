@@ -30,7 +30,7 @@ const SELECTIONS: Record<string, { label: string; title: string }> = {
 
 const SELECTION_ORDER = Object.keys(SELECTIONS)
 
-function ordinal(place: number) {
+export function ordinal(place: number) {
   const tens = place % 100
   if (tens >= 11 && tens <= 13) return `${place}th`
   return `${place}${['th', 'st', 'nd', 'rd'][place % 10] ?? 'th'}`

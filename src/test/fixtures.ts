@@ -1,8 +1,9 @@
-import type { Storyline } from 'schemas/season'
+import { PostseasonEntrySchema, type Storyline } from 'schemas/season'
 import {
   PlayoffStage,
   Team,
   type CoachStint,
+  type PostseasonEntry,
   type RosterEntry,
   type SeriesResult,
   type TeamRankings,
@@ -80,6 +81,12 @@ export const ROSTERS: Partial<Record<Team, RosterEntry[]>> = {
     player('scrubjo01', 'Joe Scrub', 3, { pos: 'C', per: null, leftFor: Team.Toronto }),
   ],
   [Team.Detroit]: [player('billuch01', 'Chauncey Billups', 78, { pos: 'PG' })],
+}
+
+// Billups joined Miami only for the postseason
+export const PLAYOFF_STATS: Partial<Record<Team, PostseasonEntry[]>> = {
+  [Team.Boston]: [{ ...PostseasonEntrySchema.parse(ROSTERS[Team.Boston]![0]), g: 5, gs: 5, mpg: 38.2, pts: 21.3, blk: 0.1, per: null }],
+  [Team.Miami]: [{ ...PostseasonEntrySchema.parse(ROSTERS[Team.Detroit]![0]), g: 2, mpg: 4 }],
 }
 
 // Boston changed coaches mid-season; Detroit kept one coach all season

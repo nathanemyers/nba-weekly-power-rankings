@@ -25,7 +25,7 @@ export default function RatingKey() {
     (band) => `${RATING_NAMES[band.rating]} ${band.percent}%`
   ).join(
     ', '
-  )}. Players under ${MIN_RATED_GAMES} games or ${MIN_RATED_MINUTES} minutes per game are gray and not rated.`
+  )}. Regular season lines under ${MIN_RATED_GAMES} games or ${MIN_RATED_MINUTES} minutes per game are gray and not rated.`
 
   return (
     <div role="img" aria-label={description} className="w-64 shrink-0">
