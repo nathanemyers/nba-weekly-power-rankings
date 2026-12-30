@@ -7,6 +7,7 @@ import {
 } from './playerHistory'
 import { loadAllSeasons, type Season } from './seasonData'
 import { PlayoffStage, Team, type RosterEntry } from 'types'
+import { PostseasonEntrySchema } from 'schemas/season'
 import { ROSTERS } from 'test/fixtures'
 
 vi.mock(
@@ -21,7 +22,7 @@ describe('getPlayerHistory', () => {
   it('lists every season the player appears in, newest first', async () => {
     const seasons = await loadAllSeasons()
     expect(summary(seasons, 'piercpa01')).toEqual(['long bos', 'short det'])
-    expect(getPlayerHistory(seasons, 'piercpa01')[1].player.pts).toBe(21)
+    expect(getPlayerHistory(seasons, 'piercpa01')[1].player?.pts).toBe(21)
   })
 
   it('keeps a traded player to the stint with each team', async () => {
@@ -59,6 +60,32 @@ describe('getPlayerHistory', () => {
       getPlayerHistory(seasons, 'piercpa01').map((stint) => stint.playoff)
     ).toEqual([PlayoffStage.Champion, undefined])
     expect(getPlayerHistory(seasons, 'scrubjo01')[0].playoff).toBeUndefined()
+  })
+
+  it("adds a player's postseason to the team they played it with", async () => {
+    const [long, short] = getPlayerHistory(await loadAllSeasons(), 'piercpa01')
+    expect(long.postseason).toMatchObject({ g: 5, mpg: 38.2 })
+    expect(short.postseason).toBeUndefined()
+  })
+
+  it('lists a postseason without a regular season first in its season', async () => {
+    const history = getPlayerHistory(await loadAllSeasons(), 'billuch01')
+    expect(history.map((stint) => [stint.season, stint.team])).toEqual([
+      ['long', Team.Miami],
+      ['long', Team.Detroit],
+    ])
+    expect(history[0].player).toBeUndefined()
+    expect(history[0].postseason?.g).toBe(2)
+    expect(history[1].postseason).toBeUndefined()
+  })
+
+  it('returns nothing for a player who only ever played in a postseason', () => {
+    const line = PostseasonEntrySchema.parse(ROSTERS.bos![0])
+    const season = {
+      name: 'only',
+      teams: [{ teamId: Team.Boston, roster: [], postseason: [line] }],
+    } as unknown as Season
+    expect(getPlayerHistory([season], line.id)).toEqual([])
   })
 
   it('returns nothing for an unknown player', async () => {

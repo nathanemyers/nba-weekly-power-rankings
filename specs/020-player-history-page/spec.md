@@ -124,7 +124,7 @@ A visitor on a player's history page wants to look up a different player without
 
 - The player is identified by the same ID the roster data already carries (Basketball-Reference player ID), which stays the same across seasons and teams.
 - All player history is built from roster data already shipped with the site; no new data collection is needed.
-- History covers regular season stats only, as the roster pane does.
+- History covers regular season stats only, as the roster pane does. (Superseded by [spec 027](../027-player-draft-postseason/spec.md), which adds postseason lines.)
 - Returning to the chart from a history row replaces any teams previously selected, matching how the team history page returns to the chart.
 - The page has a way back to the main chart, as the team history page does.
 - Player history covers every season the site has data for (2003-04 onward).

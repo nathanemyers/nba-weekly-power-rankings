@@ -1,5 +1,6 @@
 import type {
   CoachStint,
+  PostseasonEntry,
   RosterEntry,
   SeriesResult,
   WeekRanking,
@@ -7,6 +8,7 @@ import type {
 
 export type {
   CoachStint,
+  PostseasonEntry,
   RosterEntry,
   SeasonData,
   SeriesResult,
@@ -20,6 +22,7 @@ export type TeamRankings = TeamDisplay & {
   aiSummary?: string
   roster?: RosterEntry[]
   coaches?: CoachStint[]
+  postseason?: PostseasonEntry[]
 }
 
 // Where a season's weekly rankings were scraped from

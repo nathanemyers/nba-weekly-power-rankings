@@ -1,4 +1,5 @@
 import type { Season } from '@/data/seasonData'
+import { possessive } from '@/data/possessive'
 import { pageTitle } from '@/constants'
 import { Teams } from 'types'
 import { seasonCard, teamCard, type PreviewCard } from './cards'
@@ -12,9 +13,6 @@ export type PageEntry = {
 }
 
 const PLAYER_ID = /^[a-z]+\d{2}$/
-
-const possessive = (name: string) =>
-  name.endsWith('s') ? `${name}'` : `${name}'s`
 
 function playerIds(seasons: Season[]): string[] {
   const ids = seasons.flatMap((season) =>

@@ -18,6 +18,8 @@ import {
   loadSeason,
 } from '@/data/seasonData'
 import { getAllPlayers, getPlayerHistory } from '@/data/playerHistory'
+import { loadDraft } from '@/data/drafts'
+import { loadChartSeason, saveChartSeason } from '@/data/lastChartSeason'
 import { Team } from 'types'
 
 function seasonLoader({ params }: LoaderFunctionArgs) {
@@ -25,6 +27,7 @@ function seasonLoader({ params }: LoaderFunctionArgs) {
     if (!latestSeason) throw data(null, { status: 404 })
     throw redirect('/' + latestSeason)
   }
+  saveChartSeason(params.season!)
   return { season: loadSeason(params.season!) }
 }
 
@@ -46,6 +49,8 @@ function playerHistoryLoader({ params }: LoaderFunctionArgs) {
   const seasons = loadAllSeasons()
   return {
     playerId,
+    chartSeason: loadChartSeason(),
+    draft: loadDraft(playerId),
     playerHistory: seasons.then((all) => getPlayerHistory(all, playerId)),
     allPlayers: seasons.then(getAllPlayers),
     playerSummary: seasons.then((allSeasons) => {

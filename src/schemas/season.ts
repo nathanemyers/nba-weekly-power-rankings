@@ -48,6 +48,13 @@ export const RosterEntrySchema = z.object({
     .default([]),
 })
 
+// One player's postseason with one team, as written by scripts/lib/rosters.mjs teamPostseasonStats
+export const PostseasonEntrySchema = RosterEntrySchema.omit({
+  joinedFrom: true,
+  leftFor: true,
+  awards: true,
+})
+
 // One head coach's time with one team in a season, as written by scripts/lib/rosters.mjs teamCoaches
 export const CoachStintSchema = z.object({
   id: z.string().min(1),
@@ -92,6 +99,9 @@ export const SeasonDataSchema = z.object({
     .optional(),
   rosters: z.partialRecord(z.enum(Team), z.array(RosterEntrySchema)).optional(),
   coaches: z.partialRecord(z.enum(Team), z.array(CoachStintSchema)).optional(),
+  playoffStats: z
+    .partialRecord(z.enum(Team), z.array(PostseasonEntrySchema))
+    .optional(),
   // Bad storyline data drops the storylines rather than failing the whole season
   storylines: z.array(StorylineSchema).optional().catch(undefined),
 })
@@ -107,6 +117,7 @@ export type WeekRanking = z.infer<typeof WeekRankingSchema>
 export type SeasonData = z.infer<typeof SeasonDataSchema>
 export type SeriesResult = z.infer<typeof SeriesResultSchema>
 export type RosterEntry = z.infer<typeof RosterEntrySchema>
+export type PostseasonEntry = z.infer<typeof PostseasonEntrySchema>
 export type CoachStint = z.infer<typeof CoachStintSchema>
 export type Storyline = z.infer<typeof StorylineSchema>
 export type SeasonIndexEntry = z.infer<typeof SeasonIndexEntrySchema>

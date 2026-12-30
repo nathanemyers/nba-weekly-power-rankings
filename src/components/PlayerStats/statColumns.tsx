@@ -1,5 +1,5 @@
 import { cn } from 'cn'
-import type { RosterEntry } from 'types'
+import type { PostseasonEntry } from 'types'
 import {
   isRatable,
   RATING_CLASSES,
@@ -11,7 +11,7 @@ import { TableCell, TableHead } from 'components/ui/table'
 export type StatColumn = {
   label: string
   title: string
-  value: (player: RosterEntry) => string
+  value: (player: PostseasonEntry) => string
   rated?: RatedStat
   compact?: true
 }
@@ -85,11 +85,16 @@ export function StatHeads(props: { compact?: boolean }) {
   ))
 }
 
-export function StatCells(props: { player: RosterEntry; compact?: boolean }) {
+export function StatCells(props: {
+  player: PostseasonEntry
+  compact?: boolean
+  rateSmallSamples?: boolean
+}) {
   return STAT_COLUMNS.map((column) => {
-    const unrated = column.rated && !isRatable(props.player)
+    const unrated =
+      column.rated && !props.rateSmallSamples && !isRatable(props.player)
     const rating = column.rated
-      ? statRating(props.player, column.rated)
+      ? statRating(props.player, column.rated, props.rateSmallSamples)
       : undefined
     return (
       <TableCell

@@ -1,0 +1,4737 @@
+{
+  "1984": {
+    "revision": 1392374101,
+    "picks": [
+      {
+        "overall": 2,
+        "name": "Sam Bowie",
+        "from": "Indiana"
+      },
+      {
+        "overall": 4,
+        "name": "Sam Perkins",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 5,
+        "name": "Charles Barkley",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 8,
+        "name": "Lancaster Gordon",
+        "from": "Golden State"
+      },
+      {
+        "overall": 10,
+        "name": "Leon Wood",
+        "from": "Denver"
+      },
+      {
+        "overall": 14,
+        "name": "Michael Cage",
+        "from": "Seattle"
+      },
+      {
+        "overall": 18,
+        "name": "Vern Fleming",
+        "from": "New York"
+      },
+      {
+        "overall": 26,
+        "name": "Victor Fleming",
+        "from": "Chicago"
+      },
+      {
+        "overall": 28,
+        "name": "Cory Blackwell",
+        "from": "Houston"
+      },
+      {
+        "overall": 29,
+        "name": "Stuart Gray",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 30,
+        "name": "Steve Burtt",
+        "from": "Washington"
+      },
+      {
+        "overall": 32,
+        "name": "Eric Turner",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 33,
+        "name": "Steve Colter",
+        "from": "Denver"
+      },
+      {
+        "overall": 34,
+        "name": "Tony Costner",
+        "from": "Kansas City"
+      },
+      {
+        "overall": 35,
+        "name": "Othell Wilson",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 37,
+        "name": "Ben Coleman",
+        "from": "Seattle"
+      },
+      {
+        "overall": 39,
+        "name": "Danny Young",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 40,
+        "name": "Anthony Teachey",
+        "from": "Utah"
+      },
+      {
+        "overall": 41,
+        "name": "Tom Sluby",
+        "from": "New York"
+      },
+      {
+        "overall": 42,
+        "name": "Willie White",
+        "from": "Portland"
+      },
+      {
+        "overall": 43,
+        "name": "Greg Wiltjer",
+        "from": "Detroit"
+      },
+      {
+        "overall": 44,
+        "name": "Fred Reynolds",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 45,
+        "name": "Gary Plummer",
+        "from": "Philadelphia 76ers"
+      },
+      {
+        "overall": 46,
+        "name": "Jerome Kersey",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 57,
+        "name": "Joe Binion",
+        "from": "Denver"
+      },
+      {
+        "overall": 90,
+        "name": "Ozell Jones",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 120,
+        "name": "McKinley Singleton",
+        "from": "Houston"
+      }
+    ]
+  },
+  "1985": {
+    "revision": 1391146930,
+    "picks": [
+      {
+        "overall": 8,
+        "name": "Detlef Schrempf",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 15,
+        "name": "Blair Rasmussen",
+        "from": "Portland"
+      },
+      {
+        "overall": 16,
+        "name": "Bill Wennington",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 20,
+        "name": "Sam Vincent",
+        "from": "Denver"
+      },
+      {
+        "overall": 24,
+        "name": "Terry Porter",
+        "from": "Boston"
+      },
+      {
+        "overall": 46,
+        "name": "Adrian Branch",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 47,
+        "name": "Gerald Wilkins",
+        "from": "Boston"
+      },
+      {
+        "overall": 54,
+        "name": "Sam Mitchell",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 66,
+        "name": "Michael Adams",
+        "from": "Denver"
+      },
+      {
+        "overall": 84,
+        "name": "John Battle",
+        "from": "New Jersey"
+      }
+    ]
+  },
+  "1986": {
+    "revision": 1392277505,
+    "picks": [
+      {
+        "overall": 1,
+        "name": "Brad Daugherty",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 2,
+        "name": "Len Bias",
+        "from": "Seattle"
+      },
+      {
+        "overall": 7,
+        "name": "Roy Tarpley",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 11,
+        "name": "John Salley",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 16,
+        "name": "Maurice Martin",
+        "from": "Dallas"
+      },
+      {
+        "overall": 17,
+        "name": "Harold Pressley",
+        "from": "Detroit"
+      },
+      {
+        "overall": 21,
+        "name": "Anthony Jones",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 24,
+        "name": "Arvydas Sabonis",
+        "from": "Boston"
+      }
+    ]
+  },
+  "1987": {
+    "revision": 1390386150,
+    "picks": [
+      {
+        "overall": 5,
+        "name": "Scottie Pippen",
+        "from": "New York"
+      },
+      {
+        "overall": 8,
+        "name": "Olden Polynice",
+        "from": "Denver"
+      },
+      {
+        "overall": 13,
+        "name": "Joe Wolf",
+        "from": "Houston"
+      },
+      {
+        "overall": 18,
+        "name": "Mark Jackson",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 19,
+        "name": "Ken Norman",
+        "from": "Detroit"
+      },
+      {
+        "overall": 23,
+        "name": "Greg \"Cadillac\" Anderson",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "1988": {
+    "revision": 1390386048,
+    "picks": [
+      {
+        "overall": 6,
+        "name": "Hersey Hawkins",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 11,
+        "name": "Will Perdue",
+        "from": "New York"
+      },
+      {
+        "overall": 14,
+        "name": "Dan Majerle",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 18,
+        "name": "Ricky Berry",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 19,
+        "name": "Rod Strickland x",
+        "from": "Chicago"
+      },
+      {
+        "overall": 20,
+        "name": "Kevin Edwards",
+        "from": "Dallas"
+      },
+      {
+        "overall": 22,
+        "name": "Randolph Keys",
+        "from": "Detroit"
+      },
+      {
+        "overall": 35,
+        "name": "Sylvester Gray",
+        "from": "New York"
+      },
+      {
+        "overall": 38,
+        "name": "Dean Garrett",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 40,
+        "name": "Orlando Graham",
+        "from": "Seattle"
+      },
+      {
+        "overall": 53,
+        "name": "Anthony Mason",
+        "from": "Golden State"
+      },
+      {
+        "overall": 54,
+        "name": "Jorge González",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 62,
+        "name": "Derrick Lewis",
+        "from": "New York"
+      },
+      {
+        "overall": 66,
+        "name": "Dwight Boyd",
+        "from": "Houston"
+      },
+      {
+        "overall": 69,
+        "name": "Phil Stinnie",
+        "from": "Chicago"
+      },
+      {
+        "overall": 73,
+        "name": "Michael Anderson",
+        "from": "Denver"
+      },
+      {
+        "overall": 75,
+        "name": "Archie Marshall",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "1989": {
+    "revision": 1391655359,
+    "picks": [
+      {
+        "overall": 6,
+        "name": "Stacey King",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 12,
+        "name": "Mookie Blaylock",
+        "from": "Portland"
+      },
+      {
+        "overall": 16,
+        "name": "Dana Barros",
+        "from": "Houston"
+      },
+      {
+        "overall": 17,
+        "name": "Shawn Kemp",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 19,
+        "name": "Kenny Payne",
+        "from": "Seattle"
+      },
+      {
+        "overall": 20,
+        "name": "Jeff Sanders",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 22,
+        "name": "Byron Irvin",
+        "from": "New York"
+      }
+    ]
+  },
+  "1990": {
+    "revision": 1390385740,
+    "picks": [
+      {
+        "overall": 2,
+        "name": "Gary Payton",
+        "from": "Golden State"
+      },
+      {
+        "overall": 3,
+        "name": "Chris Jackson",
+        "from": "Miami"
+      },
+      {
+        "overall": 9,
+        "name": "Willie Burton",
+        "from": "Washington"
+      },
+      {
+        "overall": 10,
+        "name": "Rumeal Robinson",
+        "from": "Golden State"
+      },
+      {
+        "overall": 11,
+        "name": "Tyrone Hill",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 13,
+        "name": "Loy Vaught",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 14,
+        "name": "Travis Mays",
+        "from": "Indiana"
+      },
+      {
+        "overall": 15,
+        "name": "Dave Jamerson",
+        "from": "Denver"
+      },
+      {
+        "overall": 18,
+        "name": "Duane Causwell",
+        "from": "Dallas"
+      },
+      {
+        "overall": 20,
+        "name": "Gerald Glass",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 22,
+        "name": "Tate George",
+        "from": "Chicago"
+      },
+      {
+        "overall": 23,
+        "name": "Anthony Bonner",
+        "from": "Utah"
+      },
+      {
+        "overall": 29,
+        "name": "Toni Kukoč",
+        "from": "Orlando"
+      },
+      {
+        "overall": 51,
+        "name": "Tony Smith",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 54,
+        "name": "Sean Higgins",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "1991": {
+    "revision": 1390385599,
+    "picks": [
+      {
+        "overall": 8,
+        "name": "Mark Macon",
+        "from": "Washington"
+      },
+      {
+        "overall": 9,
+        "name": "Stacey Augmon",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 16,
+        "name": "Chris Gatling",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 19,
+        "name": "LaBradford Smith",
+        "from": "Detroit"
+      },
+      {
+        "overall": 22,
+        "name": "LeRon Ellis",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 23,
+        "name": "Stanley Roberts",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 25,
+        "name": "Shaun Vandiver",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 27,
+        "name": "Pete Chilcutt",
+        "from": "Portland"
+      },
+      {
+        "overall": 28,
+        "name": "Kevin Lynch",
+        "from": "Denver"
+      },
+      {
+        "overall": 30,
+        "name": "Rodney Monroe",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 31,
+        "name": "Randy Brown",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 32,
+        "name": "Chad Gallagher",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 35,
+        "name": "Mike Iuzzolino",
+        "from": "Washington"
+      },
+      {
+        "overall": 38,
+        "name": "Joe Wylie",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 39,
+        "name": "Jimmy Oliver",
+        "from": "New York"
+      },
+      {
+        "overall": 40,
+        "name": "Doug Overton",
+        "from": "Seattle"
+      },
+      {
+        "overall": 42,
+        "name": "Steve Hood",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 46,
+        "name": "Richard Dumas",
+        "from": "Detroit"
+      },
+      {
+        "overall": 51,
+        "name": "Žan Tabak",
+        "from": "Boston"
+      },
+      {
+        "overall": 53,
+        "name": "Von McDade",
+        "from": "Chicago"
+      }
+    ]
+  },
+  "1992": {
+    "revision": 1390729969,
+    "picks": [
+      {
+        "overall": 13,
+        "name": "Bryant Stith",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 23,
+        "name": "Lee Mayberry",
+        "from": "Utah"
+      },
+      {
+        "overall": 25,
+        "name": "Elmore Spencer",
+        "from": "Cleveland"
+      }
+    ]
+  },
+  "1993": {
+    "revision": 1390385415,
+    "picks": [
+      {
+        "overall": 10,
+        "name": "Lindsey Hunter",
+        "from": "Miami"
+      },
+      {
+        "overall": 20,
+        "name": "Scott Burrell",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 26,
+        "name": "Geert Hammink",
+        "from": "New York"
+      }
+    ]
+  },
+  "1994": {
+    "revision": 1390385301,
+    "picks": [
+      {
+        "overall": 11,
+        "name": "Carlos Rogers",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 16,
+        "name": "Clifford Rozier",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 18,
+        "name": "Eric Mobley",
+        "from": "Orlando"
+      },
+      {
+        "overall": 19,
+        "name": "Tony Dumas",
+        "from": "Golden State"
+      },
+      {
+        "overall": 20,
+        "name": "B.J. Tyler",
+        "from": "Utah"
+      },
+      {
+        "overall": 25,
+        "name": "Greg Minor",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 26,
+        "name": "Charlie Ward",
+        "from": "Houston"
+      },
+      {
+        "overall": 27,
+        "name": "Brooks Thompson",
+        "from": "Seattle"
+      },
+      {
+        "overall": 34,
+        "name": "Gaylon Nickerson",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 37,
+        "name": "Dontonio Wingfield",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 39,
+        "name": "Anthony Miller",
+        "from": "Denver"
+      },
+      {
+        "overall": 46,
+        "name": "Voshon Lenard",
+        "from": "Orlando"
+      },
+      {
+        "overall": 51,
+        "name": "Lawrence Funderburke",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 52,
+        "name": "Anthony Goldwire",
+        "from": "New York"
+      }
+    ]
+  },
+  "1995": {
+    "revision": 1390385219,
+    "picks": [
+      {
+        "overall": 8,
+        "name": "Shawn Respert",
+        "from": "Detroit"
+      },
+      {
+        "overall": 18,
+        "name": "Theo Ratliff",
+        "from": "Portland"
+      },
+      {
+        "overall": 19,
+        "name": "Randolph Childress",
+        "from": "Houston"
+      },
+      {
+        "overall": 21,
+        "name": "Michael Finley",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 24,
+        "name": "Loren Meyer",
+        "from": "New York"
+      }
+    ]
+  },
+  "1996": {
+    "revision": 1390385127,
+    "picks": [
+      {
+        "overall": 6,
+        "name": "Antoine Walker",
+        "from": "Dallas"
+      },
+      {
+        "overall": 9,
+        "name": "Samaki Walker",
+        "from": "Boston"
+      },
+      {
+        "overall": 10,
+        "name": "Erick Dampier",
+        "from": "Denver"
+      },
+      {
+        "overall": 11,
+        "name": "Todd Fuller",
+        "from": "Golden State"
+      },
+      {
+        "overall": 12,
+        "name": "Vitaly Potapenko",
+        "from": "Washington"
+      },
+      {
+        "overall": 16,
+        "name": "Tony Delk",
+        "from": "Miami"
+      },
+      {
+        "overall": 18,
+        "name": "John Wallace",
+        "from": "Detroit"
+      },
+      {
+        "overall": 19,
+        "name": "Walter McCarty",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 22,
+        "name": "Roy Rogers",
+        "from": "Houston"
+      },
+      {
+        "overall": 23,
+        "name": "Efthimios Rentzias",
+        "from": "Indiana"
+      },
+      {
+        "overall": 26,
+        "name": "Jerome Williams",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 28,
+        "name": "Priest Lauderdale",
+        "from": "Seattle"
+      },
+      {
+        "overall": 30,
+        "name": "Othella Harrington",
+        "from": "Vancouver"
+      },
+      {
+        "overall": 32,
+        "name": "Ryan Minor",
+        "from": "Toronto"
+      },
+      {
+        "overall": 35,
+        "name": "Joseph Blair",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 37,
+        "name": "Jeff McInnis",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 39,
+        "name": "Russ Millard",
+        "from": "Denver"
+      },
+      {
+        "overall": 42,
+        "name": "Randy Livingston",
+        "from": "Vancouver"
+      },
+      {
+        "overall": 45,
+        "name": "Joe Vogel",
+        "from": "Miami"
+      },
+      {
+        "overall": 47,
+        "name": "Ron Riley",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 48,
+        "name": "Jamie Feick",
+        "from": "Detroit"
+      },
+      {
+        "overall": 49,
+        "name": "Amal McCaskill",
+        "from": "New York"
+      },
+      {
+        "overall": 50,
+        "name": "Terrell Bell",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 51,
+        "name": "Chris Robinson",
+        "from": "Houston"
+      },
+      {
+        "overall": 53,
+        "name": "Jeff Nordgaard",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 55,
+        "name": "Ronnie Henderson",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 56,
+        "name": "Reggie Geary",
+        "from": "Orlando"
+      },
+      {
+        "overall": 58,
+        "name": "Darnell Robinson",
+        "from": "Chicago"
+      }
+    ]
+  },
+  "1997": {
+    "revision": 1390384875,
+    "picks": [
+      {
+        "overall": 6,
+        "name": "Ron Mercer",
+        "from": "Dallas"
+      },
+      {
+        "overall": 15,
+        "name": "Kelvin Cato",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 16,
+        "name": "Brevin Knight",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 20,
+        "name": "Paul Grant",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 21,
+        "name": "Anthony Parker",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 29,
+        "name": "Serge Zwikker",
+        "from": "Vancouver"
+      },
+      {
+        "overall": 30,
+        "name": "Mark Sanford",
+        "from": "Boston"
+      },
+      {
+        "overall": 31,
+        "name": "Charles O'Bannon",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 35,
+        "name": "Kebu Stewart",
+        "from": "New Jersey Nets"
+      },
+      {
+        "overall": 36,
+        "name": "James Collins",
+        "from": "Toronto"
+      },
+      {
+        "overall": 40,
+        "name": "Ed Elisma",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 41,
+        "name": "Jason Lawson",
+        "from": "Indiana"
+      },
+      {
+        "overall": 48,
+        "name": "Predrag Drobnjak",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 49,
+        "name": "Alain Digbeu",
+        "from": "Detroit"
+      },
+      {
+        "overall": 52,
+        "name": "C.J. Bruton",
+        "from": "Houston"
+      },
+      {
+        "overall": 53,
+        "name": "Paul Rogers",
+        "from": "New York"
+      },
+      {
+        "overall": 55,
+        "name": "Ben Pepper",
+        "from": "Miami"
+      }
+    ]
+  },
+  "1998": {
+    "revision": 1390384810,
+    "picks": [
+      {
+        "overall": 13,
+        "name": "Keon Clark",
+        "from": "Washington"
+      },
+      {
+        "overall": 15,
+        "name": "Matt Harpring",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 16,
+        "name": "Bryce Drew",
+        "from": "New York"
+      },
+      {
+        "overall": 18,
+        "name": "Mirsad Türkcan",
+        "from": "Portland"
+      },
+      {
+        "overall": 19,
+        "name": "Pat Garrity",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 22,
+        "name": "Brian Skinner",
+        "from": "Miami"
+      },
+      {
+        "overall": 23,
+        "name": "Tyronn Lue",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 30,
+        "name": "Ansu Sesay",
+        "from": "Toronto"
+      },
+      {
+        "overall": 31,
+        "name": "Ruben Patterson",
+        "from": "Vancouver"
+      },
+      {
+        "overall": 32,
+        "name": "Rashard Lewis",
+        "from": "Denver"
+      },
+      {
+        "overall": 33,
+        "name": "Jelani McCoy",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 34,
+        "name": "Shammond Williams",
+        "from": "Golden State"
+      },
+      {
+        "overall": 38,
+        "name": "DeMarco Johnson",
+        "from": "Boston"
+      },
+      {
+        "overall": 45,
+        "name": "Toby Bailey",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 53,
+        "name": "Greg Buckner",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 54,
+        "name": "Tremaine Fowlkes",
+        "from": "Indiana"
+      },
+      {
+        "overall": 55,
+        "name": "Ryan Bowen",
+        "from": "Seattle"
+      },
+      {
+        "overall": 56,
+        "name": "J. R. Henderson",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "1999": {
+    "revision": 1390331524,
+    "picks": [
+      {
+        "overall": 5,
+        "name": "Jonathan Bender",
+        "from": "Denver"
+      },
+      {
+        "overall": 6,
+        "name": "Wally Szczerbiak",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 8,
+        "name": "Andre Miller",
+        "from": "Boston"
+      },
+      {
+        "overall": 9,
+        "name": "Shawn Marion",
+        "from": "Dallas"
+      },
+      {
+        "overall": 10,
+        "name": "Jason Terry",
+        "from": "Golden State"
+      },
+      {
+        "overall": 16,
+        "name": "Ron Artest",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 17,
+        "name": "Cal Bowdler",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 18,
+        "name": "James Posey",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 19,
+        "name": "Quincy Lewis",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 20,
+        "name": "Dion Glover",
+        "from": "Detroit"
+      },
+      {
+        "overall": 21,
+        "name": "Jeff Foster",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 24,
+        "name": "Andrei Kirilenko",
+        "from": "Orlando"
+      },
+      {
+        "overall": 27,
+        "name": "Jumaine Jones",
+        "from": "Portland"
+      },
+      {
+        "overall": 30,
+        "name": "John Celestand",
+        "from": "Vancouver Grizzlies"
+      },
+      {
+        "overall": 37,
+        "name": "Obinna Ekezie",
+        "from": "Boston"
+      },
+      {
+        "overall": 38,
+        "name": "Laron Profit",
+        "from": "Golden State"
+      },
+      {
+        "overall": 44,
+        "name": "Tyrone Washington",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 49,
+        "name": "Lari Ketner",
+        "from": "Detroit"
+      },
+      {
+        "overall": 51,
+        "name": "Antwain Smith",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 54,
+        "name": "Melvin Levett",
+        "from": "Indiana"
+      },
+      {
+        "overall": 55,
+        "name": "Kris Clack",
+        "from": "Orlando"
+      },
+      {
+        "overall": 56,
+        "name": "Tim Young",
+        "from": "Portland"
+      }
+    ]
+  },
+  "2000": {
+    "revision": 1390331042,
+    "picks": [
+      {
+        "overall": 5,
+        "name": "Mike Miller",
+        "from": "Golden State"
+      },
+      {
+        "overall": 7,
+        "name": "Chris Mihm",
+        "from": "Washington"
+      },
+      {
+        "overall": 10,
+        "name": "Keyon Dooling",
+        "from": "Denver"
+      },
+      {
+        "overall": 18,
+        "name": "Quentin Richardson",
+        "from": "Toronto"
+      },
+      {
+        "overall": 21,
+        "name": "Morris Peterson",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 23,
+        "name": "DeShawn Stevenson",
+        "from": "Miami"
+      },
+      {
+        "overall": 24,
+        "name": "Dalibor Bagarić",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 26,
+        "name": "Mamadou N'Diaye",
+        "from": "Utah"
+      },
+      {
+        "overall": 31,
+        "name": "Dan Langhi",
+        "from": "Chicago"
+      },
+      {
+        "overall": 32,
+        "name": "A.J. Guyton",
+        "from": "Golden State"
+      },
+      {
+        "overall": 33,
+        "name": "Jake Voskuhl",
+        "from": "Vancouver"
+      },
+      {
+        "overall": 34,
+        "name": "Khalid El-Amin",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 37,
+        "name": "Eddie House",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 39,
+        "name": "Lavor Postell",
+        "from": "Boston"
+      },
+      {
+        "overall": 40,
+        "name": "Hanno Möttölä",
+        "from": "Denver"
+      },
+      {
+        "overall": 41,
+        "name": "Chris Carrawell",
+        "from": "Orlando"
+      },
+      {
+        "overall": 49,
+        "name": "Jason Hart",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 50,
+        "name": "Kaniel Dickens",
+        "from": "New York"
+      },
+      {
+        "overall": 53,
+        "name": "Dan McClintock",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 55,
+        "name": "Chris Porter",
+        "from": "Utah"
+      },
+      {
+        "overall": 57,
+        "name": "Scoonie Penn",
+        "from": "Portland"
+      },
+      {
+        "overall": 58,
+        "name": "Pete Mickeal",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "2001": {
+    "revision": 1390330241,
+    "picks": [
+      {
+        "overall": 11,
+        "name": "Kedrick Brown",
+        "from": "Denver"
+      },
+      {
+        "overall": 14,
+        "name": "Troy Murphy",
+        "from": "Indiana"
+      },
+      {
+        "overall": 18,
+        "name": "Jason Collins",
+        "from": "New York"
+      },
+      {
+        "overall": 20,
+        "name": "Brendan Haywood",
+        "from": "Miami"
+      },
+      {
+        "overall": 21,
+        "name": "Joseph Forte",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 22,
+        "name": "Jeryl Sasser",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 23,
+        "name": "Brandon Armstrong",
+        "from": "Dallas"
+      },
+      {
+        "overall": 27,
+        "name": "Jamaal Tinsley",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 32,
+        "name": "Omar Cook",
+        "from": "Washington"
+      },
+      {
+        "overall": 37,
+        "name": "Damone Brown",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 39,
+        "name": "Michael Wright",
+        "from": "Boston"
+      },
+      {
+        "overall": 43,
+        "name": "Eric Chenowith",
+        "from": "Seattle"
+      },
+      {
+        "overall": 44,
+        "name": "Kyle Hill",
+        "from": "Houston"
+      },
+      {
+        "overall": 45,
+        "name": "Sean Lampley",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 47,
+        "name": "Ousmane Cisse",
+        "from": "Toronto"
+      },
+      {
+        "overall": 48,
+        "name": "Antonis Fotsis",
+        "from": "New York"
+      },
+      {
+        "overall": 56,
+        "name": "Robertas Javtokas",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "2002": {
+    "revision": 1391971980,
+    "picks": [
+      {
+        "overall": 8,
+        "name": "Chris Wilcox",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 15,
+        "name": "Boštjan Nachbar",
+        "from": "Toronto"
+      },
+      {
+        "overall": 17,
+        "name": "Juan Dixon",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 20,
+        "name": "Kareem Rush",
+        "from": "Seattle"
+      },
+      {
+        "overall": 22,
+        "name": "Casey Jacobsen",
+        "from": "Boston"
+      },
+      {
+        "overall": 25,
+        "name": "Frank Williams",
+        "from": "Dallas"
+      },
+      {
+        "overall": 34,
+        "name": "Dan Gadzuric",
+        "from": "Houston"
+      },
+      {
+        "overall": 38,
+        "name": "Tito Maddox",
+        "from": "Miami"
+      },
+      {
+        "overall": 39,
+        "name": "Rod Grizzard",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 43,
+        "name": "Jason Jennings",
+        "from": "Toronto"
+      },
+      {
+        "overall": 44,
+        "name": "Lonny Baxter",
+        "from": "Indiana"
+      },
+      {
+        "overall": 46,
+        "name": "Matt Barnes",
+        "from": "Orlando"
+      },
+      {
+        "overall": 48,
+        "name": "Chris Owens",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 53,
+        "name": "Rasual Butler",
+        "from": "Detroit"
+      },
+      {
+        "overall": 56,
+        "name": "Luis Scola",
+        "from": "L.A. Lakers"
+      }
+    ]
+  },
+  "2003": {
+    "revision": 1390329740,
+    "picks": [
+      {
+        "overall": 2,
+        "name": "Darko Miličić",
+        "from": "Memphis"
+      },
+      {
+        "overall": 8,
+        "name": "T. J. Ford",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 13,
+        "name": "Marcus Banks",
+        "from": "Houston"
+      },
+      {
+        "overall": 14,
+        "name": "Luke Ridnour",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 20,
+        "name": "Dahntay Jones",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 21,
+        "name": "Boris Diaw",
+        "from": "Indiana"
+      },
+      {
+        "overall": 27,
+        "name": "Kendrick Perkins",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 30,
+        "name": "Maciej Lampe",
+        "from": "Denver"
+      },
+      {
+        "overall": 32,
+        "name": "Luke Walton",
+        "from": "Toronto"
+      },
+      {
+        "overall": 35,
+        "name": "Szymon Szewczyk",
+        "from": "Memphis"
+      },
+      {
+        "overall": 45,
+        "name": "Matt Bonner",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 46,
+        "name": "Sani Bečirović",
+        "from": "Boston"
+      },
+      {
+        "overall": 52,
+        "name": "Remon van de Hare",
+        "from": "Los Angeles Lakers"
+      },
+      {
+        "overall": 53,
+        "name": "Tommy Smith",
+        "from": "Detroit"
+      },
+      {
+        "overall": 56,
+        "name": "Brandon Hunter",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 58,
+        "name": "Andreas Glyniadakis",
+        "from": "San Antonio"
+      }
+    ]
+  },
+  "2004": {
+    "revision": 1390329205,
+    "picks": [
+      {
+        "overall": 2,
+        "name": "Emeka Okafor",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 4,
+        "name": "Shaun Livingston",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 16,
+        "name": "Kirk Snyder",
+        "from": "New York"
+      },
+      {
+        "overall": 17,
+        "name": "Josh Smith",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 21,
+        "name": "Pavel Podkolzin",
+        "from": "Houston"
+      },
+      {
+        "overall": 23,
+        "name": "Sergei Monia",
+        "from": "Memphis"
+      },
+      {
+        "overall": 24,
+        "name": "Delonte West",
+        "from": "Dallas"
+      },
+      {
+        "overall": 25,
+        "name": "Tony Allen",
+        "from": "Detroit"
+      },
+      {
+        "overall": 33,
+        "name": "Lionel Chalmers",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 35,
+        "name": "Andre Emmett",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 36,
+        "name": "Antonio Burks",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 37,
+        "name": "Royal Ivey",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 38,
+        "name": "Chris Duhon",
+        "from": "Toronto"
+      },
+      {
+        "overall": 39,
+        "name": "Albert Miralles",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 42,
+        "name": "Viktor Sanikidze",
+        "from": "Golden State"
+      },
+      {
+        "overall": 45,
+        "name": "Bernard Robinson",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 48,
+        "name": "Ricky Minard",
+        "from": "Utah"
+      },
+      {
+        "overall": 49,
+        "name": "Serhiy Lishchuk",
+        "from": "Denver"
+      },
+      {
+        "overall": 50,
+        "name": "Vassilis Spanoulis",
+        "from": "Houston"
+      },
+      {
+        "overall": 52,
+        "name": "Romain Sato",
+        "from": "Memphis"
+      },
+      {
+        "overall": 53,
+        "name": "Matt Freije",
+        "from": "Dallas"
+      },
+      {
+        "overall": 55,
+        "name": "Luis Flores",
+        "from": "Sacramento"
+      }
+    ]
+  },
+  "2005": {
+    "revision": 1390328834,
+    "picks": [
+      {
+        "overall": 3,
+        "name": "Deron Williams",
+        "from": "Portland"
+      },
+      {
+        "overall": 6,
+        "name": "Martell Webster",
+        "from": "Utah"
+      },
+      {
+        "overall": 13,
+        "name": "Sean May",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 16,
+        "name": "Joey Graham",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 20,
+        "name": "Julius Hodge",
+        "from": "Washington"
+      },
+      {
+        "overall": 21,
+        "name": "Nate Robinson",
+        "from": "Chicago"
+      },
+      {
+        "overall": 27,
+        "name": "Linas Kleiza",
+        "from": "Dallas"
+      },
+      {
+        "overall": 30,
+        "name": "David Lee",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 32,
+        "name": "Daniel Ewing",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 37,
+        "name": "Ronny Turiaf",
+        "from": "New York"
+      },
+      {
+        "overall": 38,
+        "name": "Travis Diener",
+        "from": "Toronto"
+      },
+      {
+        "overall": 41,
+        "name": "Roko Ukić",
+        "from": "Orlando"
+      },
+      {
+        "overall": 42,
+        "name": "Chris Taft",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 44,
+        "name": "Martynas Andriuškevičius",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 48,
+        "name": "Mickaël Gelabale",
+        "from": "Memphis"
+      },
+      {
+        "overall": 51,
+        "name": "Robert Whaley",
+        "from": "Chicago"
+      },
+      {
+        "overall": 53,
+        "name": "Orien Greene",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 54,
+        "name": "Dijon Thompson",
+        "from": "Houston"
+      },
+      {
+        "overall": 57,
+        "name": "Marcin Gortat",
+        "from": "Dallas"
+      },
+      {
+        "overall": 58,
+        "name": "Uroš Slokar",
+        "from": "Miami"
+      },
+      {
+        "overall": 59,
+        "name": "Cenk Akyol",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 60,
+        "name": "Alex Acker",
+        "from": "Phoenix"
+      }
+    ]
+  },
+  "2006": {
+    "revision": 1393822209,
+    "picks": [
+      {
+        "overall": 2,
+        "name": "LaMarcus Aldridge",
+        "from": "New York"
+      },
+      {
+        "overall": 15,
+        "name": "Cedric Simmons",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 20,
+        "name": "Renaldo Balkman",
+        "from": "Denver"
+      },
+      {
+        "overall": 21,
+        "name": "Rajon Rondo",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 22,
+        "name": "Marcus Williams",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 26,
+        "name": "Jordan Farmar",
+        "from": "Miami"
+      },
+      {
+        "overall": 29,
+        "name": "Mardy Collins",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 30,
+        "name": "Joel Freeland",
+        "from": "Detroit"
+      },
+      {
+        "overall": 32,
+        "name": "Steve Novak",
+        "from": "New York"
+      },
+      {
+        "overall": 34,
+        "name": "Paul Davis",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 36,
+        "name": "Craig Smith",
+        "from": "Boston"
+      },
+      {
+        "overall": 39,
+        "name": "David Noel",
+        "from": "Houston"
+      },
+      {
+        "overall": 42,
+        "name": "Daniel Gibson",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 44,
+        "name": "Lior Eliyahu",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 46,
+        "name": "Dee Brown",
+        "from": "Chicago"
+      },
+      {
+        "overall": 50,
+        "name": "Ryan Hollins",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 53,
+        "name": "Yotam Halperin",
+        "from": "Memphis"
+      },
+      {
+        "overall": 56,
+        "name": "Edin Bavčić",
+        "from": "Miami"
+      },
+      {
+        "overall": 57,
+        "name": "Loukas Mavrokefalidis",
+        "from": "Phoenix"
+      }
+    ]
+  },
+  "2007": {
+    "revision": 1393753858,
+    "picks": [
+      {
+        "overall": 9,
+        "name": "Joakim Noah",
+        "from": "New York"
+      },
+      {
+        "overall": 11,
+        "name": "Acie Law",
+        "from": "Indiana"
+      },
+      {
+        "overall": 15,
+        "name": "Rodney Stuckey",
+        "from": "Orlando"
+      },
+      {
+        "overall": 21,
+        "name": "Daequan Cook",
+        "from": "Denver"
+      },
+      {
+        "overall": 22,
+        "name": "Jared Dudley",
+        "from": "Toronto"
+      },
+      {
+        "overall": 23,
+        "name": "Wilson Chandler",
+        "from": "Chicago"
+      },
+      {
+        "overall": 24,
+        "name": "Rudy Fernández",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 30,
+        "name": "Petteri Koponen",
+        "from": "Dallas"
+      },
+      {
+        "overall": 31,
+        "name": "Carl Landry",
+        "from": "Memphis"
+      },
+      {
+        "overall": 33,
+        "name": "Marcus Williams",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 34,
+        "name": "Nick Fazekas",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 36,
+        "name": "Jermareo Davidson",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 38,
+        "name": "Kyrylo Fesenko",
+        "from": "New York"
+      },
+      {
+        "overall": 39,
+        "name": "Stanko Barać",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 40,
+        "name": "Sun Yue",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 41,
+        "name": "Chris Richard",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 42,
+        "name": "Derrick Byars",
+        "from": "Indiana"
+      },
+      {
+        "overall": 46,
+        "name": "Stephane Lasme",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 49,
+        "name": "Aaron Gray",
+        "from": "Golden State"
+      },
+      {
+        "overall": 50,
+        "name": "Renaldas Seibutis",
+        "from": "Miami"
+      },
+      {
+        "overall": 51,
+        "name": "JamesOn Curry",
+        "from": "Denver"
+      },
+      {
+        "overall": 52,
+        "name": "Taurean Green",
+        "from": "Toronto"
+      },
+      {
+        "overall": 53,
+        "name": "Demetris Nichols",
+        "from": "Chicago"
+      },
+      {
+        "overall": 54,
+        "name": "Brad Newley",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 56,
+        "name": "Ramon Sessions",
+        "from": "Houston"
+      }
+    ]
+  },
+  "2008": {
+    "revision": 1390324136,
+    "picks": [
+      {
+        "overall": 15,
+        "name": "Robin Lopez",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 20,
+        "name": "Alexis Ajinça",
+        "from": "Denver"
+      },
+      {
+        "overall": 21,
+        "name": "Ryan Anderson",
+        "from": "Dallas"
+      },
+      {
+        "overall": 24,
+        "name": "Serge Ibaka",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 28,
+        "name": "Donté Greene",
+        "from": "LA Lakers"
+      },
+      {
+        "overall": 31,
+        "name": "Nikola Peković",
+        "from": "Miami"
+      },
+      {
+        "overall": 33,
+        "name": "Joey Dorsey",
+        "from": "Memphis"
+      },
+      {
+        "overall": 36,
+        "name": "Ömer Aşık",
+        "from": "New York"
+      },
+      {
+        "overall": 42,
+        "name": "Sean Singletary",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 44,
+        "name": "Ante Tomić",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 45,
+        "name": "Goran Dragić",
+        "from": "Toronto"
+      },
+      {
+        "overall": 46,
+        "name": "Trent Plaisted",
+        "from": "Portland"
+      },
+      {
+        "overall": 48,
+        "name": "Malik Hairston",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 50,
+        "name": "DeVon Hardin",
+        "from": "Denver"
+      },
+      {
+        "overall": 52,
+        "name": "Darnell Jackson",
+        "from": "Orlando"
+      },
+      {
+        "overall": 55,
+        "name": "Mike Taylor",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 56,
+        "name": "Sasha Kaun",
+        "from": "New Orleans"
+      }
+    ]
+  },
+  "2009": {
+    "revision": 1390323859,
+    "picks": [
+      {
+        "overall": 5,
+        "name": "Ricky Rubio",
+        "from": "Washington"
+      },
+      {
+        "overall": 18,
+        "name": "Ty Lawson",
+        "from": "Miami"
+      },
+      {
+        "overall": 22,
+        "name": "Víctor Claver",
+        "from": "Dallas"
+      },
+      {
+        "overall": 23,
+        "name": "Omri Casspi",
+        "from": "Houston"
+      },
+      {
+        "overall": 24,
+        "name": "Byron Mullens",
+        "from": "Portland"
+      },
+      {
+        "overall": 25,
+        "name": "Rodrigue Beaubois",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 26,
+        "name": "Taj Gibson",
+        "from": "Denver"
+      },
+      {
+        "overall": 27,
+        "name": "DeMarre Carroll",
+        "from": "Orlando"
+      },
+      {
+        "overall": 28,
+        "name": "Wayne Ellington",
+        "from": "Boston"
+      },
+      {
+        "overall": 33,
+        "name": "Dante Cunningham",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 34,
+        "name": "Sergio Llull",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 35,
+        "name": "DaJuan Summers",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 37,
+        "name": "DeJuan Blair",
+        "from": "Golden State"
+      },
+      {
+        "overall": 38,
+        "name": "Jon Brockman",
+        "from": "New York"
+      },
+      {
+        "overall": 39,
+        "name": "Jonas Jerebko",
+        "from": "Toronto"
+      },
+      {
+        "overall": 40,
+        "name": "Derrick Brown",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 42,
+        "name": "Patrick Beverley",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 43,
+        "name": "Marcus Thornton",
+        "from": "Indiana"
+      },
+      {
+        "overall": 45,
+        "name": "Nick Calathes",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 46,
+        "name": "Danny Green",
+        "from": "Chicago"
+      },
+      {
+        "overall": 47,
+        "name": "Henk Norel",
+        "from": "Miami"
+      },
+      {
+        "overall": 51,
+        "name": "Jack McClinton",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 52,
+        "name": "A. J. Price",
+        "from": "Dallas"
+      },
+      {
+        "overall": 53,
+        "name": "Nando de Colo",
+        "from": "Houston"
+      },
+      {
+        "overall": 54,
+        "name": "Robert Vaden",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 55,
+        "name": "Patty Mills",
+        "from": "Denver"
+      },
+      {
+        "overall": 56,
+        "name": "Ahmad Nivins",
+        "from": "Portland"
+      },
+      {
+        "overall": 57,
+        "name": "Emir Preldžić",
+        "from": "Orlando"
+      },
+      {
+        "overall": 60,
+        "name": "Robert Dozier",
+        "from": "Cleveland"
+      }
+    ]
+  },
+  "2010": {
+    "revision": 1390323639,
+    "picks": [
+      {
+        "overall": 9,
+        "name": "Gordon Hayward",
+        "from": "New York"
+      },
+      {
+        "overall": 15,
+        "name": "Larry Sanders",
+        "from": "Chicago"
+      },
+      {
+        "overall": 16,
+        "name": "Luke Babbitt",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 17,
+        "name": "Kevin Séraphin",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 18,
+        "name": "Eric Bledsoe",
+        "from": "Miami"
+      },
+      {
+        "overall": 23,
+        "name": "Trevor Booker",
+        "from": "Utah"
+      },
+      {
+        "overall": 25,
+        "name": "Dominique Jones",
+        "from": "Denver"
+      },
+      {
+        "overall": 26,
+        "name": "Quincy Pondexter",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 27,
+        "name": "Jordan Crawford",
+        "from": "Dallas"
+      },
+      {
+        "overall": 28,
+        "name": "Greivis Vásquez",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 30,
+        "name": "Lazar Hayward",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 32,
+        "name": "Dexter Pittman",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 34,
+        "name": "Armon Johnson",
+        "from": "Golden State"
+      },
+      {
+        "overall": 37,
+        "name": "Darington Hobson",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 39,
+        "name": "Landry Fields",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 41,
+        "name": "Jarvis Varnado",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 42,
+        "name": "Da'Sean Butler",
+        "from": "Toronto"
+      },
+      {
+        "overall": 43,
+        "name": "Devin Ebanks",
+        "from": "Memphis"
+      },
+      {
+        "overall": 44,
+        "name": "Jerome Jordan",
+        "from": "Chicago"
+      },
+      {
+        "overall": 45,
+        "name": "Paulão Prestes",
+        "from": "Houston"
+      },
+      {
+        "overall": 46,
+        "name": "Gani Lawal",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 50,
+        "name": "Solomon Alabi",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 51,
+        "name": "Magnum Rolle",
+        "from": "Portland"
+      },
+      {
+        "overall": 54,
+        "name": "Willie Warren",
+        "from": "Denver"
+      },
+      {
+        "overall": 56,
+        "name": "Hamady N'Diaye",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 57,
+        "name": "Ryan Reid",
+        "from": "Dallas"
+      },
+      {
+        "overall": 60,
+        "name": "Dwayne Collins",
+        "from": "Cleveland"
+      }
+    ]
+  },
+  "2011": {
+    "revision": 1390323538,
+    "picks": [
+      {
+        "overall": 1,
+        "name": "Kyrie Irving",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 3,
+        "name": "Enes Kanter",
+        "from": "New Jersey"
+      },
+      {
+        "overall": 18,
+        "name": "Chris Singleton",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 19,
+        "name": "Tobias Harris",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 20,
+        "name": "Donatas Motiejūnas",
+        "from": "Memphis"
+      },
+      {
+        "overall": 23,
+        "name": "Nikola Mirotić",
+        "from": "Orlando"
+      },
+      {
+        "overall": 27,
+        "name": "JaJuan Johnson",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 28,
+        "name": "Norris Cole",
+        "from": "Miami"
+      },
+      {
+        "overall": 31,
+        "name": "Bojan Bogdanović",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 33,
+        "name": "Kyle Singler",
+        "from": "Toronto"
+      },
+      {
+        "overall": 37,
+        "name": "Trey Thompkins",
+        "from": "Detroit"
+      },
+      {
+        "overall": 38,
+        "name": "Chandler Parsons",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 41,
+        "name": "Darius Morris",
+        "from": "Golden State"
+      },
+      {
+        "overall": 43,
+        "name": "Malcolm Lee",
+        "from": "Utah"
+      },
+      {
+        "overall": 44,
+        "name": "Charles Jenkins",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 45,
+        "name": "Josh Harrellson",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 46,
+        "name": "Andrew Goudelock",
+        "from": "New York"
+      },
+      {
+        "overall": 47,
+        "name": "Travis Leslie",
+        "from": "Houston"
+      },
+      {
+        "overall": 50,
+        "name": "Lavoy Allen",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 52,
+        "name": "Vernon Macklin",
+        "from": "Denver"
+      },
+      {
+        "overall": 54,
+        "name": "Milan Mačvan",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 58,
+        "name": "Ater Majok",
+        "from": "Miami"
+      },
+      {
+        "overall": 60,
+        "name": "Isaiah Thomas",
+        "from": "Chicago"
+      }
+    ]
+  },
+  "2012": {
+    "revision": 1390320525,
+    "picks": [
+      {
+        "overall": 6,
+        "name": "Damian Lillard",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 10,
+        "name": "Austin Rivers",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 12,
+        "name": "Jeremy Lamb",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 14,
+        "name": "John Henson",
+        "from": "Houston"
+      },
+      {
+        "overall": 16,
+        "name": "Royce White",
+        "from": "New York"
+      },
+      {
+        "overall": 18,
+        "name": "Terrence Jones",
+        "from": "Utah"
+      },
+      {
+        "overall": 22,
+        "name": "Fab Melo",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 24,
+        "name": "Jared Cunningham",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 30,
+        "name": "Festus Ezeli",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 34,
+        "name": "Jae Crowder",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 35,
+        "name": "Draymond Green",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 38,
+        "name": "Quincy Miller",
+        "from": "Golden State"
+      },
+      {
+        "overall": 40,
+        "name": "Will Barton",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 43,
+        "name": "Mike Scott",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 44,
+        "name": "Kim English",
+        "from": "Houston"
+      },
+      {
+        "overall": 46,
+        "name": "Darius Miller",
+        "from": "Dallas"
+      },
+      {
+        "overall": 52,
+        "name": "Ognjen Kuzmić",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 54,
+        "name": "Tornike Shengelia",
+        "from": "Memphis"
+      },
+      {
+        "overall": 55,
+        "name": "Darius Johnson-Odom",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 56,
+        "name": "Tomislav Zubčić",
+        "from": "Indiana"
+      },
+      {
+        "overall": 57,
+        "name": "İlkan Karaman",
+        "from": "Miami"
+      },
+      {
+        "overall": 58,
+        "name": "Robbie Hummel",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 60,
+        "name": "Robert Sacre",
+        "from": "Chicago"
+      }
+    ]
+  },
+  "2013": {
+    "revision": 1390317138,
+    "picks": [
+      {
+        "overall": 12,
+        "name": "Steven Adams",
+        "from": "Toronto"
+      },
+      {
+        "overall": 18,
+        "name": "Shane Larkin",
+        "from": "Houston"
+      },
+      {
+        "overall": 19,
+        "name": "Sergey Karasev",
+        "from": "LA Lakers"
+      },
+      {
+        "overall": 21,
+        "name": "Gorgui Dieng",
+        "from": "Golden State"
+      },
+      {
+        "overall": 26,
+        "name": "André Roberson",
+        "from": "Memphis"
+      },
+      {
+        "overall": 30,
+        "name": "Nemanja Nedović",
+        "from": "Miami"
+      },
+      {
+        "overall": 31,
+        "name": "Allen Crabbe",
+        "from": "Orlando"
+      },
+      {
+        "overall": 32,
+        "name": "Álex Abrines",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 34,
+        "name": "Isaiah Canaan",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 35,
+        "name": "Glen Rice Jr.",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 39,
+        "name": "Jeff Withey",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 41,
+        "name": "Jamaal Franklin",
+        "from": "Toronto"
+      },
+      {
+        "overall": 45,
+        "name": "Marko Todorović",
+        "from": "Boston"
+      },
+      {
+        "overall": 50,
+        "name": "James Ennis",
+        "from": "Houston"
+      },
+      {
+        "overall": 51,
+        "name": "Romero Osby",
+        "from": "Golden State"
+      },
+      {
+        "overall": 52,
+        "name": "Lorenzo Brown",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 54,
+        "name": "Arsalan Kazemi",
+        "from": "New York"
+      },
+      {
+        "overall": 56,
+        "name": "Peyton Siva",
+        "from": "Los Angeles Clippers"
+      },
+      {
+        "overall": 57,
+        "name": "Alex Oriakhi",
+        "from": "Denver"
+      },
+      {
+        "overall": 59,
+        "name": "Bojan Dubljević",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 60,
+        "name": "Jānis Timma",
+        "from": "Miami"
+      }
+    ]
+  },
+  "2014": {
+    "revision": 1390316885,
+    "picks": [
+      {
+        "overall": 9,
+        "name": "Noah Vonleh",
+        "from": "Detroit"
+      },
+      {
+        "overall": 10,
+        "name": "Elfrid Payton",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 12,
+        "name": "Dario Šarić",
+        "from": "New York"
+      },
+      {
+        "overall": 16,
+        "name": "Jusuf Nurkić",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 17,
+        "name": "James Young",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 18,
+        "name": "Tyler Ennis",
+        "from": "Washington"
+      },
+      {
+        "overall": 21,
+        "name": "Mitch McGary",
+        "from": "Dallas"
+      },
+      {
+        "overall": 23,
+        "name": "Rodney Hood",
+        "from": "Golden State"
+      },
+      {
+        "overall": 24,
+        "name": "Shabazz Napier",
+        "from": "Portland"
+      },
+      {
+        "overall": 27,
+        "name": "Bogdan Bogdanović",
+        "from": "Indiana"
+      },
+      {
+        "overall": 33,
+        "name": "Joe Harris",
+        "from": "Orlando"
+      },
+      {
+        "overall": 34,
+        "name": "Cleanthony Early",
+        "from": "Boston"
+      },
+      {
+        "overall": 36,
+        "name": "Johnny O'Bryant III",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 37,
+        "name": "DeAndre Daniels",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 39,
+        "name": "Jerami Grant",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 40,
+        "name": "Glenn Robinson III",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 42,
+        "name": "Nick Johnson",
+        "from": "New York"
+      },
+      {
+        "overall": 47,
+        "name": "Russ Smith",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 48,
+        "name": "Lamar Patterson",
+        "from": "Toronto"
+      },
+      {
+        "overall": 51,
+        "name": "Thanasis Antetokounmpo",
+        "from": "Dallas"
+      },
+      {
+        "overall": 52,
+        "name": "Vasilije Micić",
+        "from": "Memphis"
+      },
+      {
+        "overall": 53,
+        "name": "Alessandro Gentile",
+        "from": "Golden State"
+      },
+      {
+        "overall": 54,
+        "name": "Nemanja Dangubić",
+        "from": "Houston"
+      },
+      {
+        "overall": 56,
+        "name": "Devyn Marble",
+        "from": "Portland"
+      },
+      {
+        "overall": 58,
+        "name": "Jordan McRae",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 59,
+        "name": "Xavier Thames",
+        "from": "Oklahoma City"
+      }
+    ]
+  },
+  "2015": {
+    "revision": 1390228060,
+    "picks": [
+      {
+        "overall": 15,
+        "name": "Kelly Oubre Jr.",
+        "from": "Brooklyn Nets"
+      },
+      {
+        "overall": 18,
+        "name": "Sam Dekker",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 27,
+        "name": "Larry Nance Jr.",
+        "from": "Houston Rockets"
+      },
+      {
+        "overall": 28,
+        "name": "R. J. Hunter",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 29,
+        "name": "Chris McCullough",
+        "from": "Atlanta Hawks"
+      },
+      {
+        "overall": 32,
+        "name": "Montrezl Harrell",
+        "from": "New York Knicks"
+      },
+      {
+        "overall": 33,
+        "name": "Jordan Mickey",
+        "from": "Philadelphia 76ers"
+      },
+      {
+        "overall": 35,
+        "name": "Willy Hernangómez",
+        "from": "Orlando Magic"
+      },
+      {
+        "overall": 36,
+        "name": "Rakeem Christmas",
+        "from": "Sacramento Kings"
+      },
+      {
+        "overall": 37,
+        "name": "Richaun Holmes",
+        "from": "Denver Nuggets"
+      },
+      {
+        "overall": 47,
+        "name": "Artūras Gudaitis",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 50,
+        "name": "Marcus Eriksson",
+        "from": "Toronto Raptors"
+      },
+      {
+        "overall": 51,
+        "name": "Tyler Harvey",
+        "from": "Chicago Bulls"
+      },
+      {
+        "overall": 53,
+        "name": "Sir'Dominic Pointer",
+        "from": "Portland Trail Blazers"
+      },
+      {
+        "overall": 54,
+        "name": "Dani Díez",
+        "from": "Cleveland Cavaliers"
+      },
+      {
+        "overall": 56,
+        "name": "Branden Dawson",
+        "from": "Memphis"
+      },
+      {
+        "overall": 57,
+        "name": "Nikola Radičević",
+        "from": "Los Angeles Clippers"
+      },
+      {
+        "overall": 58,
+        "name": "J. P. Tokoto",
+        "from": "Houston Rockets"
+      },
+      {
+        "overall": 60,
+        "name": "Luka Mitrović",
+        "from": "Golden State Warriors"
+      }
+    ]
+  },
+  "2016": {
+    "revision": 1390226019,
+    "picks": [
+      {
+        "overall": 3,
+        "name": "Jaylen Brown",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 7,
+        "name": "Jamal Murray",
+        "from": "New York"
+      },
+      {
+        "overall": 9,
+        "name": "Jakob Pöltl",
+        "from": "Denver"
+      },
+      {
+        "overall": 13,
+        "name": "Georgios Papagiannis",
+        "from": "Washington"
+      },
+      {
+        "overall": 15,
+        "name": "Juancho Hernangómez",
+        "from": "Houston"
+      },
+      {
+        "overall": 16,
+        "name": "Guerschon Yabusele",
+        "from": "Dallas"
+      },
+      {
+        "overall": 19,
+        "name": "Malik Beasley",
+        "from": "Portland"
+      },
+      {
+        "overall": 24,
+        "name": "Timothé Luwawu-Cabarrot",
+        "from": "Miami"
+      },
+      {
+        "overall": 26,
+        "name": "Furkan Korkmaz",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 28,
+        "name": "Skal Labissière",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 31,
+        "name": "Deyonta Davis",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 33,
+        "name": "Cheick Diallo",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 35,
+        "name": "Rade Zagorac",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 36,
+        "name": "Malcolm Brogdon",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 37,
+        "name": "Chinanu Onuaku",
+        "from": "New York"
+      },
+      {
+        "overall": 39,
+        "name": "David Michineau",
+        "from": "Denver"
+      },
+      {
+        "overall": 40,
+        "name": "Diamond Stone",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 44,
+        "name": "Isaïa Cordinier",
+        "from": "Washington"
+      },
+      {
+        "overall": 45,
+        "name": "Demetrius Jackson",
+        "from": "Memphis"
+      },
+      {
+        "overall": 47,
+        "name": "Jake Layman",
+        "from": "Chicago"
+      },
+      {
+        "overall": 48,
+        "name": "Paul Zipser",
+        "from": "Portland"
+      },
+      {
+        "overall": 51,
+        "name": "Ben Bentil",
+        "from": "Miami"
+      },
+      {
+        "overall": 52,
+        "name": "Joel Bolomboy",
+        "from": "Boston"
+      },
+      {
+        "overall": 53,
+        "name": "Petr Cornelie",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 55,
+        "name": "Marcus Paige",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 56,
+        "name": "Daniel Hamilton",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 57,
+        "name": "Wang Zhelin",
+        "from": "Toronto"
+      },
+      {
+        "overall": 58,
+        "name": "Abdel Nader",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 59,
+        "name": "Isaiah Cousins",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 60,
+        "name": "Tyrone Wallace",
+        "from": "Golden State"
+      }
+    ]
+  },
+  "2017": {
+    "revision": 1390224818,
+    "picks": [
+      {
+        "overall": 1,
+        "name": "Markelle Fultz",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 3,
+        "name": "Jayson Tatum",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 5,
+        "name": "De'Aaron Fox",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 10,
+        "name": "Zach Collins",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 20,
+        "name": "Harry Giles III",
+        "from": "Memphis"
+      },
+      {
+        "overall": 22,
+        "name": "Jarrett Allen",
+        "from": "Washington"
+      },
+      {
+        "overall": 23,
+        "name": "OG Anunoby",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 25,
+        "name": "Anžejs Pasečņiks",
+        "from": "Toronto"
+      },
+      {
+        "overall": 26,
+        "name": "Caleb Swanigan",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 27,
+        "name": "Kyle Kuzma",
+        "from": "Boston"
+      },
+      {
+        "overall": 28,
+        "name": "Tony Bradley",
+        "from": "Houston"
+      },
+      {
+        "overall": 30,
+        "name": "Josh Hart",
+        "from": "Golden State"
+      },
+      {
+        "overall": 31,
+        "name": "Frank Jackson",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 33,
+        "name": "Wes Iwundu",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 34,
+        "name": "Frank Mason III",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 36,
+        "name": "Jonah Bolden",
+        "from": "New York"
+      },
+      {
+        "overall": 37,
+        "name": "Semi Ojeleye",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 38,
+        "name": "Jordan Bell",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 39,
+        "name": "Jawun Evans",
+        "from": "Dallas"
+      },
+      {
+        "overall": 41,
+        "name": "Tyler Dorsey",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 42,
+        "name": "Thomas Bryant",
+        "from": "Detroit"
+      },
+      {
+        "overall": 43,
+        "name": "Isaiah Hartenstein",
+        "from": "Denver"
+      },
+      {
+        "overall": 44,
+        "name": "Damyean Dotson",
+        "from": "Chicago"
+      },
+      {
+        "overall": 45,
+        "name": "Dillon Brooks",
+        "from": "Portland"
+      },
+      {
+        "overall": 46,
+        "name": "Sterling Brown",
+        "from": "Miami"
+      },
+      {
+        "overall": 49,
+        "name": "Vlatko Čančar",
+        "from": "Memphis"
+      },
+      {
+        "overall": 50,
+        "name": "Mathias Lessort",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 51,
+        "name": "Monté Morris",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 52,
+        "name": "Edmond Sumner",
+        "from": "Washington"
+      },
+      {
+        "overall": 53,
+        "name": "Kadeem Allen",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 54,
+        "name": "Alec Peters",
+        "from": "Toronto"
+      },
+      {
+        "overall": 56,
+        "name": "Jabari Bird",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 57,
+        "name": "Sasha Vezenkov",
+        "from": "Boston"
+      },
+      {
+        "overall": 58,
+        "name": "Ognjen Jaramaz",
+        "from": "Houston"
+      },
+      {
+        "overall": 60,
+        "name": "Alpha Kaba",
+        "from": "Golden State"
+      }
+    ]
+  },
+  "2018": {
+    "revision": 1390224463,
+    "picks": [
+      {
+        "overall": 8,
+        "name": "Collin Sexton",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 10,
+        "name": "Mikal Bridges",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 12,
+        "name": "Miles Bridges",
+        "from": "Detroit"
+      },
+      {
+        "overall": 16,
+        "name": "Zhaire Smith",
+        "from": "Miami"
+      },
+      {
+        "overall": 19,
+        "name": "Kevin Huerter",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 20,
+        "name": "Josh Okogie",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 22,
+        "name": "Chandler Hutchison",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 25,
+        "name": "Moritz Wagner",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 29,
+        "name": "Džanan Musa",
+        "from": "Toronto"
+      },
+      {
+        "overall": 30,
+        "name": "Omari Spellman",
+        "from": "Houston"
+      },
+      {
+        "overall": 36,
+        "name": "Mitchell Robinson",
+        "from": "Chicago"
+      },
+      {
+        "overall": 38,
+        "name": "Khyri Thomas",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 39,
+        "name": "Isaac Bonga",
+        "from": "New York"
+      },
+      {
+        "overall": 40,
+        "name": "Rodions Kurucs",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 41,
+        "name": "Jarred Vanderbilt",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 43,
+        "name": "Justin Jackson",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 45,
+        "name": "Hamidou Diallo",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 46,
+        "name": "De'Anthony Melton",
+        "from": "Miami"
+      },
+      {
+        "overall": 47,
+        "name": "Sviatoslav Mykhailiuk",
+        "from": "Denver"
+      },
+      {
+        "overall": 51,
+        "name": "Tony Carr",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 54,
+        "name": "Shake Milton",
+        "from": "Portland"
+      },
+      {
+        "overall": 55,
+        "name": "Arnoldas Kulboka",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 57,
+        "name": "Kevin Hervey",
+        "from": "Boston"
+      },
+      {
+        "overall": 58,
+        "name": "Thomas Welsh",
+        "from": "Golden State"
+      },
+      {
+        "overall": 59,
+        "name": "George King",
+        "from": "Toronto"
+      },
+      {
+        "overall": 60,
+        "name": "Kostas Antetokounmpo",
+        "from": "Houston"
+      }
+    ]
+  },
+  "2019": {
+    "revision": 1390221385,
+    "picks": [
+      {
+        "overall": 10,
+        "name": "Cam Reddish",
+        "from": "Dallas"
+      },
+      {
+        "overall": 14,
+        "name": "Romeo Langford",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 20,
+        "name": "Matisse Thybulle",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 26,
+        "name": "Dylan Windler",
+        "from": "Houston"
+      },
+      {
+        "overall": 27,
+        "name": "Mfiondu Kabengele",
+        "from": "Denver"
+      },
+      {
+        "overall": 29,
+        "name": "Keldon Johnson",
+        "from": "Toronto"
+      },
+      {
+        "overall": 31,
+        "name": "Nic Claxton",
+        "from": "New York"
+      },
+      {
+        "overall": 33,
+        "name": "Carsen Edwards",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 34,
+        "name": "Bruno Fernando",
+        "from": "Chicago"
+      },
+      {
+        "overall": 36,
+        "name": "Cody Martin",
+        "from": "Washington"
+      },
+      {
+        "overall": 38,
+        "name": "Daniel Gafford",
+        "from": "Memphis"
+      },
+      {
+        "overall": 40,
+        "name": "Justin James",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 41,
+        "name": "Eric Paschall",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 42,
+        "name": "Admiral Schofield",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 43,
+        "name": "Jaylen Nowell",
+        "from": "Miami"
+      },
+      {
+        "overall": 44,
+        "name": "Bol Bol",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 45,
+        "name": "Isaiah Roby",
+        "from": "Detroit"
+      },
+      {
+        "overall": 46,
+        "name": "Talen Horton-Tucker",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 47,
+        "name": "Ignas Brazdeikis",
+        "from": "Orlando"
+      },
+      {
+        "overall": 52,
+        "name": "Jalen McDaniels",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 55,
+        "name": "Kyle Guy",
+        "from": "Houston"
+      },
+      {
+        "overall": 56,
+        "name": "Jaylen Hands",
+        "from": "Portland"
+      },
+      {
+        "overall": 57,
+        "name": "Jordan Bone",
+        "from": "Denver"
+      },
+      {
+        "overall": 60,
+        "name": "Vanja Marinković",
+        "from": "Milwaukee"
+      }
+    ]
+  },
+  "2020": {
+    "revision": 1390217642,
+    "picks": [
+      {
+        "overall": 14,
+        "name": "Aaron Nesmith",
+        "from": "Memphis"
+      },
+      {
+        "overall": 17,
+        "name": "Aleksej Pokuševski",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 19,
+        "name": "Saddiq Bey",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 21,
+        "name": "Tyrese Maxey",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 22,
+        "name": "Zeke Nnaji",
+        "from": "Houston"
+      },
+      {
+        "overall": 23,
+        "name": "Leandro Bolmaro",
+        "from": "Utah"
+      },
+      {
+        "overall": 24,
+        "name": "R. J. Hampton",
+        "from": "Indiana"
+      },
+      {
+        "overall": 25,
+        "name": "Immanuel Quickley",
+        "from": "Denver"
+      },
+      {
+        "overall": 27,
+        "name": "Udoka Azubuike",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 30,
+        "name": "Desmond Bane",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 31,
+        "name": "Tyrell Terry",
+        "from": "Golden State"
+      },
+      {
+        "overall": 32,
+        "name": "Vernon Carey Jr.",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 34,
+        "name": "Théo Maledon",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 35,
+        "name": "Xavier Tillman",
+        "from": "Detroit"
+      },
+      {
+        "overall": 36,
+        "name": "Tyler Bey",
+        "from": "New York"
+      },
+      {
+        "overall": 37,
+        "name": "Vít Krejčí",
+        "from": "Chicago"
+      },
+      {
+        "overall": 38,
+        "name": "Saben Lee",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 39,
+        "name": "Elijah Hughes",
+        "from": "Washington"
+      },
+      {
+        "overall": 40,
+        "name": "Robert Woodard II",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 44,
+        "name": "Marko Simonović",
+        "from": "Memphis"
+      },
+      {
+        "overall": 45,
+        "name": "Jordan Nwora",
+        "from": "Orlando"
+      },
+      {
+        "overall": 47,
+        "name": "Yam Madar",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 48,
+        "name": "Nico Mannion",
+        "from": "Dallas"
+      },
+      {
+        "overall": 50,
+        "name": "Skylar Mays",
+        "from": "Miami"
+      },
+      {
+        "overall": 51,
+        "name": "Justinian Jessup",
+        "from": "Utah"
+      },
+      {
+        "overall": 52,
+        "name": "Kenyon Martin Jr.",
+        "from": "Houston"
+      },
+      {
+        "overall": 55,
+        "name": "Jay Scrubb",
+        "from": "Denver"
+      },
+      {
+        "overall": 56,
+        "name": "Grant Riller",
+        "from": "Boston"
+      },
+      {
+        "overall": 58,
+        "name": "Paul Reed",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 60,
+        "name": "Sam Merrill",
+        "from": "Milwaukee"
+      }
+    ]
+  },
+  "2021": {
+    "revision": 1390215241,
+    "picks": [
+      {
+        "overall": 7,
+        "name": "Jonathan Kuminga",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 8,
+        "name": "Franz Wagner",
+        "from": "Chicago"
+      },
+      {
+        "overall": 16,
+        "name": "Alperen Şengün",
+        "from": "Boston"
+      },
+      {
+        "overall": 18,
+        "name": "Tre Mann",
+        "from": "Miami"
+      },
+      {
+        "overall": 21,
+        "name": "Keon Johnson",
+        "from": "Dallas"
+      },
+      {
+        "overall": 23,
+        "name": "Usman Garuba",
+        "from": "Portland"
+      },
+      {
+        "overall": 24,
+        "name": "Josh Christopher",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 31,
+        "name": "Isaiah Todd",
+        "from": "Houston"
+      },
+      {
+        "overall": 32,
+        "name": "Jeremiah Robinson-Earl",
+        "from": "Detroit"
+      },
+      {
+        "overall": 35,
+        "name": "Herbert Jones",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 36,
+        "name": "Miles McBride",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 37,
+        "name": "JT Thor",
+        "from": "Toronto"
+      },
+      {
+        "overall": 38,
+        "name": "Ayo Dosunmu",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 40,
+        "name": "Jared Butler",
+        "from": "Chicago"
+      },
+      {
+        "overall": 42,
+        "name": "Isaiah Livers",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 43,
+        "name": "Greg Brown",
+        "from": "Washington"
+      },
+      {
+        "overall": 44,
+        "name": "Kessler Edwards",
+        "from": "Indiana"
+      },
+      {
+        "overall": 46,
+        "name": "Dalano Banton",
+        "from": "Memphis"
+      },
+      {
+        "overall": 47,
+        "name": "David Johnson",
+        "from": "Golden State"
+      },
+      {
+        "overall": 48,
+        "name": "Sharife Cooper",
+        "from": "Miami"
+      },
+      {
+        "overall": 49,
+        "name": "Marcus Zegarowski",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 50,
+        "name": "Filip Petrušev",
+        "from": "New York"
+      },
+      {
+        "overall": 51,
+        "name": "Brandon Boston Jr.",
+        "from": "Portland"
+      },
+      {
+        "overall": 52,
+        "name": "Luka Garza",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 53,
+        "name": "Charles Bassey",
+        "from": "Dallas"
+      },
+      {
+        "overall": 54,
+        "name": "Sandro Mamukelashvili",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 55,
+        "name": "Aaron Wiggins",
+        "from": "Denver"
+      },
+      {
+        "overall": 56,
+        "name": "Scottie Lewis",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 57,
+        "name": "Balša Koprivica",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 58,
+        "name": "Jericho Sims",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 59,
+        "name": "RaiQuan Gray",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 60,
+        "name": "Georgios Kalaitzakis",
+        "from": "Utah"
+      }
+    ]
+  },
+  "2022": {
+    "revision": 1390213846,
+    "picks": [
+      {
+        "overall": 8,
+        "name": "Dyson Daniels",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 12,
+        "name": "Jalen Williams",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 15,
+        "name": "Mark Williams",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 17,
+        "name": "Tari Eason",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 20,
+        "name": "Malaki Branham",
+        "from": "Toronto"
+      },
+      {
+        "overall": 22,
+        "name": "Walker Kessler",
+        "from": "Utah"
+      },
+      {
+        "overall": 24,
+        "name": "MarJon Beauchamp",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 25,
+        "name": "Blake Wesley",
+        "from": "Boston"
+      },
+      {
+        "overall": 30,
+        "name": "Peyton Watson",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 31,
+        "name": "Andrew Nembhard",
+        "from": "Houston"
+      },
+      {
+        "overall": 33,
+        "name": "Christian Koloko",
+        "from": "Detroit"
+      },
+      {
+        "overall": 35,
+        "name": "Max Christie",
+        "from": "Indiana"
+      },
+      {
+        "overall": 38,
+        "name": "Kennedy Chandler",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 39,
+        "name": "Khalifa Diop",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 40,
+        "name": "Bryce McGowens",
+        "from": "Washington"
+      },
+      {
+        "overall": 46,
+        "name": "Ismaël Kamagate",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 47,
+        "name": "Vince Williams Jr.",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 49,
+        "name": "Isaiah Mobley",
+        "from": "Chicago"
+      },
+      {
+        "overall": 50,
+        "name": "Matteo Spagnolo",
+        "from": "Denver"
+      },
+      {
+        "overall": 51,
+        "name": "Tyrese Martin",
+        "from": "Toronto"
+      },
+      {
+        "overall": 52,
+        "name": "Karlo Matković",
+        "from": "Utah"
+      },
+      {
+        "overall": 54,
+        "name": "Yannick Nzosa",
+        "from": "Dallas"
+      },
+      {
+        "overall": 56,
+        "name": "Luke Travers",
+        "from": "Miami"
+      },
+      {
+        "overall": 57,
+        "name": "Jabari Walker",
+        "from": "Memphis"
+      },
+      {
+        "overall": 58,
+        "name": "Hugo Besson",
+        "from": "Phoenix"
+      }
+    ]
+  },
+  "2023": {
+    "revision": 1393072387,
+    "picks": [
+      {
+        "overall": 11,
+        "name": "Jett Howard",
+        "from": "Chicago"
+      },
+      {
+        "overall": 16,
+        "name": "Keyonte George",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 20,
+        "name": "Cam Whitmore",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 21,
+        "name": "Noah Clowney",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 23,
+        "name": "Kris Murray",
+        "from": "New York"
+      },
+      {
+        "overall": 26,
+        "name": "Ben Sheppard",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 27,
+        "name": "Nick Smith Jr.",
+        "from": "Denver"
+      },
+      {
+        "overall": 28,
+        "name": "Brice Sensabaugh",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 29,
+        "name": "Julian Strawther",
+        "from": "Boston"
+      },
+      {
+        "overall": 30,
+        "name": "Kobe Brown",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 32,
+        "name": "Jalen Pickett",
+        "from": "Houston"
+      },
+      {
+        "overall": 34,
+        "name": "Colby Jones",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 35,
+        "name": "Julian Phillips",
+        "from": "Portland"
+      },
+      {
+        "overall": 37,
+        "name": "Hunter Tyson",
+        "from": "Washington"
+      },
+      {
+        "overall": 38,
+        "name": "Jordan Walsh",
+        "from": "Indiana"
+      },
+      {
+        "overall": 39,
+        "name": "Mouhamed Gueye",
+        "from": "Utah"
+      },
+      {
+        "overall": 40,
+        "name": "Maxwell Lewis",
+        "from": "Dallas"
+      },
+      {
+        "overall": 41,
+        "name": "Amari Bailey",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 42,
+        "name": "Tristan Vukčević",
+        "from": "Chicago"
+      },
+      {
+        "overall": 43,
+        "name": "Rayan Rupert",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 44,
+        "name": "Sidy Cissoko",
+        "from": "Toronto"
+      },
+      {
+        "overall": 45,
+        "name": "GG Jackson",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 46,
+        "name": "Seth Lundy",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 49,
+        "name": "Emoni Bates",
+        "from": "Golden State"
+      },
+      {
+        "overall": 50,
+        "name": "Keyontae Johnson",
+        "from": "Miami"
+      },
+      {
+        "overall": 53,
+        "name": "Jaylen Clark",
+        "from": "New York"
+      },
+      {
+        "overall": 55,
+        "name": "Isaiah Wong",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 57,
+        "name": "Trayce Jackson-Davis",
+        "from": "Boston"
+      }
+    ]
+  },
+  "2024": {
+    "revision": 1392898236,
+    "picks": [
+      {
+        "overall": 3,
+        "name": "Reed Sheppard",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 8,
+        "name": "Rob Dillingham",
+        "from": "Toronto"
+      },
+      {
+        "overall": 12,
+        "name": "|Nikola Topić",
+        "from": "Houston"
+      },
+      {
+        "overall": 14,
+        "name": "Bub Carrington",
+        "from": "Golden State"
+      },
+      {
+        "overall": 19,
+        "name": "Ja'Kobe Walter",
+        "from": "Indiana"
+      },
+      {
+        "overall": 21,
+        "name": "Yves Missi",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 23,
+        "name": "AJ Johnson",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 24,
+        "name": "Kyshawn George",
+        "from": "Dallas"
+      },
+      {
+        "overall": 26,
+        "name": "Dillon Jones",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 29,
+        "name": "Isaiah Collier",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 31,
+        "name": "Jonathan Mogbo",
+        "from": "Detroit"
+      },
+      {
+        "overall": 32,
+        "name": "Kyle Filipowski",
+        "from": "Washington"
+      },
+      {
+        "overall": 33,
+        "name": "Tyler Smith",
+        "from": "Portland"
+      },
+      {
+        "overall": 34,
+        "name": "Tyler Kolek",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 36,
+        "name": "Juan Núñez",
+        "from": "Toronto"
+      },
+      {
+        "overall": 37,
+        "name": "Bobi Klintman",
+        "from": "Memphis"
+      },
+      {
+        "overall": 38,
+        "name": "Ajay Mitchell",
+        "from": "Utah"
+      },
+      {
+        "overall": 39,
+        "name": "Jaylen Wells",
+        "from": "Brooklyn"
+      },
+      {
+        "overall": 40,
+        "name": "Oso Ighodaro",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 41,
+        "name": "Adem Bona",
+        "from": "Chicago"
+      },
+      {
+        "overall": 42,
+        "name": "KJ Simpson",
+        "from": "Houston"
+      },
+      {
+        "overall": 44,
+        "name": "Pelle Larsson",
+        "from": "Golden State"
+      },
+      {
+        "overall": 46,
+        "name": "Cam Christie",
+        "from": "Indiana"
+      },
+      {
+        "overall": 48,
+        "name": "Harrison Ingram",
+        "from": "L.A. Lakers"
+      },
+      {
+        "overall": 49,
+        "name": "Tristen Newton",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 50,
+        "name": "Enrique Freeman",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 51,
+        "name": "Melvin Ajinça",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 52,
+        "name": "Quinten Post",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 53,
+        "name": "Cam Spencer",
+        "from": "New York"
+      },
+      {
+        "overall": 54,
+        "name": "Anton Watson",
+        "from": "Dallas"
+      },
+      {
+        "overall": 55,
+        "name": "Bronny James",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 56,
+        "name": "Kevin McCullar Jr.",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 57,
+        "name": "Ulrich Chomche",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 58,
+        "name": "Ariel Hukporti",
+        "from": "Boston"
+      }
+    ]
+  },
+  "2025": {
+    "revision": 1389565980,
+    "picks": [
+      {
+        "overall": 10,
+        "name": "Khaman Maluach",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 13,
+        "name": "Derik Queen",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 14,
+        "name": "Carter Bryant",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 15,
+        "name": "Thomas Sorber",
+        "from": "Miami"
+      },
+      {
+        "overall": 16,
+        "name": "Yang Hansen",
+        "from": "Orlando"
+      },
+      {
+        "overall": 17,
+        "name": "Joan Beringer",
+        "from": "Detroit"
+      },
+      {
+        "overall": 18,
+        "name": "Walter Clayton Jr.",
+        "from": "Memphis"
+      },
+      {
+        "overall": 19,
+        "name": "Nolan Traoré",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 20,
+        "name": "Kasparas Jakučionis",
+        "from": "Golden State"
+      },
+      {
+        "overall": 21,
+        "name": "Will Riley",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 22,
+        "name": "Drake Powell",
+        "from": "LA Lakers"
+      },
+      {
+        "overall": 23,
+        "name": "Asa Newell",
+        "from": "Indiana"
+      },
+      {
+        "overall": 24,
+        "name": "Nique Clifford",
+        "from": "LA Clippers"
+      },
+      {
+        "overall": 25,
+        "name": "Jase Richardson",
+        "from": "Denver"
+      },
+      {
+        "overall": 26,
+        "name": "Ben Saraf",
+        "from": "New York"
+      },
+      {
+        "overall": 27,
+        "name": "Danny Wolf",
+        "from": "Houston"
+      },
+      {
+        "overall": 29,
+        "name": "Liam McNeeley",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 30,
+        "name": "Yanic Konan Niederhäuser",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 31,
+        "name": "Rasheer Fleming",
+        "from": "Utah"
+      },
+      {
+        "overall": 32,
+        "name": "Noah Penda",
+        "from": "Washington"
+      },
+      {
+        "overall": 34,
+        "name": "Ryan Kalkbrenner",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 37,
+        "name": "Chaz Lanier",
+        "from": "Toronto"
+      },
+      {
+        "overall": 39,
+        "name": "Alijah Martin",
+        "from": "Portland"
+      },
+      {
+        "overall": 40,
+        "name": "Micah Peavy",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 41,
+        "name": "Koby Brea",
+        "from": "Miami"
+      },
+      {
+        "overall": 42,
+        "name": "Maxime Raynaud",
+        "from": "Chicago"
+      },
+      {
+        "overall": 43,
+        "name": "Jamir Watkins",
+        "from": "Dallas"
+      },
+      {
+        "overall": 44,
+        "name": "Brooks Barnhizer",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 45,
+        "name": "Rocco Zikarsky",
+        "from": "Sacramento"
+      },
+      {
+        "overall": 47,
+        "name": "Bogoljub Marković",
+        "from": "Detroit"
+      },
+      {
+        "overall": 48,
+        "name": "Javon Small",
+        "from": "Golden State"
+      },
+      {
+        "overall": 49,
+        "name": "Tyrese Proctor",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 50,
+        "name": "Kobe Sanders",
+        "from": "Memphis"
+      },
+      {
+        "overall": 51,
+        "name": "Mohamed Diawara",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 52,
+        "name": "Alex Toohey",
+        "from": "Denver"
+      },
+      {
+        "overall": 53,
+        "name": "John Tonje",
+        "from": "LA Clippers"
+      },
+      {
+        "overall": 56,
+        "name": "Will Richard",
+        "from": "Houston"
+      },
+      {
+        "overall": 57,
+        "name": "Max Shulga",
+        "from": "Boston"
+      },
+      {
+        "overall": 59,
+        "name": "Jahmai Mashack",
+        "from": "Oklahoma City"
+      }
+    ]
+  },
+  "2026": {
+    "revision": 1394004870,
+    "picks": [
+      {
+        "overall": 5,
+        "name": "Keaton Wagler",
+        "from": "Indiana"
+      },
+      {
+        "overall": 8,
+        "name": "Kingston Flemings",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 12,
+        "name": "Aday Mara",
+        "from": "L.A. Clippers"
+      },
+      {
+        "overall": 15,
+        "name": "Dailyn Swain",
+        "from": "Portland"
+      },
+      {
+        "overall": 16,
+        "name": "Bennett Stirtz",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 17,
+        "name": "Ebuka Okorie",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 18,
+        "name": "Christian Anderson Jr.",
+        "from": "Orlando"
+      },
+      {
+        "overall": 20,
+        "name": "Jayden Quaintance",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 21,
+        "name": "Karim López",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 22,
+        "name": "Labaron Philon Jr.",
+        "from": "Houston"
+      },
+      {
+        "overall": 23,
+        "name": "Zuby Ejiofor",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 28,
+        "name": "Joshua Jefferson",
+        "from": "Detroit"
+      },
+      {
+        "overall": 29,
+        "name": "Alex Karaban",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 30,
+        "name": "Koa Peat",
+        "from": "Oklahoma City"
+      },
+      {
+        "overall": 31,
+        "name": "Bruce Thornton",
+        "from": "Washington"
+      },
+      {
+        "overall": 32,
+        "name": "Richie Saunders",
+        "from": "Indiana"
+      },
+      {
+        "overall": 35,
+        "name": "Trevon Brazile",
+        "from": "Utah"
+      },
+      {
+        "overall": 36,
+        "name": "Baba Miller",
+        "from": "Memphis"
+      },
+      {
+        "overall": 37,
+        "name": "Ryan Conwell",
+        "from": "Dallas"
+      },
+      {
+        "overall": 38,
+        "name": "Braden Smith",
+        "from": "New Orleans"
+      },
+      {
+        "overall": 39,
+        "name": "Jack Kayil",
+        "from": "Chicago"
+      },
+      {
+        "overall": 40,
+        "name": "Dillon Mitchell",
+        "from": "Milwaukee"
+      },
+      {
+        "overall": 41,
+        "name": "Otega Oweh",
+        "from": "Golden State"
+      },
+      {
+        "overall": 42,
+        "name": "Ja'Kobi Gillespie",
+        "from": "Portland"
+      },
+      {
+        "overall": 43,
+        "name": "Tyler Bilodeau",
+        "from": "LA Clippers"
+      },
+      {
+        "overall": 44,
+        "name": "Maliq Brown",
+        "from": "Miami"
+      },
+      {
+        "overall": 45,
+        "name": "Emanuel Sharp",
+        "from": "Charlotte"
+      },
+      {
+        "overall": 47,
+        "name": "Tyler Nickel",
+        "from": "Philadelphia"
+      },
+      {
+        "overall": 48,
+        "name": "Tobi Lawal",
+        "from": "Phoenix"
+      },
+      {
+        "overall": 49,
+        "name": "Bryce Hopkins",
+        "from": "Atlanta"
+      },
+      {
+        "overall": 51,
+        "name": "Izaiyah Nelson",
+        "from": "Minnesota"
+      },
+      {
+        "overall": 52,
+        "name": "Henri Veesaar",
+        "from": "Cleveland"
+      },
+      {
+        "overall": 54,
+        "name": "Lajae Jones",
+        "from": "LA Lakers"
+      },
+      {
+        "overall": 56,
+        "name": "Vsevolod Ishchenko",
+        "from": "Denver"
+      },
+      {
+        "overall": 57,
+        "name": "Narcisse Ngoy",
+        "from": "Boston"
+      },
+      {
+        "overall": 58,
+        "name": "Jaron Pierre Jr.",
+        "from": "Detroit"
+      },
+      {
+        "overall": 59,
+        "name": "Trey Kaufman-Renn",
+        "from": "San Antonio"
+      },
+      {
+        "overall": 60,
+        "name": "Malique Lewis",
+        "from": "Oklahoma City"
+      }
+    ]
+  }
+}

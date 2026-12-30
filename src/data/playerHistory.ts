@@ -1,16 +1,20 @@
 import type { Season } from './seasonData'
-import type { PlayoffStage, RosterEntry, Team } from 'types'
+import type { PlayoffStage, PostseasonEntry, RosterEntry, Team } from 'types'
 
+// A player's time with one team in a season; player is missing if they only joined for the postseason
 export type PlayerStint = {
   season: string
   team: Team
-  player: RosterEntry
+  player?: RosterEntry
   playoff?: PlayoffStage
+  postseason?: PostseasonEntry
 }
 
+type RegularStint = PlayerStint & { player: RosterEntry }
+
 // Orders one season's stints by following each move, then lists the latest team first
-function chainStints(stints: PlayerStint[]): PlayerStint[] {
-  const ordered: PlayerStint[] = []
+function chainStints(stints: RegularStint[]): RegularStint[] {
+  const ordered: RegularStint[] = []
   let next = stints.find((stint) => !stint.player.joinedFrom)
   while (next && !ordered.includes(next)) {
     ordered.push(next)
@@ -27,17 +31,24 @@ export function getPlayerHistory(
   seasons: Season[],
   playerId: string
 ): PlayerStint[] {
-  return seasons.flatMap((season) => {
-    const stints: PlayerStint[] = []
+  const history = seasons.flatMap((season): PlayerStint[] => {
+    const stints: RegularStint[] = []
+    const postseasonOnly: PlayerStint[] = []
     for (const team of season.teams) {
       const player = team.roster?.find((entry) => entry.id === playerId)
-      if (!player) continue
+      const postseason = team.postseason?.find((entry) => entry.id === playerId)
+      const stint = { season: season.name, team: team.teamId, postseason }
+      if (!player) {
+        if (postseason) postseasonOnly.push(stint)
+        continue
+      }
       // A player who left mid-season wasn't with the team for its playoff run
       const playoff = player.leftFor ? undefined : team.playoff
-      stints.push({ season: season.name, team: team.teamId, player, playoff })
+      stints.push({ ...stint, player, playoff })
     }
-    return chainStints(stints)
+    return [...postseasonOnly, ...chainStints(stints)]
   })
+  return history.some((stint) => stint.player) ? history : []
 }
 
 export type PlayerSummary = {

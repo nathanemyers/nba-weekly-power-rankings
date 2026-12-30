@@ -1,0 +1,470 @@
+{
+  "year": 2022,
+  "source": "https://www.basketball-reference.com/draft/NBA_2022.html",
+  "picks": [
+    {
+      "round": 1,
+      "pick": 1,
+      "overall": 1,
+      "team": "Orlando Magic",
+      "playerId": "banchpa01",
+      "name": "Paolo Banchero"
+    },
+    {
+      "round": 1,
+      "pick": 2,
+      "overall": 2,
+      "team": "Oklahoma City Thunder",
+      "playerId": "holmgch01",
+      "name": "Chet Holmgren"
+    },
+    {
+      "round": 1,
+      "pick": 3,
+      "overall": 3,
+      "team": "Houston Rockets",
+      "playerId": "smithja05",
+      "name": "Jabari Smith Jr."
+    },
+    {
+      "round": 1,
+      "pick": 4,
+      "overall": 4,
+      "team": "Sacramento Kings",
+      "playerId": "murrake02",
+      "name": "Keegan Murray"
+    },
+    {
+      "round": 1,
+      "pick": 5,
+      "overall": 5,
+      "team": "Detroit Pistons",
+      "playerId": "iveyja01",
+      "name": "Jaden Ivey"
+    },
+    {
+      "round": 1,
+      "pick": 6,
+      "overall": 6,
+      "team": "Indiana Pacers",
+      "playerId": "mathube01",
+      "name": "Bennedict Mathurin"
+    },
+    {
+      "round": 1,
+      "pick": 7,
+      "overall": 7,
+      "team": "Portland Trail Blazers",
+      "playerId": "sharpsh01",
+      "name": "Shaedon Sharpe"
+    },
+    {
+      "round": 1,
+      "pick": 8,
+      "overall": 8,
+      "team": "New Orleans Pelicans",
+      "playerId": "daniedy01",
+      "name": "Dyson Daniels"
+    },
+    {
+      "round": 1,
+      "pick": 9,
+      "overall": 9,
+      "team": "San Antonio Spurs",
+      "playerId": "sochaje01",
+      "name": "Jeremy Sochan"
+    },
+    {
+      "round": 1,
+      "pick": 10,
+      "overall": 10,
+      "team": "Washington Wizards",
+      "playerId": "davisjo06",
+      "name": "Johnny Davis"
+    },
+    {
+      "round": 1,
+      "pick": 11,
+      "overall": 11,
+      "team": "New York Knicks",
+      "playerId": "diengou01",
+      "name": "Ousmane Dieng"
+    },
+    {
+      "round": 1,
+      "pick": 12,
+      "overall": 12,
+      "team": "Oklahoma City Thunder",
+      "playerId": "willija06",
+      "name": "Jalen Williams"
+    },
+    {
+      "round": 1,
+      "pick": 13,
+      "overall": 13,
+      "team": "Charlotte Hornets",
+      "playerId": "durenja01",
+      "name": "Jalen Duren"
+    },
+    {
+      "round": 1,
+      "pick": 14,
+      "overall": 14,
+      "team": "Cleveland Cavaliers",
+      "playerId": "agbajoc01",
+      "name": "Ochai Agbaji"
+    },
+    {
+      "round": 1,
+      "pick": 15,
+      "overall": 15,
+      "team": "Charlotte Hornets",
+      "playerId": "willima07",
+      "name": "Mark Williams"
+    },
+    {
+      "round": 1,
+      "pick": 16,
+      "overall": 16,
+      "team": "Atlanta Hawks",
+      "playerId": "griffaj01",
+      "name": "AJ Griffin"
+    },
+    {
+      "round": 1,
+      "pick": 17,
+      "overall": 17,
+      "team": "Houston Rockets",
+      "playerId": "easonta01",
+      "name": "Tari Eason"
+    },
+    {
+      "round": 1,
+      "pick": 18,
+      "overall": 18,
+      "team": "Chicago Bulls",
+      "playerId": "terryda01",
+      "name": "Dalen Terry"
+    },
+    {
+      "round": 1,
+      "pick": 19,
+      "overall": 19,
+      "team": "Minnesota Timberwolves",
+      "playerId": "laravja01",
+      "name": "Jake LaRavia"
+    },
+    {
+      "round": 1,
+      "pick": 20,
+      "overall": 20,
+      "team": "San Antonio Spurs",
+      "playerId": "branhma01",
+      "name": "Malaki Branham"
+    },
+    {
+      "round": 1,
+      "pick": 21,
+      "overall": 21,
+      "team": "Denver Nuggets",
+      "playerId": "braunch01",
+      "name": "Christian Braun"
+    },
+    {
+      "round": 1,
+      "pick": 22,
+      "overall": 22,
+      "team": "Memphis Grizzlies",
+      "playerId": "kesslwa01",
+      "name": "Walker Kessler"
+    },
+    {
+      "round": 1,
+      "pick": 23,
+      "overall": 23,
+      "team": "Philadelphia 76ers",
+      "playerId": "roddyda01",
+      "name": "David Roddy"
+    },
+    {
+      "round": 1,
+      "pick": 24,
+      "overall": 24,
+      "team": "Milwaukee Bucks",
+      "playerId": "beaucma01",
+      "name": "MarJon Beauchamp"
+    },
+    {
+      "round": 1,
+      "pick": 25,
+      "overall": 25,
+      "team": "San Antonio Spurs",
+      "playerId": "weslebl01",
+      "name": "Blake Wesley"
+    },
+    {
+      "round": 1,
+      "pick": 26,
+      "overall": 26,
+      "team": "Dallas Mavericks",
+      "playerId": "moorewe01",
+      "name": "Wendell Moore Jr."
+    },
+    {
+      "round": 1,
+      "pick": 27,
+      "overall": 27,
+      "team": "Miami Heat",
+      "playerId": "jovicni01",
+      "name": "Nikola Jović"
+    },
+    {
+      "round": 1,
+      "pick": 28,
+      "overall": 28,
+      "team": "Golden State Warriors",
+      "playerId": "baldwpa01",
+      "name": "Patrick Baldwin Jr."
+    },
+    {
+      "round": 1,
+      "pick": 29,
+      "overall": 29,
+      "team": "Memphis Grizzlies",
+      "playerId": "washity02",
+      "name": "TyTy Washington Jr."
+    },
+    {
+      "round": 1,
+      "pick": 30,
+      "overall": 30,
+      "team": "Oklahoma City Thunder",
+      "playerId": "watsope01",
+      "name": "Peyton Watson"
+    },
+    {
+      "round": 2,
+      "pick": 1,
+      "overall": 31,
+      "team": "Indiana Pacers",
+      "playerId": "nembhan01",
+      "name": "Andrew Nembhard"
+    },
+    {
+      "round": 2,
+      "pick": 2,
+      "overall": 32,
+      "team": "Orlando Magic",
+      "playerId": "houstca01",
+      "name": "Caleb Houstan"
+    },
+    {
+      "round": 2,
+      "pick": 3,
+      "overall": 33,
+      "team": "Toronto Raptors",
+      "playerId": "kolokch01",
+      "name": "Christian Koloko"
+    },
+    {
+      "round": 2,
+      "pick": 4,
+      "overall": 34,
+      "team": "Oklahoma City Thunder",
+      "playerId": "willija07",
+      "name": "Jaylin Williams"
+    },
+    {
+      "round": 2,
+      "pick": 5,
+      "overall": 35,
+      "team": "Los Angeles Lakers",
+      "playerId": "chrisma02",
+      "name": "Max Christie"
+    },
+    {
+      "round": 2,
+      "pick": 6,
+      "overall": 36,
+      "team": "Portland Trail Blazers",
+      "playerId": "prociga01",
+      "name": "Gabriele Procida"
+    },
+    {
+      "round": 2,
+      "pick": 7,
+      "overall": 37,
+      "team": "Sacramento Kings",
+      "playerId": "hardyja02",
+      "name": "Jaden Hardy"
+    },
+    {
+      "round": 2,
+      "pick": 8,
+      "overall": 38,
+      "team": "San Antonio Spurs",
+      "playerId": "chandke01",
+      "name": "Kennedy Chandler"
+    },
+    {
+      "round": 2,
+      "pick": 9,
+      "overall": 39,
+      "team": "Cleveland Cavaliers",
+      "playerId": "diopkh01",
+      "name": "Khalifa Diop"
+    },
+    {
+      "round": 2,
+      "pick": 10,
+      "overall": 40,
+      "team": "Minnesota Timberwolves",
+      "playerId": "mcgowbr01",
+      "name": "Bryce McGowens"
+    },
+    {
+      "round": 2,
+      "pick": 11,
+      "overall": 41,
+      "team": "New Orleans Pelicans",
+      "playerId": "liddeej01",
+      "name": "E.J. Liddell"
+    },
+    {
+      "round": 2,
+      "pick": 12,
+      "overall": 42,
+      "team": "New York Knicks",
+      "playerId": "keelstr01",
+      "name": "Trevor Keels"
+    },
+    {
+      "round": 2,
+      "pick": 13,
+      "overall": 43,
+      "team": "Los Angeles Clippers",
+      "playerId": "diabamo01",
+      "name": "Moussa Diabaté"
+    },
+    {
+      "round": 2,
+      "pick": 14,
+      "overall": 44,
+      "team": "Atlanta Hawks",
+      "playerId": "rolliry01",
+      "name": "Ryan Rollins"
+    },
+    {
+      "round": 2,
+      "pick": 15,
+      "overall": 45,
+      "team": "Charlotte Hornets",
+      "playerId": "minotjo01",
+      "name": "Josh Minott"
+    },
+    {
+      "round": 2,
+      "pick": 16,
+      "overall": 46,
+      "team": "Detroit Pistons",
+      "playerId": "kamagis01",
+      "name": "Ismael Kamagate"
+    },
+    {
+      "round": 2,
+      "pick": 17,
+      "overall": 47,
+      "team": "Memphis Grizzlies",
+      "playerId": "willivi01",
+      "name": "Vince Williams Jr."
+    },
+    {
+      "round": 2,
+      "pick": 18,
+      "overall": 48,
+      "team": "Minnesota Timberwolves",
+      "playerId": "brownke03",
+      "name": "Kendall Brown"
+    },
+    {
+      "round": 2,
+      "pick": 19,
+      "overall": 49,
+      "team": "Cleveland Cavaliers",
+      "playerId": "mobleis01",
+      "name": "Isaiah Mobley"
+    },
+    {
+      "round": 2,
+      "pick": 20,
+      "overall": 50,
+      "team": "Minnesota Timberwolves",
+      "playerId": "spagnma01",
+      "name": "Matteo Spagnolo"
+    },
+    {
+      "round": 2,
+      "pick": 21,
+      "overall": 51,
+      "team": "Golden State Warriors",
+      "playerId": "martity01",
+      "name": "Tyrese Martin"
+    },
+    {
+      "round": 2,
+      "pick": 22,
+      "overall": 52,
+      "team": "New Orleans Pelicans",
+      "playerId": "matkoka01",
+      "name": "Karlo Matković"
+    },
+    {
+      "round": 2,
+      "pick": 23,
+      "overall": 53,
+      "team": "Boston Celtics",
+      "playerId": "davisjd01",
+      "name": "JD Davison"
+    },
+    {
+      "round": 2,
+      "pick": 24,
+      "overall": 54,
+      "team": "Washington Wizards",
+      "playerId": "nzosaya01",
+      "name": "Yannick Nzosa"
+    },
+    {
+      "round": 2,
+      "pick": 25,
+      "overall": 55,
+      "team": "Golden State Warriors",
+      "playerId": "santogu01",
+      "name": "Gui Santos"
+    },
+    {
+      "round": 2,
+      "pick": 26,
+      "overall": 56,
+      "team": "Cleveland Cavaliers",
+      "playerId": "travelu01",
+      "name": "Luke Travers"
+    },
+    {
+      "round": 2,
+      "pick": 27,
+      "overall": 57,
+      "team": "Portland Trail Blazers",
+      "playerId": "walkeja01",
+      "name": "Jabari Walker"
+    },
+    {
+      "round": 2,
+      "pick": 28,
+      "overall": 58,
+      "team": "Indiana Pacers",
+      "playerId": "bessohu01",
+      "name": "Hugo Besson"
+    }
+  ]
+}

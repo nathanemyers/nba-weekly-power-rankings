@@ -1,4 +1,4 @@
-import type { RosterEntry } from 'types'
+import type { PostseasonEntry } from 'types'
 
 export type StatRating = 'elite' | 'good' | 'fair' | 'poor'
 
@@ -39,17 +39,19 @@ export const MIN_RATED_GAMES = 10
 export const MIN_RATED_MINUTES = 10
 
 /** Whether a player's line is large enough to be rated against the breakpoints. */
-export function isRatable(player: RosterEntry): boolean {
+export function isRatable(player: PostseasonEntry): boolean {
   return player.g >= MIN_RATED_GAMES && player.mpg >= MIN_RATED_MINUTES
 }
 
-/** Rates a player's stat against the breakpoints, or returns undefined for small samples the breakpoints weren't drawn from. */
+/** Rates a player's stat against the breakpoints, or returns undefined for small samples unless they are allowed. */
 export function statRating(
-  player: RosterEntry,
-  stat: RatedStat
+  player: PostseasonEntry,
+  stat: RatedStat,
+  allowSmallSample = false
 ): StatRating | undefined {
   const value = player[stat]
-  if (value === null || !isRatable(player)) return undefined
+  if (value === null) return undefined
+  if (!allowSmallSample && !isRatable(player)) return undefined
   const { low, high, elite } = STAT_BREAKPOINTS[stat]
   if (value >= elite) return 'elite'
   if (value >= high) return 'good'

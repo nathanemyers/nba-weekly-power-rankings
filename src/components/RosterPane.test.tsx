@@ -235,7 +235,7 @@ describe('RosterPane', () => {
     await renderPane([Team.Boston])
     const key = screen.getByRole('img', { name: /^Stat colors/ })
     expect(key).toHaveAccessibleName(
-      'Stat colors, lowest to highest: red 25%, yellow 50%, green 15%, purple 10%. Players under 10 games or 10 minutes per game are gray and not rated.'
+      'Stat colors, lowest to highest: red 25%, yellow 50%, green 15%, purple 10%. Regular season lines under 10 games or 10 minutes per game are gray and not rated.'
     )
     expect(key.firstElementChild?.textContent).toBe('25%50%15%10%')
     const segments = [...(key.lastElementChild?.children ?? [])]
