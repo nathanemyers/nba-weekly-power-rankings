@@ -1,5 +1,75 @@
 [
   {
+    "id": 2543976,
+    "slug": "power-rankings-2026-27-week-11",
+    "title": "Power Rankings, Week 11: Celtics, Spurs and Lakers hold top spots before 2027",
+    "season": "2026-27",
+    "week": 11,
+    "publishedAt": "2026-12-28T19:07:23Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-11.json"
+  },
+  {
+    "id": 2536986,
+    "slug": "power-rankings-2026-27-week-10",
+    "title": "Power Rankings, Week 10: Celtics ride win streak to No. 1 spot",
+    "season": "2026-27",
+    "week": 10,
+    "publishedAt": "2026-12-21T16:56:51Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-10.json"
+  },
+  {
+    "id": 2517496,
+    "slug": "power-rankings-2026-27-week-9",
+    "title": "Power Rankings, Week 9: Celtics climb into Top 5 after winning Emirates NBA Cup",
+    "season": "2026-27",
+    "week": 9,
+    "publishedAt": "2026-12-14T16:39:03Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-9.json"
+  },
+  {
+    "id": 2505818,
+    "slug": "power-rankings-2026-27-week-8",
+    "title": "Power Rankings, Week 8: Spurs hold No. 1 spot before Emirates NBA Cup Semifinals",
+    "season": "2026-27",
+    "week": 8,
+    "publishedAt": "2026-12-07T17:21:46Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-8.json"
+  },
+  {
+    "id": 2452824,
+    "slug": "power-rankings-2026-27-week-7",
+    "title": "Power Rankings, Week 7: West squads on the rise as season nears quarter point",
+    "season": "2026-27",
+    "week": 7,
+    "publishedAt": "2026-11-30T18:50:21Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-7.json"
+  },
+  {
+    "id": 2442738,
+    "slug": "power-rankings-2026-27-week-6",
+    "title": "Power Rankings, Week 6: Heat, Knicks and Hawks surge as East standings tighten",
+    "season": "2026-27",
+    "week": 6,
+    "publishedAt": "2026-11-23T17:27:16Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-6.json"
+  },
+  {
+    "id": 2432106,
+    "slug": "power-rankings-2026-27-week-5",
+    "title": "Power Rankings, Week 5: Spurs, Rockets and Celtics secure top 3 spots",
+    "season": "2026-27",
+    "week": 5,
+    "publishedAt": "2026-11-16T20:16:19Z",
+    "hasStructuredRankings": true,
+    "file": "articles/2026-27/power-rankings-2026-27-week-5.json"
+  },
+  {
     "id": 2425559,
     "slug": "power-rankings-2026-27-week-4",
     "title": "Power Rankings, Week 4: Spurs, Thunder, Wolves take over top 3 spots",
