@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-12
 
-**Status**: Draft
+**Status**: Complete (closed out 2026-12-29)
 
 **Input**: User description: "convert project to use a normal router instead of a hash router, and add preview images on each page"
 

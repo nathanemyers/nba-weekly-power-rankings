@@ -4,7 +4,12 @@
 
 **Created**: 2026-10-12
 
-**Status**: Draft
+**Status**: Complete, amended by [022-team-history-two-column](../022-team-history-two-column/spec.md) (closed out 2026-12-29)
+
+**Amendment (2026-12-29)**: Built without a separate plan or task list, then reworked by 022. Where the two differ, 022 applies:
+
+- **AI summaries** (FR-004, FR-005, SC-002, SC-005, and the summary parts of User Story 1): no longer shown on this page (022 FR-006).
+- **Clicking a season** (FR-007, FR-008, SC-003, User Story 2): selects or expands that season's details. The "View season chart" link there opens the main chart with the team highlighted.
 
 **Input**: User description: "I want to create a page for each team that shows their performance for each season we have data on. For each season show a small overview infographic, the same one used in spec008. Also display the AI generated summary. When the user clicks on one of these seasons, update the chart to show that season with the given team highlighted."
 

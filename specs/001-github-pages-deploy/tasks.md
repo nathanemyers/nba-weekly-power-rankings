@@ -80,14 +80,15 @@ assets.
       `permissions: { contents: read, pages: write, id-token: write }`, steps
       `actions/configure-pages@v5` then `actions/deploy-pages@v4` (id: `deployment`) (depends on
       T005; same file)
-- [ ] T007 [US1] One-time repository setting: Settings → Pages → Build and deployment → Source:
+- [x] T007 [US1] One-time repository setting: Settings → Pages → Build and deployment → Source:
       **GitHub Actions**; then run the workflow once via **Run workflow** (`workflow_dispatch`)
       (depends on T006) — Pages source already confirmed set to "GitHub Actions" via
-      `gh api repos/.../pages`; first run still pending merge of PR #2
-- [ ] T008 [US1] Validate in a fresh browser: open
+      `gh api repos/.../pages`; the first run was the push from merging PR #2 (2026-10-08, success)
+- [x] T008 [US1] Validate in a fresh browser: open
       `https://nathanemyers.github.io/nba-weekly-power-rankings/`, confirm the chart renders
       with the most recent season, switching seasons works, and the Network tab shows zero
-      failed asset/data requests (SC-001) (depends on T007)
+      failed asset/data requests (SC-001) (depends on T007) — checked on the live site 2026-12-29:
+      opens on 2026-27, all 24 seasons load, no failed requests
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable
 independently — the site is live and correct.
@@ -111,13 +112,16 @@ the public site without any further action by the maintainer.
       `.github/workflows/deploy.yml` so a newer queued run supersedes an older *pending* one
       without cancelling an in-flight deployment (edge case: overlapping publishes) (depends on
       T009; same file)
-- [ ] T011 [US2] Validate: merge a small visible change (e.g., page title text) into `master`;
+- [x] T011 [US2] Validate: merge a small visible change (e.g., page title text) into `master`;
       confirm it is live at the public URL within 10 minutes with no manual steps (SC-002)
-      (depends on T010)
-- [ ] T012 [US2] Validate the failure path: push a commit with a deliberate lint error to a test
+      (depends on T010) — confirmed from run history 2026-12-29: 34 of 37 pushes to `master`
+      deployed, typically in 1–3 minutes; one run (2026-10-19, PR #18) took about 22 minutes
+- [x] T012 [US2] Validate the failure path: push a commit with a deliberate lint error to a test
       branch/fork with Pages enabled (or confirm by inspection that the `deploy` job declares
       `needs: build`), and confirm the run fails at the lint step, no `deploy` job runs, and the
-      previously published version stays live (FR-006, SC-003) (depends on T010)
+      previously published version stays live (FR-006, SC-003) (depends on T010) — confirmed 2026-12-29 by inspection
+      (`needs: build`) and by three real failures (PRs #10, #14, #27): each failed at the Test step
+      and its `deploy` job was skipped
 
 **Checkpoint**: User Stories 1 AND 2 both work — manual and automatic publish are reliable, and
 failures never go live.
@@ -155,8 +159,9 @@ workflow and could have been done in parallel with Phase 3/4.
 - [x] T015 [P] Update `README.md` to link to the live site,
       `https://nathanemyers.github.io/nba-weekly-power-rankings/`, replacing or supplementing the
       existing `nathanemyers.com/projects/nba-power-rankings` link (FR-009) (depends on T008)
-- [ ] T016 Run the full quickstart.md validation end to end (all 4 scenarios) to confirm the
-      feature is complete (depends on T008, T011, T012, T014)
+- [x] T016 Run the full quickstart.md validation end to end (all 4 scenarios) to confirm the
+      feature is complete (depends on T008, T011, T012, T014) — scenario 1 was covered by T014,
+      scenarios 2–4 by the evidence on T007, T008, T011 and T012
 
 ---
 
