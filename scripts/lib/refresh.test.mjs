@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { findNewWeeks } from './refresh.mjs'
+import { easternDate, findNewWeeks } from './refresh.mjs'
 
 const row = (season, week, slug = `power-rankings-${season}-week-${week}`) => ({
   slug,
@@ -37,5 +37,15 @@ describe('findNewWeeks', () => {
   it('reports the newest season and lists a repeated week once', () => {
     const after = [row('2026-27', 1), row('2026-27', 1, 'power-rankings-2026-27-week-1-v2'), row('2025-26', 25)]
     expect(findNewWeeks([], after)).toEqual({ season: '2026-27', weeks: [1] })
+  })
+})
+
+describe('easternDate', () => {
+  it.each([
+    ['2026-12-30T00:19:36Z', '2026-12-29'],
+    ['2026-07-03T03:30:00Z', '2026-07-02'],
+    ['2026-12-30T15:00:00Z', '2026-12-30'],
+  ])('gives %s as %s', (moment, date) => {
+    expect(easternDate(new Date(moment))).toBe(date)
   })
 })
