@@ -13,6 +13,7 @@ import {
   getSeasonStorylines,
   getTopPlayersByMinutes,
   getTeamStorylines,
+  latestSeason,
   loadAllSeasons,
   loadSeason,
   parseSeason,
@@ -148,6 +149,13 @@ describe('season index', () => {
       'cached',
       'flaky',
     ])
+  })
+})
+
+describe('latest season', () => {
+  it('is the first season in the index', () => {
+    expect(latestSeason).toBe('good')
+    expect(latestSeason).toBe(seasonIndex[0].name)
   })
 })
 

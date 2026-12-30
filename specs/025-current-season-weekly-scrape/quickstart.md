@@ -54,7 +54,7 @@ npm run dev
 npm test && npm run lint && npm run build
 ```
 
-Expected: everything passes, and `dist/2026-27/index.html` exists with its own preview.
+Expected: everything passes, and `dist/2026-27.html` exists with its own preview.
 
 ## 4. Refresh command (User Story 3)
 

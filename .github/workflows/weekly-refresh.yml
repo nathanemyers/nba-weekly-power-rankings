@@ -1,0 +1,95 @@
+name: Weekly refresh
+
+on:
+  schedule:
+    - cron: "0 15 * * 2,5"
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: data/weekly-refresh
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: master
+
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh current season
+        id: refresh
+        run: npm run refresh:current
+
+      - name: Push data branch
+        if: steps.refresh.outputs.changed == 'true'
+        env:
+          TITLE: Refresh ${{ steps.refresh.outputs.season }} power rankings (week ${{ steps.refresh.outputs.weeks }})
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add data/
+          git commit -m "$TITLE"
+          git push --force origin "$BRANCH"
+
+      - name: Open or update pull request
+        if: steps.refresh.outputs.changed == 'true'
+        env:
+          TITLE: Refresh ${{ steps.refresh.outputs.season }} power rankings (week ${{ steps.refresh.outputs.weeks }})
+          SEASON: ${{ steps.refresh.outputs.season }}
+          WEEKS: ${{ steps.refresh.outputs.weeks }}
+        run: |
+          cat > "$RUNNER_TEMP/body.md" <<EOF
+          Adds $SEASON week(s) $WEEKS from NBA.com and refreshes that season's rosters.
+
+          Collected by [this run]($RUN_URL), which merges this pull request once lint, tests and build pass. AI summaries and storylines are not updated.
+
+          🤖 Generated with [Claude Code](https://claude.com/claude-code)
+          EOF
+          number=$(gh pr list --head "$BRANCH" --base master --state open --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            gh pr create --base master --head "$BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$number" -f title="$TITLE" -F body=@"$RUNNER_TEMP/body.md" --silent
+          fi
+
+      - name: Lint, test and build
+        id: checks
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          npm run lint
+          npm test
+          npm run build
+
+      - name: Report failed checks
+        if: failure() && steps.checks.outcome == 'failure'
+        run: gh pr comment "$BRANCH" --body "Checks failed, so this was not merged. See [the run]($RUN_URL)."
+
+      - name: Merge
+        if: steps.refresh.outputs.changed == 'true'
+        run: gh pr merge "$BRANCH" --repo "$GITHUB_REPOSITORY" --merge --delete-branch
+
+      - name: Deploy
+        if: steps.refresh.outputs.changed == 'true'
+        run: gh workflow run deploy.yml --ref master
