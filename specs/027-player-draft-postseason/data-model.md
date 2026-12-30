@@ -50,7 +50,7 @@ Player ID → **DraftRecord**, for players on any roster in the site's data.
 
 | Shape | Fields |
 |---|---|
-| Drafted | `year`, `round`, `pick`, `team` (name at the time), `from?` (original owner's name at the time) |
+| Drafted | `year`, `round`, `pick`, `team` (name at the time), `teamId` (the franchise's slug), `from?` (original owner's name at the time) |
 | Undrafted | `undrafted: true` |
 | Unknown | No entry |
 

@@ -13,7 +13,7 @@ vi.mock(
 
 vi.mock('data/drafts.json', () => ({
   default: {
-    piercpa01: { year: 1998, round: 1, pick: 10, team: 'Boston Celtics' },
+    piercpa01: { year: 1998, round: 1, pick: 10, team: 'Boston Celtics', teamId: 'bos' },
   },
 }))
 
@@ -56,7 +56,7 @@ describe('Player history', () => {
     expect(path(router)).toBe('/playerHistory/piercpa01')
     expect(
       bodyRows().map((row) => within(row).getAllByRole('cell')[0].textContent)
-    ).toEqual(['long', 'Playoffs', 'short'])
+    ).toEqual(['long', 'Playoffs', 'short', '1998'])
     expect(
       within(bodyRows()[2]).getByText('Detroit Pistons')
     ).toBeInTheDocument()
@@ -123,7 +123,19 @@ describe('Player history', () => {
     expect(ratings(line).slice(7, 13)).toEqual([
       'elite', 'fair', 'good', 'good', 'poor', null,
     ])
-    expect(within(line).queryByRole('img')).toBeNull()
+    // Unchanged and missing stats get no chevron
+    expect(
+      cells.map((cell) => within(cell).queryByRole('img')?.title)
+    ).toEqual([
+      ...Array(6).fill(undefined),
+      'Up from 35.9 in the regular season',
+      'Up from 19.6 in the regular season',
+      ...Array(3).fill(undefined),
+      'Down from 0.5 in the regular season',
+      ...Array(2).fill(undefined),
+    ])
+    expect(within(cells[7]).getByRole('img')).toHaveClass('text-stat-good')
+    expect(within(cells[11]).getByRole('img')).toHaveClass('text-stat-poor')
     expect(
       screen.queryByRole('row', { name: 'Detroit Pistons short playoffs' })
     ).toBeNull()
@@ -138,6 +150,9 @@ describe('Player history', () => {
     expect(season).toHaveTextContent(/^longPlayoffs$/)
     expect(team).toHaveTextContent('Miami Heat')
     expect(ratings(line)).not.toContain('unrated')
+    expect(
+      within(line).queryByRole('img', { name: /regular season/ })
+    ).toBeNull()
   })
 
   it.each(['click', 'Enter'])('opens a postseason line with %s', async (how) => {
@@ -177,15 +192,21 @@ describe('Player history', () => {
 
   it('shows how the player was drafted, when known', async () => {
     const { router } = await renderWithRouter(['/playerHistory/piercpa01'])
+    await screen.findByRole('heading', { level: 1, name: 'Paul Pierce' })
     expect(
-      await screen.findByText(
-        '1998 draft: 10th pick, first round, by the Boston Celtics'
-      )
-    ).toBeInTheDocument()
+      within(bodyRows().at(-1)!)
+        .getAllByRole('cell')
+        .map((cell) => cell.textContent)
+    ).toEqual([
+      '1998',
+      'Boston Celtics',
+      '',
+      'Drafted 1st Round 10th pick',
+    ])
 
     await act(() => router.navigate('/playerHistory/scrubjo01'))
     await screen.findByRole('heading', { level: 1, name: 'Joe Scrub' })
-    expect(screen.queryByText(/draft/i)).toBeNull()
+    expect(screen.queryByRole('row', { name: 'Draft' })).toBeNull()
   })
 
   it('goes back to the latest season when opened directly', async () => {

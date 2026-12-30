@@ -4,7 +4,9 @@ import { useAppDispatch } from '@/store/hooks'
 import { setPinnedTeams } from '@/store/slices/chart'
 import type { PlayerStint } from '@/data/playerHistory'
 import { getTeamName, type Team } from 'types'
+import type { DraftRecord } from 'schemas/draft'
 import AwardBadges from './AwardBadges'
+import DraftRow from './DraftRow'
 import { PLAYOFF_MEDALS } from 'components/Chart/utils'
 import { StatCells, StatHeads } from './statColumns'
 import TeamLogo from 'components/TeamLogo'
@@ -56,6 +58,7 @@ function TeamLabel(props: { team: Team }) {
 
 export default function PlayerHistoryTable(props: {
   playerHistory: PlayerStint[]
+  draft?: DraftRecord
 }) {
   const dispatch = useAppDispatch()
   const navigate = useNavigate()
@@ -131,12 +134,17 @@ export default function PlayerHistoryTable(props: {
                 onOpen={() => open(stint)}
               >
                 <TableCell />
-                <StatCells player={stint.postseason} rateSmallSamples />
+                <StatCells
+                  player={stint.postseason}
+                  comparedTo={stint.player}
+                  rateSmallSamples
+                />
                 <TableCell />
               </HistoryRow>
             )}
           </Fragment>
         ))}
+        {props.draft && <DraftRow draft={props.draft} />}
       </TableBody>
     </Table>
   )

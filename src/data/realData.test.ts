@@ -47,6 +47,7 @@ it('has a draft record for at least 99% of players', async () => {
     round: 1,
     pick: 7,
     team: 'Golden State Warriors',
+    teamId: 'gsw',
   })
   expect(drafts.brownja02).toMatchObject({ from: 'Brooklyn Nets' })
   expect(drafts.doncilu01).toMatchObject({ team: 'Atlanta Hawks' })

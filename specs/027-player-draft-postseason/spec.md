@@ -47,7 +47,7 @@ A visitor who has finished with a player's history wants to go back to the main 
 
 ### User Story 3 - See how a player entered the league (Priority: P2)
 
-A visitor wants to know where a player was drafted. Near the player's name, the page shows the draft year, the pick within its round, the team that made the pick and, where known, the team the pick originally belonged to.
+A visitor wants to know where a player was drafted. The last row of the history table shows the draft year, the pick within its round, the team that made the pick and, where known, the team the pick originally belonged to.
 
 **Why this priority**: It is useful context, but the page's main purpose is season-by-season performance.
 
@@ -55,7 +55,7 @@ A visitor wants to know where a player was drafted. Near the player's name, the 
 
 **Acceptance Scenarios**:
 
-1. **Given** a drafted player, **When** their page is shown, **Then** it states the draft year, position within the round, round, and drafting team, for example "2009 draft: 7th pick, first round, by the Golden State Warriors".
+1. **Given** a drafted player, **When** their page is shown, **Then** it states the draft year, position within the round, round, and drafting team, for example "2009 | Golden State Warriors | Drafted 1st Round 7th pick".
 2. **Given** a player taken with a pick that originally belonged to another team, **When** that original team is known, **Then** the page also names it, for example Jaylen Brown, taken 3rd in 2016 by the Boston Celtics with the Brooklyn Nets' pick.
 3. **Given** a player taken with the drafting team's own pick, or whose pick's original team is not known, **When** their page is shown, **Then** no original team is mentioned.
 4. **Given** a player whose rights were traded after the pick, **When** their page is shown, **Then** the drafting team is the team that made the selection, for example the Atlanta Hawks for Luka Dončić.
@@ -85,7 +85,7 @@ A visitor wants to know where a player was drafted. Near the player's name, the 
 
 **Draft information**
 
-- **FR-005**: The page MUST show a drafted player's draft year, position within the round, round, and drafting team near the player's name.
+- **FR-005**: The page MUST show a drafted player's draft year, drafting team, round, and position within the round, in that order, in the last row of the history table.
 - **FR-006**: The drafting team MUST be the team that made the selection, named as it was at the time of the draft.
 - **FR-007**: The page MUST name the team the pick originally belonged to when it is known and differs from the drafting team, and MUST NOT mention it otherwise.
 - **FR-008**: The page MUST show "Undrafted" for a player confirmed to have gone undrafted.
@@ -99,6 +99,7 @@ A visitor wants to know where a player was drafted. Near the player's name, the 
 - **FR-013**: Postseason lines MUST use the same color thresholds as regular season rows, and MUST be color coded however few games or minutes the player had. The small-sample graying rule MUST apply only to regular season rows, and the color key's description MUST say so.
 - **FR-014**: Playoff finish medals and award badges MUST stay on the regular season row and MUST NOT be repeated on the postseason line.
 - **FR-015**: Activating a postseason line by click or Enter MUST do the same thing as activating the regular season row for that season and team, with the same hover highlight and pointer.
+- **FR-017**: Minutes, points, rebounds, assists, steals, blocks, and PER on a postseason line MUST each show a small green up chevron when higher, or a red down chevron when lower, than on the regular season row above it. Equal or missing values, and lines with no regular season row, MUST show none.
 - **FR-016**: Regular season rows MUST keep their current values, order, and behavior.
 
 ### Key Entities

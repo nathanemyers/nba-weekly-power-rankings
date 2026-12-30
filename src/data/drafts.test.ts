@@ -5,7 +5,7 @@ beforeEach(() => {
   vi.doUnmock('data/drafts.json')
 })
 
-const PICK = { year: 1998, round: 1, pick: 10, team: 'Boston Celtics' }
+const PICK = { year: 1998, round: 1, pick: 10, team: 'Boston Celtics', teamId: 'bos' }
 const load = async (raw: unknown, id: string) => {
   vi.doMock('data/drafts.json', () => ({ default: raw }))
   return (await import('./drafts')).loadDraft(id)

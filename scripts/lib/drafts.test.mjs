@@ -80,8 +80,8 @@ describe('draftRecords', () => {
     const origins = { 1985: { picks: [{ overall: 1, name: 'A', from: 'Boston' }] } }
     expect(draftRecords(drafts, origins, { once01: 1985, twice01: 1986, never01: 1986 })).toEqual({
       never01: { undrafted: true },
-      once01: { year: 1985, round: 1, pick: 1, team: 'Utah Jazz', from: 'Boston Celtics' },
-      twice01: { year: 1986, round: 1, pick: 1, team: 'Utah Jazz' },
+      once01: { year: 1985, round: 1, pick: 1, team: 'Utah Jazz', teamId: 'uta', from: 'Boston Celtics' },
+      twice01: { year: 1986, round: 1, pick: 1, team: 'Utah Jazz', teamId: 'uta' },
     })
   })
 

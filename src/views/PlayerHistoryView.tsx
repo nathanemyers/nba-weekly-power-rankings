@@ -3,7 +3,6 @@ import { useLoaderData } from 'react-router'
 import NotFoundCard from '@/components/NotFoundCard'
 import PlayerHistoryTable from '@/components/PlayerStats/PlayerHistoryTable'
 import BackToChartButton from '@/components/PlayerStats/BackToChartButton'
-import DraftLine from '@/components/PlayerStats/DraftLine'
 import PlayerSearch from '@/components/PlayerStats/PlayerSearch'
 import RatingKey from 'components/PlayerStats/RatingKey'
 import type { PlayerStint, PlayerSummary } from '@/data/playerHistory'
@@ -41,10 +40,7 @@ function PlayerHistoryContent(props: {
   return (
     <div className="flex flex-col">
       <title>{pageTitle(name)}</title>
-      <div className="mb-4 flex flex-col gap-1">
-        <h1 className="text-2xl sm:text-4xl">{name}</h1>
-        <DraftLine draft={draft} />
-      </div>
+      <h1 className="mb-4 text-2xl sm:text-4xl">{name}</h1>
       <div className="mb-6">
         <CareerHighlights player={playerSummary} limit={10} />
       </div>
@@ -52,7 +48,7 @@ function PlayerHistoryContent(props: {
         <RatingKey />
       </div>
       <div className="mt-2">
-        <PlayerHistoryTable playerHistory={playerHistory} />
+        <PlayerHistoryTable playerHistory={playerHistory} draft={draft} />
       </div>
     </div>
   )

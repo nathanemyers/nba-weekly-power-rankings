@@ -1,4 +1,6 @@
 import { cn } from 'cn'
+import { ChevronDown, ChevronUp } from 'lucide-react'
+import type { ReactNode } from 'react'
 import type { PostseasonEntry } from 'types'
 import {
   isRatable,
@@ -13,6 +15,7 @@ export type StatColumn = {
   title: string
   value: (player: PostseasonEntry) => string
   rated?: RatedStat
+  compared?: 'mpg' | RatedStat
   compact?: true
 }
 
@@ -27,12 +30,18 @@ const STAT_COLUMNS: StatColumn[] = [
     value: (p) => String(p.age),
   },
   { label: 'G', title: 'Games played', value: (p) => String(p.g) },
-  { label: 'MIN', title: 'Minutes per game', value: (p) => decimal(p.mpg) },
+  {
+    label: 'MIN',
+    title: 'Minutes per game',
+    value: (p) => decimal(p.mpg),
+    compared: 'mpg',
+  },
   {
     label: 'PTS',
     title: 'Points per game',
     value: (p) => decimal(p.pts),
     rated: 'pts',
+    compared: 'pts',
     compact: true,
   },
   {
@@ -40,6 +49,7 @@ const STAT_COLUMNS: StatColumn[] = [
     title: 'Rebounds per game',
     value: (p) => decimal(p.trb),
     rated: 'trb',
+    compared: 'trb',
     compact: true,
   },
   {
@@ -47,6 +57,7 @@ const STAT_COLUMNS: StatColumn[] = [
     title: 'Assists per game',
     value: (p) => decimal(p.ast),
     rated: 'ast',
+    compared: 'ast',
     compact: true,
   },
   {
@@ -54,18 +65,21 @@ const STAT_COLUMNS: StatColumn[] = [
     title: 'Steals per game',
     value: (p) => decimal(p.stl),
     rated: 'stl',
+    compared: 'stl',
   },
   {
     label: 'BLK',
     title: 'Blocks per game',
     value: (p) => decimal(p.blk),
     rated: 'blk',
+    compared: 'blk',
   },
   {
     label: 'PER',
     title: 'Player Efficiency Rating',
     value: (p) => decimal(p.per),
     rated: 'per',
+    compared: 'per',
   },
 ]
 
@@ -85,10 +99,33 @@ export function StatHeads(props: { compact?: boolean }) {
   ))
 }
 
+// Its right margin cancels its width and left margin, so numbers stay lined up with rows that have no chevron
+function ChangeChevron(props: { from: number | null; to: number | null }) {
+  const { from, to } = props
+  if (from === null || to === null || from === to) return null
+  const improved = to > from
+  const label = `${improved ? 'Up' : 'Down'} from ${decimal(from)} in the regular season`
+  const Icon = improved ? ChevronUp : ChevronDown
+  return (
+    <span
+      role="img"
+      aria-label={label}
+      title={label}
+      className={cn(
+        '-mr-3.25 ml-px inline-block pb-0.5 align-middle',
+        improved ? 'text-stat-good' : 'text-stat-poor'
+      )}
+    >
+      <Icon aria-hidden className="size-3" strokeWidth={3} />
+    </span>
+  )
+}
+
 export function StatCells(props: {
   player: PostseasonEntry
   compact?: boolean
   rateSmallSamples?: boolean
+  comparedTo?: PostseasonEntry
 }) {
   return STAT_COLUMNS.map((column) => {
     const unrated =
@@ -108,7 +145,22 @@ export function StatCells(props: {
         )}
       >
         {column.value(props.player)}
+        {props.comparedTo && column.compared && (
+          <ChangeChevron
+            from={props.comparedTo[column.compared]}
+            to={props.player[column.compared]}
+          />
+        )}
       </TableCell>
     )
   })
+}
+
+/** One cell as wide as every stat column plus the given number of others. */
+export function StatSpanCell(props: { others: number; children: ReactNode }) {
+  return (
+    <TableCell colSpan={STAT_COLUMNS.length + props.others}>
+      {props.children}
+    </TableCell>
+  )
 }

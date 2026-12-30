@@ -46,7 +46,7 @@ Run `npm run dev`, then:
 
 | Step | Expect |
 |---|---|
-| Open 2015-16, select Golden State, open Stephen Curry from the roster | "2009 draft: 7th pick, first round, by the Golden State Warriors" |
+| Open 2015-16, select Golden State, open Stephen Curry from the roster | The table ends with the draft row: 2009, Golden State Warriors, "Drafted 1st Round 7th pick" |
 | Look at his 2015-16 row | An indented "Playoffs" line below: 18 games, 34.1 minutes, 25.1 points |
 | Look at his 2019-20 row | No "Playoffs" line |
 | Click the 2015-16 "Playoffs" line | 2015-16 chart with only Golden State selected |

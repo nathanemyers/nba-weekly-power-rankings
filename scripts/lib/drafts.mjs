@@ -3,38 +3,38 @@ import { decodeEntities, tableRows } from './rosters.mjs'
 
 export const FIRST_DRAFT_YEAR = 1984
 
-// Each franchise's names by the first draft it used them in, and the short forms Wikipedia uses for it
+// Each franchise's app slug, its names by the first draft it used them in, and the short forms Wikipedia uses for it
 const FRANCHISES = [
-  { short: ['Atlanta'], names: { 1984: 'Atlanta Hawks' } },
-  { short: ['Boston'], names: { 1984: 'Boston Celtics' } },
-  { short: ['Brooklyn', 'New Jersey'], names: { 1984: 'New Jersey Nets', 2012: 'Brooklyn Nets' } },
-  { short: ['Charlotte'], names: { 1988: 'Charlotte Hornets', 2004: 'Charlotte Bobcats', 2014: 'Charlotte Hornets' } },
-  { short: ['Chicago'], names: { 1984: 'Chicago Bulls' } },
-  { short: ['Cleveland'], names: { 1984: 'Cleveland Cavaliers' } },
-  { short: ['Dallas'], names: { 1984: 'Dallas Mavericks' } },
-  { short: ['Denver'], names: { 1984: 'Denver Nuggets' } },
-  { short: ['Detroit'], names: { 1984: 'Detroit Pistons' } },
-  { short: ['Golden State'], names: { 1984: 'Golden State Warriors' } },
-  { short: ['Houston'], names: { 1984: 'Houston Rockets' } },
-  { short: ['Indiana'], names: { 1984: 'Indiana Pacers' } },
-  { short: ['L.A. Clippers', 'LA Clippers', 'San Diego'], names: { 1984: 'Los Angeles Clippers' } },
-  { short: ['L.A. Lakers', 'LA Lakers'], names: { 1984: 'Los Angeles Lakers' } },
-  { short: ['Memphis', 'Vancouver'], names: { 1995: 'Vancouver Grizzlies', 2001: 'Memphis Grizzlies' } },
-  { short: ['Miami'], names: { 1988: 'Miami Heat' } },
-  { short: ['Milwaukee'], names: { 1984: 'Milwaukee Bucks' } },
-  { short: ['Minnesota'], names: { 1989: 'Minnesota Timberwolves' } },
-  { short: ['New Orleans'], names: { 2002: 'New Orleans Hornets', 2013: 'New Orleans Pelicans' }, also: ['New Orleans/Oklahoma City Hornets'] },
-  { short: ['New York'], names: { 1984: 'New York Knicks' } },
-  { short: ['Oklahoma City', 'Seattle'], names: { 1984: 'Seattle SuperSonics', 2009: 'Oklahoma City Thunder' } },
-  { short: ['Orlando'], names: { 1989: 'Orlando Magic' } },
-  { short: ['Philadelphia'], names: { 1984: 'Philadelphia 76ers' } },
-  { short: ['Phoenix'], names: { 1984: 'Phoenix Suns' } },
-  { short: ['Portland'], names: { 1984: 'Portland Trail Blazers' } },
-  { short: ['Sacramento', 'Kansas City'], names: { 1984: 'Kansas City Kings', 1985: 'Sacramento Kings' } },
-  { short: ['San Antonio'], names: { 1984: 'San Antonio Spurs' } },
-  { short: ['Toronto'], names: { 1995: 'Toronto Raptors' } },
-  { short: ['Utah'], names: { 1984: 'Utah Jazz' } },
-  { short: ['Washington'], names: { 1984: 'Washington Bullets', 1997: 'Washington Wizards' } },
+  { id: 'atl', short: ['Atlanta'], names: { 1984: 'Atlanta Hawks' } },
+  { id: 'bos', short: ['Boston'], names: { 1984: 'Boston Celtics' } },
+  { id: 'bkn', short: ['Brooklyn', 'New Jersey'], names: { 1984: 'New Jersey Nets', 2012: 'Brooklyn Nets' } },
+  { id: 'cha', short: ['Charlotte'], names: { 1988: 'Charlotte Hornets', 2004: 'Charlotte Bobcats', 2014: 'Charlotte Hornets' } },
+  { id: 'chi', short: ['Chicago'], names: { 1984: 'Chicago Bulls' } },
+  { id: 'cle', short: ['Cleveland'], names: { 1984: 'Cleveland Cavaliers' } },
+  { id: 'dal', short: ['Dallas'], names: { 1984: 'Dallas Mavericks' } },
+  { id: 'den', short: ['Denver'], names: { 1984: 'Denver Nuggets' } },
+  { id: 'det', short: ['Detroit'], names: { 1984: 'Detroit Pistons' } },
+  { id: 'gsw', short: ['Golden State'], names: { 1984: 'Golden State Warriors' } },
+  { id: 'hou', short: ['Houston'], names: { 1984: 'Houston Rockets' } },
+  { id: 'ind', short: ['Indiana'], names: { 1984: 'Indiana Pacers' } },
+  { id: 'lac', short: ['L.A. Clippers', 'LA Clippers', 'San Diego'], names: { 1984: 'Los Angeles Clippers' } },
+  { id: 'lal', short: ['L.A. Lakers', 'LA Lakers'], names: { 1984: 'Los Angeles Lakers' } },
+  { id: 'mem', short: ['Memphis', 'Vancouver'], names: { 1995: 'Vancouver Grizzlies', 2001: 'Memphis Grizzlies' } },
+  { id: 'mia', short: ['Miami'], names: { 1988: 'Miami Heat' } },
+  { id: 'mil', short: ['Milwaukee'], names: { 1984: 'Milwaukee Bucks' } },
+  { id: 'min', short: ['Minnesota'], names: { 1989: 'Minnesota Timberwolves' } },
+  { id: 'nop', short: ['New Orleans'], names: { 2002: 'New Orleans Hornets', 2013: 'New Orleans Pelicans' }, also: ['New Orleans/Oklahoma City Hornets'] },
+  { id: 'nyk', short: ['New York'], names: { 1984: 'New York Knicks' } },
+  { id: 'okc', short: ['Oklahoma City', 'Seattle'], names: { 1984: 'Seattle SuperSonics', 2009: 'Oklahoma City Thunder' } },
+  { id: 'orl', short: ['Orlando'], names: { 1989: 'Orlando Magic' } },
+  { id: 'phi', short: ['Philadelphia'], names: { 1984: 'Philadelphia 76ers' } },
+  { id: 'phx', short: ['Phoenix'], names: { 1984: 'Phoenix Suns' } },
+  { id: 'por', short: ['Portland'], names: { 1984: 'Portland Trail Blazers' } },
+  { id: 'sac', short: ['Sacramento', 'Kansas City'], names: { 1984: 'Kansas City Kings', 1985: 'Sacramento Kings' } },
+  { id: 'sas', short: ['San Antonio'], names: { 1984: 'San Antonio Spurs' } },
+  { id: 'tor', short: ['Toronto'], names: { 1995: 'Toronto Raptors' } },
+  { id: 'uta', short: ['Utah'], names: { 1984: 'Utah Jazz' } },
+  { id: 'was', short: ['Washington'], names: { 1984: 'Washington Bullets', 1997: 'Washington Wizards' } },
 ]
 
 function franchiseFor(text) {
@@ -52,7 +52,8 @@ function draftingTeam(name, year) {
   const franchise = franchiseFor(name)
   if (!franchise) throw new Error(`${year} draft: unknown team "${name}"`)
   const current = [year - 1, year].map((each) => franchiseName(franchise, each))
-  return current.includes(name) || franchise.also?.includes(name) ? name : franchiseName(franchise, year)
+  const printed = current.includes(name) || franchise.also?.includes(name)
+  return { team: printed ? name : franchiseName(franchise, year), teamId: franchise.id }
 }
 
 const text = (html) => decodeEntities(html.replace(/<[^>]*>/g, '')).trim()
@@ -154,7 +155,7 @@ export function draftRecords(drafts, origins, firstYears) {
     for (const { playerId, round, pick, overall, team } of draft.picks) {
       if (!playerId) continue
       const from = owners[overall]
-      drafted[playerId] = { year: draft.year, round, pick, team: draftingTeam(team, draft.year), ...(from && { from }) }
+      drafted[playerId] = { year: draft.year, round, pick, ...draftingTeam(team, draft.year), ...(from && { from }) }
     }
   }
 
