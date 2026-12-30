@@ -51,14 +51,14 @@ describe('DraftPane', () => {
     const never = row('Never Played')
     expect(never.getByText('Has not played in the NBA')).toBeInTheDocument()
     expect(never.queryByRole('list')).toBeNull()
-    expect(never.queryByText(/Active|PER/)).toBeNull()
+    expect(never.queryByText(/Active|Box Plus/)).toBeNull()
   })
 
-  it('describes the PER graph of a player who has played', async () => {
+  it('describes the BPM graph of a player who has played', async () => {
     await renderPane()
     expect(
       row('Active Star').getByText(
-        'PER by season, 2009-10 to 2012-13. Best 21.3 in 2012-13.'
+        'Box Plus/Minus by season, 2009-10 to 2012-13. Best 5.6 in 2012-13.'
       )
     ).toBeInTheDocument()
   })
@@ -71,7 +71,7 @@ describe('DraftPane', () => {
       'Pick',
       'Player',
       'Age',
-      'PER',
+      '+/-',
       'Teams',
       'Years',
       'Retired',

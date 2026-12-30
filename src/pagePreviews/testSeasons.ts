@@ -28,7 +28,7 @@ const rosterEntry = (id: string): RosterEntry => ({
   stl: 1,
   blk: 1,
   tov: 1,
-  per: 15,
+  bpm: -0.5,
   awards: [],
 })
 

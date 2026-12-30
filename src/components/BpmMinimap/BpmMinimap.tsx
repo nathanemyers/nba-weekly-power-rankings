@@ -5,14 +5,16 @@ import type { CareerSeason } from 'schemas/draftClass'
 const WIDTH = 120
 const HEIGHT = 40
 const PADDING = 3
-const MAX_PER = 30
+const MIN_BPM = -8
+const MAX_BPM = 14
 
-const y = (per: number) => {
-  const shown = Math.min(MAX_PER, Math.max(0, per))
-  return PADDING + (1 - shown / MAX_PER) * (HEIGHT - PADDING * 2)
+const y = (bpm: number) => {
+  const shown = Math.min(MAX_BPM, Math.max(MIN_BPM, bpm))
+  const fromTop = (MAX_BPM - shown) / (MAX_BPM - MIN_BPM)
+  return PADDING + fromTop * (HEIGHT - PADDING * 2)
 }
 
-const { low, high, elite } = STAT_BREAKPOINTS.per
+const { low, high, elite } = STAT_BREAKPOINTS.bpm
 const BANDS = [
   { name: 'elite', top: 0, bottom: y(elite), className: 'stroke-stat-elite' },
   {
@@ -47,22 +49,22 @@ function describe(seasons: CareerSeason[]) {
   const first = seasons[0].season
   const last = seasons[seasons.length - 1].season
   const best = seasons
-    .filter((each) => each.per !== null && isRatable(each))
-    .toSorted((a, b) => b.per! - a.per!)[0]
+    .filter((each) => each.bpm !== null && isRatable(each))
+    .toSorted((a, b) => b.bpm! - a.bpm!)[0]
   const range = first === last ? first : `${first} to ${last}`
   return (
-    `PER by season, ${range}.` +
-    (best ? ` Best ${best.per!.toFixed(1)} in ${best.season}.` : '')
+    `Box Plus/Minus by season, ${range}.` +
+    (best ? ` Best ${best.bpm!.toFixed(1)} in ${best.season}.` : '')
   )
 }
 
-interface PerMinimapProps {
+interface BpmMinimapProps {
   seasons: CareerSeason[]
   draftYear: number
   latestSeason: string
 }
 
-export default function PerMinimap(props: PerMinimapProps) {
+export default function BpmMinimap(props: BpmMinimapProps) {
   const { seasons, draftYear } = props
   if (!seasons.length) return null
 
@@ -71,9 +73,9 @@ export default function PerMinimap(props: PerMinimapProps) {
     PADDING + ((year - draftYear) / lastStep) * (WIDTH - PADDING * 2)
 
   const points = seasons.flatMap((each): Point[] => {
-    if (each.per === null) return []
+    if (each.bpm === null) return []
     const year = startYear(each.season)
-    return [{ year, at: `${x(year)},${y(each.per)}`, rated: isRatable(each) }]
+    return [{ year, at: `${x(year)},${y(each.bpm)}`, rated: isRatable(each) }]
   })
 
   const rated = tracePaths(points, true)

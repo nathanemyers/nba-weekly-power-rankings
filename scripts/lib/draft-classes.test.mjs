@@ -3,32 +3,32 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { careerSummaries, draftClass } from './draft-classes.mjs'
 
-const entry = (id, fields = {}) => ({ id, name: id, g: 50, mpg: 20, per: 15, ...fields })
+const entry = (id, fields = {}) => ({ id, name: id, g: 50, mpg: 20, bpm: 1.5, ...fields })
 const season = (name, rosters, rest = {}) => ({ season: name, rosters, ...rest })
 const careerOf = (seasons, id = 'a') => careerSummaries(seasons)[id].career
 
 describe('careerSummaries', () => {
-  it('weights PER by minutes and orders teams across a mid-season trade', () => {
+  it('weights BPM by minutes and orders teams across a mid-season trade', () => {
     const career = careerOf([
       season('2009-10', {
-        bos: [entry('a', { g: 10, mpg: 30, per: 10, joinedFrom: 'was' })],
-        was: [entry('a', { g: 30, mpg: 30, per: 20, leftFor: 'bos' })],
+        bos: [entry('a', { g: 10, mpg: 30, bpm: -3, joinedFrom: 'was' })],
+        was: [entry('a', { g: 30, mpg: 30, bpm: 5, leftFor: 'bos' })],
       }),
     ])
-    expect(career.seasons).toEqual([{ season: '2009-10', g: 40, mpg: 30, per: 17.5 }])
+    expect(career.seasons).toEqual([{ season: '2009-10', g: 40, mpg: 30, bpm: 3 }])
     expect(career.teams).toEqual(['was', 'bos'])
   })
 
-  it('ignores stints without a PER, and has none when every stint lacks one', () => {
+  it('ignores stints without a BPM, and has none when every stint lacks one', () => {
     const [mixed, none] = careerOf([
       season('2009-10', {
-        bos: [entry('a', { per: null, leftFor: 'was' })],
-        was: [entry('a', { per: 12, joinedFrom: 'bos' })],
+        bos: [entry('a', { bpm: null, leftFor: 'was' })],
+        was: [entry('a', { bpm: -1.2, joinedFrom: 'bos' })],
       }),
-      season('2010-11', { was: [entry('a', { per: null })] }),
+      season('2010-11', { was: [entry('a', { bpm: null })] }),
     ]).seasons
-    expect(mixed.per).toBe(12)
-    expect(none.per).toBeNull()
+    expect(mixed.bpm).toBe(-1.2)
+    expect(none.bpm).toBeNull()
   })
 
   it('lists a former team once and leaves out missed seasons', () => {

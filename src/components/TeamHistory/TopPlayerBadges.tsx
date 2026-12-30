@@ -25,8 +25,8 @@ export default function TopPlayerBadges(props: TopPlayerBadgesProps) {
       className="grid grid-cols-2 gap-2 sm:grid-cols-3"
     >
       {players.map((player) => {
-        const rating = statRating(player, 'per')
-        const per = player.per === null ? '–' : player.per.toFixed(1)
+        const rating = statRating(player, 'bpm')
+        const bpm = player.bpm === null ? '–' : player.bpm.toFixed(1)
         return (
           <li key={player.id} className="min-w-0">
             <Badge
@@ -37,7 +37,7 @@ export default function TopPlayerBadges(props: TopPlayerBadgesProps) {
               <Link
                 to={'/playerHistory/' + player.id}
                 title={player.name}
-                aria-label={`${player.name}, PER ${per}`}
+                aria-label={`${player.name}, Box Plus/Minus ${bpm}`}
               >
                 <span className="truncate sm:hidden">
                   {shortPlayerName(player.name)}
@@ -50,7 +50,7 @@ export default function TopPlayerBadges(props: TopPlayerBadgesProps) {
                     rating ? RATING_CLASSES[rating] : 'text-muted-foreground'
                   )}
                 >
-                  {per}
+                  {bpm}
                 </span>
               </Link>
             </Badge>

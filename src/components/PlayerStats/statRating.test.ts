@@ -34,7 +34,6 @@ describe('statRating', () => {
     expect(statRating(regular({ pts: 18.9 }), 'pts')).toBe('good')
     expect(statRating(regular({ pts: 19 }), 'pts')).toBe('elite')
     expect(statRating(regular({ stl: 1.4 }), 'stl')).toBe('elite')
-    expect(statRating(regular({ per: 20 }), 'per')).toBe('elite')
   })
 
   it('rates blocks', () => {
@@ -47,14 +46,18 @@ describe('statRating', () => {
     expect(statRating(regular({ blk: 1.6 }), 'blk')).toBe('elite')
   })
 
-  it('rates PER, including a negative one', () => {
-    expect(statRating(regular({ per: 17 }), 'per')).toBe('good')
-    expect(statRating(regular({ per: 19.9 }), 'per')).toBe('good')
-    expect(statRating(regular({ per: -2 }), 'per')).toBe('poor')
+  it('rates BPM, where a value a little below 0 is fair', () => {
+    expect(statRating(regular({ bpm: -2.7 }), 'bpm')).toBe('poor')
+    expect(statRating(regular({ bpm: -2.6 }), 'bpm')).toBe('fair')
+    expect(statRating(regular({ bpm: 0 }), 'bpm')).toBe('fair')
+    expect(statRating(regular({ bpm: 0.7 }), 'bpm')).toBe('fair')
+    expect(statRating(regular({ bpm: 0.8 }), 'bpm')).toBe('good')
+    expect(statRating(regular({ bpm: 2.6 }), 'bpm')).toBe('good')
+    expect(statRating(regular({ bpm: 2.7 }), 'bpm')).toBe('elite')
   })
 
-  it('leaves a missing PER unrated', () => {
-    expect(statRating(regular({ per: null }), 'per')).toBeUndefined()
+  it('leaves a missing BPM unrated', () => {
+    expect(statRating(regular({ bpm: null }), 'bpm')).toBeUndefined()
   })
 
   it('leaves players under 10 games or 10 minutes per game unrated', () => {
@@ -68,9 +71,9 @@ describe('statRating', () => {
 
 describe('statRating with small samples allowed', () => {
   it('rates a short postseason but not a missing value', () => {
-    const short = regular({ g: 4, mpg: 5, pts: 20, per: null })
+    const short = regular({ g: 4, mpg: 5, pts: 20, bpm: null })
     expect(statRating(short, 'pts', true)).toBe('elite')
-    expect(statRating(short, 'per', true)).toBeUndefined()
+    expect(statRating(short, 'bpm', true)).toBeUndefined()
     expect(statRating(short, 'pts')).toBeUndefined()
   })
 })

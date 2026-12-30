@@ -22,13 +22,13 @@ function combinedSeason(season, stints) {
   const minutes = ({ g, mpg }) => g * mpg
   const total = (entries) => entries.reduce((sum, entry) => sum + minutes(entry), 0)
   const entries = stints.map(({ entry }) => entry)
-  const rated = entries.filter((entry) => entry.per !== null && minutes(entry) > 0)
+  const rated = entries.filter((entry) => entry.bpm !== null && minutes(entry) > 0)
   const g = entries.reduce((sum, entry) => sum + entry.g, 0)
   return {
     season,
     g,
     mpg: round1(total(entries) / g),
-    per: rated.length ? round1(rated.reduce((sum, entry) => sum + entry.per * minutes(entry), 0) / total(rated)) : null,
+    bpm: rated.length ? round1(rated.reduce((sum, entry) => sum + entry.bpm * minutes(entry), 0) / total(rated)) : null,
   }
 }
 

@@ -46,7 +46,7 @@ describe('RosterPane', () => {
       expect(
         screen.getByRole('columnheader', { name: label })
       ).not.toHaveClass('hidden')
-    for (const label of ['Pos', 'MIN', 'PER'])
+    for (const label of ['Pos', 'MIN', '+/-'])
       expect(screen.getByRole('columnheader', { name: label })).toHaveClass(
         'hidden',
         'sm:table-cell'
@@ -70,11 +70,11 @@ describe('RosterPane', () => {
       '4.5',
       '1.3',
       '0.5',
-      '19.8',
+      '2.1',
     ])
   })
 
-  it('formats every stat to one decimal and shows a dash for a missing PER', async () => {
+  it('formats every stat to one decimal and shows a dash for a missing BPM', async () => {
     await renderPane([Team.Boston])
     expect(cells(bodyRows()[3])).toEqual([
       'Joe Scrub',
@@ -97,9 +97,9 @@ describe('RosterPane', () => {
       'title',
       'Points per game'
     )
-    expect(screen.getByRole('columnheader', { name: 'PER' })).toHaveAttribute(
+    expect(screen.getByRole('columnheader', { name: '+/-' })).toHaveAttribute(
       'title',
-      'Player Efficiency Rating'
+      'Box Plus/Minus: points per 100 possessions compared with a league-average player, who is 0'
     )
     expect(screen.getByRole('columnheader', { name: 'MIN' })).toHaveAttribute(
       'title',

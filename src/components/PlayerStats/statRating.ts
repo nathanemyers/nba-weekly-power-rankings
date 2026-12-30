@@ -9,7 +9,7 @@ export const RATING_CLASSES: Record<StatRating, string> = {
   poor: 'text-stat-poor',
 }
 
-export type RatedStat = 'pts' | 'trb' | 'ast' | 'stl' | 'blk' | 'per'
+export type RatedStat = 'pts' | 'trb' | 'ast' | 'stl' | 'blk' | 'bpm'
 
 type Breakpoints = {
   low: number
@@ -24,7 +24,7 @@ export const STAT_BREAKPOINTS: Record<RatedStat, Breakpoints> = {
   ast: { low: 1, high: 3, elite: 5 },
   stl: { low: 0.5, high: 1, elite: 1.4 },
   blk: { low: 0.2, high: 0.6, elite: 1.0 },
-  per: { low: 11, high: 17, elite: 20 },
+  bpm: { low: -2.6, high: 0.8, elite: 2.7 },
 }
 
 // Share of qualified player-seasons in each rating, lowest first; update alongside STAT_BREAKPOINTS
@@ -34,6 +34,9 @@ export const RATING_BANDS: { rating: StatRating; percent: number }[] = [
   { rating: 'good', percent: 15 },
   { rating: 'elite', percent: 10 },
 ]
+
+export const BPM_DESCRIPTION =
+  'Box Plus/Minus: points per 100 possessions compared with a league-average player, who is 0'
 
 export const MIN_RATED_GAMES = 10
 export const MIN_RATED_MINUTES = 10

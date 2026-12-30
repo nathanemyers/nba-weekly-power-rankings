@@ -121,23 +121,23 @@ function perGameRow(playerId, name, abbr, games, extra = {}) {
   }
 }
 
-const advancedRow = (playerId, abbr, games, mp, per = 15.1) => ({ playerId, team_name_abbr: abbr, games, mp, per })
+const advancedRow = (playerId, abbr, games, mp, bpm = 1.1) => ({ playerId, team_name_abbr: abbr, games, mp, bpm })
 
 function rawSeason(players) {
   return {
     perGame: players.map(([id, name, abbr, games, extra]) => perGameRow(id, name, abbr, games, extra)),
-    advanced: players.map(([id, , abbr, games, extra]) => advancedRow(id, abbr, games, extra?.mp ?? games * 20, extra?.per)),
+    advanced: players.map(([id, , abbr, games, extra]) => advancedRow(id, abbr, games, extra?.mp ?? games * 20, extra?.bpm)),
   }
 }
 
 describe('teamRosters', () => {
-  it("builds each team's roster with the per-game stats and PER", () => {
-    const rosters = teamRosters(rawSeason([['curryst01', 'Stephen Curry', 'GSW', 79, { pos: 'PG', age: 27, games_started: 79, per: 31.5 }]]), '2015-16')
+  it("builds each team's roster with the per-game stats and BPM", () => {
+    const rosters = teamRosters(rawSeason([['curryst01', 'Stephen Curry', 'GSW', 79, { pos: 'PG', age: 27, games_started: 79, bpm: 11.9 }]]), '2015-16')
     expect(rosters).toEqual({
       gsw: [
         {
           id: 'curryst01', name: 'Stephen Curry', pos: 'PG', age: 27, g: 79, gs: 79, mpg: 20.4,
-          pts: 10.1, trb: 3.2, ast: 2.5, stl: 0.8, blk: 0.3, tov: 1.2, per: 31.5,
+          pts: 10.1, trb: 3.2, ast: 2.5, stl: 0.8, blk: 0.3, tov: 1.2, bpm: 11.9,
         },
       ],
     })
@@ -166,14 +166,14 @@ describe('teamRosters', () => {
     expect(rosters.tor[0].g).toBe(26)
   })
 
-  it('keeps a blank PER as null', () => {
+  it('keeps a blank BPM as null', () => {
     const raw = rawSeason([['smithjo01', 'Joe Smith', 'DET', 1]])
-    raw.advanced[0].per = null
-    expect(teamRosters(raw, '2003-04').det[0].per).toBeNull()
+    raw.advanced[0].bpm = null
+    expect(teamRosters(raw, '2003-04').det[0].bpm).toBeNull()
   })
 
-  it('allows a negative PER', () => {
-    expect(teamRosters(rawSeason([['x', 'Ex', 'DET', 1, { per: -4.2 }]]), '2003-04').det[0].per).toBe(-4.2)
+  it('allows a negative BPM', () => {
+    expect(teamRosters(rawSeason([['x', 'Ex', 'DET', 1, { bpm: -4.2 }]]), '2003-04').det[0].bpm).toBe(-4.2)
   })
 
   it('rejects a stint with no advanced row', () => {
@@ -341,9 +341,9 @@ describe('teamPostseasonStats', () => {
     expect(Object.keys(stats)).toEqual(['tor', 'gsw'])
     expect(stats.tor.map((entry) => entry.mpg)).toEqual([35, 34, 33, 32, 31])
     expect(Object.keys(stats.tor[0])).toEqual([
-      'id', 'name', 'pos', 'age', 'g', 'gs', 'mpg', 'pts', 'trb', 'ast', 'stl', 'blk', 'tov', 'per',
+      'id', 'name', 'pos', 'age', 'g', 'gs', 'mpg', 'pts', 'trb', 'ast', 'stl', 'blk', 'tov', 'bpm',
     ])
-    expect(stats.tor[0].per).toBe(20.5)
+    expect(stats.tor[0].bpm).toBe(20.5)
   })
 
   it('returns nothing for a season without a postseason yet', () => {

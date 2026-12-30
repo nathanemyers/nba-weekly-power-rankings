@@ -3,6 +3,7 @@ import { ChevronDown, ChevronUp } from 'lucide-react'
 import type { ReactNode } from 'react'
 import type { PostseasonEntry } from 'types'
 import {
+  BPM_DESCRIPTION,
   isRatable,
   RATING_CLASSES,
   statRating,
@@ -75,11 +76,11 @@ const STAT_COLUMNS: StatColumn[] = [
     compared: 'blk',
   },
   {
-    label: 'PER',
-    title: 'Player Efficiency Rating',
-    value: (p) => decimal(p.per),
-    rated: 'per',
-    compared: 'per',
+    label: '+/-',
+    title: BPM_DESCRIPTION,
+    value: (p) => decimal(p.bpm),
+    rated: 'bpm',
+    compared: 'bpm',
   },
 ]
 

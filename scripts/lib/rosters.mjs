@@ -125,7 +125,7 @@ function statEntry(row, advanced, name) {
     if (value < 0) throw new Error(`${name}: negative ${field} ${value}`)
     entry[field] = value
   }
-  entry.per = advanced.per ?? null
+  entry.bpm = advanced.bpm ?? null
   return entry
 }
 

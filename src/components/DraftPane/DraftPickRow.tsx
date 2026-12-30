@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import PerMinimap from 'components/PerMinimap/PerMinimap'
+import BpmMinimap from 'components/BpmMinimap/BpmMinimap'
 import TeamLogo from 'components/TeamLogo'
 import { TableCell, TableRow } from 'components/ui/table'
 import type { DraftSelection } from 'schemas/draftClass'
@@ -56,7 +56,7 @@ export default function DraftPickRow(props: DraftPickRowProps) {
       {career ? (
         <>
           <TableCell>
-            <PerMinimap
+            <BpmMinimap
               seasons={career.seasons}
               draftYear={props.draftYear}
               latestSeason={props.latestSeason}

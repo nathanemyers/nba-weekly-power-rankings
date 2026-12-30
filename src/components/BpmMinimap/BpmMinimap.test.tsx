@@ -1,20 +1,20 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { cleanup, render, screen } from '@testing-library/react'
-import PerMinimap from './PerMinimap'
+import BpmMinimap from './BpmMinimap'
 import type { CareerSeason } from 'schemas/draftClass'
 
 afterEach(cleanup)
 
 const season = (
   name: string,
-  per: number | null,
+  bpm: number | null,
   rest: Partial<CareerSeason> = {}
-): CareerSeason => ({ season: name, g: 50, mpg: 20, per, ...rest })
+): CareerSeason => ({ season: name, g: 50, mpg: 20, bpm, ...rest })
 const SMALL = { g: 3 }
 
 function paths(seasons: CareerSeason[], latestSeason = '2012-13') {
   const { container } = render(
-    <PerMinimap
+    <BpmMinimap
       seasons={seasons}
       draftYear={2009}
       latestSeason={latestSeason}
@@ -31,8 +31,8 @@ function paths(seasons: CareerSeason[], latestSeason = '2012-13') {
 }
 const points = (d: string) => d.replace(/[ML]/g, '').split(' ')
 
-describe('PerMinimap', () => {
-  it('puts the same season and PER in the same place for every player', () => {
+describe('BpmMinimap', () => {
+  it('puts the same season and BPM in the same place for every player', () => {
     const long = paths([
       season('2009-10', 10),
       season('2010-11', 15),
@@ -43,11 +43,18 @@ describe('PerMinimap', () => {
   })
 
   it('draws values beyond the scale at its edge', () => {
-    const { rated } = paths([season('2009-10', 40), season('2010-11', -5)])
+    const { rated } = paths([season('2009-10', 40), season('2010-11', -20)])
     expect(rated).toMatch(/^M3,3 L[\d.]+,37$/)
   })
 
-  it('breaks the line at missed seasons and seasons with no PER', () => {
+  it('draws a negative season lower than one at 0', () => {
+    const { rated } = paths([season('2009-10', 0), season('2010-11', -3)])
+    const [zero, negative] = points(rated).map((at) => Number(at.split(',')[1]))
+    expect(negative).toBeGreaterThan(zero)
+    expect(negative).toBeLessThan(37)
+  })
+
+  it('breaks the line at missed seasons and seasons with no BPM', () => {
     const missed = paths([
       season('2009-10', 10),
       season('2010-11', 10),
@@ -99,14 +106,19 @@ describe('PerMinimap', () => {
   })
 
   it('describes the career in words, taking the best from rated seasons', () => {
-    paths([season('2009-10', 18.5), season('2010-11', 40, SMALL)])
+    paths([season('2009-10', 8.5), season('2010-11', 40, SMALL)])
     expect(
       screen.getByText(
-        'PER by season, 2009-10 to 2010-11. Best 18.5 in 2009-10.'
+        'Box Plus/Minus by season, 2009-10 to 2010-11. Best 8.5 in 2009-10.'
       )
     ).toBeInTheDocument()
     cleanup()
+    paths([season('2009-10', -3.1), season('2010-11', -1.2)])
+    expect(screen.getByText(/Best -1\.2 in 2010-11\.$/)).toBeInTheDocument()
+    cleanup()
     paths([season('2009-10', 40, SMALL)])
-    expect(screen.getByText('PER by season, 2009-10.')).toBeInTheDocument()
+    expect(
+      screen.getByText('Box Plus/Minus by season, 2009-10.')
+    ).toBeInTheDocument()
   })
 })
