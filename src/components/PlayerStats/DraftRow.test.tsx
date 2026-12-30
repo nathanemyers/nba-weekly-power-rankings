@@ -29,7 +29,6 @@ it('lists year, team, round and pick', () => {
   expect(cells(drafted)).toEqual([
     '2007',
     'Seattle SuperSonics',
-    '',
     'Drafted 1st Round 2nd pick',
   ])
 })
@@ -38,9 +37,9 @@ it.each([
   ['Brooklyn Nets', "Drafted 1st Round 2nd pick (Brooklyn Nets' pick)"],
   ['Utah Jazz', "Drafted 1st Round 2nd pick (Utah Jazz's pick)"],
 ])("names the pick's first owner, %s", (from, expected) => {
-  expect(cells({ ...drafted, from })[3]).toBe(expected)
+  expect(cells({ ...drafted, from })[2]).toBe(expected)
 })
 
 it('says when a player went undrafted', () => {
-  expect(cells({ undrafted: true })).toEqual(['Undrafted', '', '', ''])
+  expect(cells({ undrafted: true })).toEqual(['Undrafted', '', ''])
 })

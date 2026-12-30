@@ -2,8 +2,8 @@ import { Fragment, type ReactNode } from 'react'
 import { useNavigate } from 'react-router'
 import { useAppDispatch } from '@/store/hooks'
 import { setPinnedTeams } from '@/store/slices/chart'
-import type { PlayerStint } from '@/data/playerHistory'
-import { getTeamName, type Team } from 'types'
+import { playoffYear, type PlayerStint } from '@/data/playerHistory'
+import { getTeamName, type PlayoffStage, type Team } from 'types'
 import type { DraftRecord } from 'schemas/draft'
 import AwardBadges from './AwardBadges'
 import DraftRow from './DraftRow'
@@ -36,7 +36,7 @@ function HistoryRow(props: {
         if (event.key === 'Enter') props.onOpen()
       }}
     >
-      <TableCell className="sticky left-0 w-24 min-w-24 bg-background font-medium transition-colors group-hover:bg-muted">
+      <TableCell className="sticky left-0 w-24 min-w-24 bg-background text-right font-medium transition-colors group-hover:bg-muted">
         {props.season}
       </TableCell>
       <TableCell className="sticky left-24 bg-background transition-colors group-hover:bg-muted">
@@ -52,6 +52,18 @@ function TeamLabel(props: { team: Team }) {
     <span className="flex w-max items-center gap-2">
       <TeamLogo team={props.team} alt="" className="size-5 object-contain" />
       <span className="sr-only sm:not-sr-only">{getTeamName(props.team)}</span>
+    </span>
+  )
+}
+
+function PlayoffResult(props: { stage: PlayoffStage }) {
+  const { icon, label } = PLAYOFF_MEDALS[props.stage]
+  return (
+    <span className="flex w-max items-center gap-2 text-muted-foreground">
+      <span aria-hidden title={label} className="w-5 text-center">
+        {icon}
+      </span>
+      <span className="sr-only sm:not-sr-only">{label}</span>
     </span>
   )
 }
@@ -72,16 +84,10 @@ export default function PlayerHistoryTable(props: {
     <Table>
       <TableHeader>
         <TableRow>
-          <TableHead className="sticky left-0 w-24 min-w-24 bg-background">
+          <TableHead className="sticky left-0 w-24 min-w-24 bg-background text-right">
             Season
           </TableHead>
           <TableHead className="sticky left-24 bg-background">Team</TableHead>
-          <TableHead
-            title="Best playoff finish with this team"
-            className="text-center"
-          >
-            Playoffs
-          </TableHead>
           <StatHeads />
           <TableHead>Awards</TableHead>
         </TableRow>
@@ -96,17 +102,6 @@ export default function PlayerHistoryTable(props: {
                 team={<TeamLabel team={stint.team} />}
                 onOpen={() => open(stint)}
               >
-                <TableCell className="text-center">
-                  {stint.playoff && (
-                    <span
-                      role="img"
-                      aria-label={PLAYOFF_MEDALS[stint.playoff].label}
-                      title={PLAYOFF_MEDALS[stint.playoff].label}
-                    >
-                      {PLAYOFF_MEDALS[stint.playoff].icon}
-                    </span>
-                  )}
-                </TableCell>
                 <StatCells player={stint.player} />
                 <TableCell>
                   <AwardBadges codes={stint.player.awards} />
@@ -119,21 +114,23 @@ export default function PlayerHistoryTable(props: {
                 season={
                   <>
                     {!stint.player && <span>{stint.season}</span>}
-                    <span className="block pl-4 font-normal text-muted-foreground">
-                      Playoffs
+                    <span className="block font-normal text-muted-foreground">
+                      {playoffYear(stint.season)}
                     </span>
                   </>
                 }
                 team={
-                  stint.player ? (
-                    <span className="sr-only">{getTeamName(stint.team)}</span>
-                  ) : (
-                    <TeamLabel team={stint.team} />
-                  )
+                  <>
+                    {stint.player ? (
+                      <span className="sr-only">{getTeamName(stint.team)}</span>
+                    ) : (
+                      <TeamLabel team={stint.team} />
+                    )}
+                    {stint.playoff && <PlayoffResult stage={stint.playoff} />}
+                  </>
                 }
                 onOpen={() => open(stint)}
               >
-                <TableCell />
                 <StatCells
                   player={stint.postseason}
                   comparedTo={stint.player}
